@@ -2,124 +2,121 @@
 title: "Activity Log"
 ---
 
-## [2026-11-19] update | log訂正 — Moen「Constrained Choices」のingest行
+## [2026-11-23] update | 対話メモ追記 — ソクラテス→ピュロン派→モンテーニュ→フッサール（ガダマー）の線は引けるか
 
-- 章番号「第9章」は図の番号から推した数字で、本文では確かめていなかったので「（2013年）所収の章」に直した
+- [先入見の名誉回復](/topics/writing-theory/gadamer-rehabilitation-of-prejudice/) に 🗣️ キミとの対話メモを追記。古代の二本（ソクラテス→アカデメイア派→キケロ／ピュロン→セクストス）をモンテーニュが束ね、デカルト→フッサールの方法の線と人文主義→ガダマーの対話の線に分かれる、という仮説の図と、II-12 part 5〜6 のあとに /scholar で確かめる4点
 
-## [2026-11-19] compile | 2 sources → 1 new articles, 1 updated
+## [2026-11-23] update | 対話メモ追記 — 哲学の三つの道と、対応する学派
 
-- 新規: [一人で暮らすのは、選んだのか](/topics/materials/living-alone-institutionalization-constrained-choice/)
-- See Also 逆リンク: ダーガー記事・被投性と親ガチャ記事から
+- [II-12 part 4](/topics/books/essais/II-12-part4/) に 🗣️ キミとの対話メモを追記。段落111–112の三分法（見つけた＝独断派／見つけられない＝アカデメイア派／まだ探している＝ピュロン派）を表と学派ごとの説明で整理し、②の「知り得ない」も裏返しの断定とするピュロン派の論と、三分法がセクストス由来であること（記憶）を添えた
+
+## [2026-11-23] update | 対話メモ追記 — モンテーニュとソクラテスの呼応は当たり前の理解か
+
+- [II-12 part 4](/topics/books/essais/II-12-part4/) に 🗣️ キミとの対話メモを追記。呼応は定説で、この part のソクラテスはアカデメイア経由の懐疑派のソクラテス、借りたのは学説より生き方。I-11・II-11 の場面を raw で確かめて添えた
+
+## [2026-11-23] update | 対話メモ追記 — opinion はドクサか：ギリシア語→ラテン語→フランス語の輸入路
+
+- [II-12 part 4](/topics/books/essais/II-12-part4/) に 🗣️ キミとの対話メモを追記。段落104のギリシア文字の格言から O cuider・段落105のソクラテスの神託と opinion de science への並び（〔A〕→〔C〕）を、ソクラテスの議論がラテン語経由で届いた跡として読んだ
+
+## [2026-11-23] update | 対話メモ追記 — 「知っていると信じること」は神学の定番か、ソクラテスか
+
+- [II-12 part 4](/topics/books/essais/II-12-part4/) に 🗣️ キミとの対話メモを追記。段落88の災いの一文を、創世記・パウロの神学の筋とソクラテスの「知っているつもり」の重ね合わせとして読み、*cuider* を二つをつなぐ語に置いた
+
+## [2026-11-22] compile | 1 source → 1 new article, 1 updated（読書棚 II-12-part4）
+
+- 新規: [II-12 part 4 レーモン・スボンの弁護](/topics/books/essais/II-12-part4/)
+- See Also: 前の part II-12 part 3 に「次の part」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
+
+## [2026-11-22] compile | 6 sources → 1 new articles, 2 updated
+
+- 新規: [ハニワのアイドル曲と、VTuberの歌](/topics/materials/honeyworks-idol-songs-vtuber-timeline/)
+- See Also 逆リンク: 百合の成熟は、男性不在アニメを後押ししたか／推しカップルを見る快楽
 - 共鳴チェック: 兆し追記なし
 
-## [2026-11-19] ingest | Constrained Choices: The Shifting Institutional Contexts of Aging and the Life Course (raw/papers/2026-11-19-moen-constrained-choices-institutional-contexts-aging.md)
+## [2026-11-22] ingest | にじさんじの“歌”の歴史をまとめてみた【VTuberデータ分析】 (raw/articles/2026-11-22-nijisanji-song-history-data-analysis.md)
 
-- Phyllis Moenによる全米研究評議会『New Directions in the Sociology of Aging』（2013年）所収の章。制度論とライフコース論で老いを「制約された選択」として捉え直す
-- /wiki-clip（materials #18）の選定分。同じ回のsciencedirect論文は403で要手動クリップ
+- MoguraVRのデータ分析記事。にじさんじの歌動画を2018〜2020年の時期ごとにたどり、投稿数が増え続けていると分析
+- 2019年以降、配信中心のVTuberグループ全体で音楽活動が目立ってきたと指摘している
 
-## [2026-11-19] ingest | Social Support and Patterns of Institutionalization Among Older Adults (raw/papers/2026-11-19-oh-social-support-institutionalization-older-adults-nhats.md)
+## [2026-11-22] ingest | LIP×LIP (raw/articles/2026-11-22-lip-lip-wikipedia.md)
 
-- 米国NHATSで在宅高齢者4,712人を2011〜2017年に追跡した縦断研究。独居・社会的ネットワークゼロだと施設入所に進みやすい
-- /wiki-clip（materials #18「継ぐ人がいない、を前提にした制度設計」）の選定分
+- HoneyWorksプロデュースの男性バーチャルアイドルユニットのWikipedia項目
+- 2016年12月にスクリーンデビュー、2017年12月にメジャーデビュー、2019年2月に初ワンマンライブ
 
-## [2026-11-19] ingest | Newport Opera House hosts rare Billy B. Van film screening - Valley News (raw/notes/2026-11-19-valley-news-billy-b-van-van-ar-chy-screening.md)
+## [2026-11-22] ingest | 告白実行委員会〜恋愛シリーズ〜 (raw/articles/2026-11-22-kokuhaku-jikkou-iinkai-renai-series-wikipedia.md)
 
-- 撮影地の地元紙による上映前の記事（2026-10-27）。フィルムが見つかった経緯を、保存家タリオットの話として伝える
-- 素材記事の発見の経緯（骨董店／ネットのまとめ買い）の出どころとして取り込んだ
+- HoneyWorksの楽曲シリーズのWikipedia項目。派生の『告白実行委員会〜アイドルシリーズ〜』や、LIP×LIP・monaの設定も載っている
+- 楽曲ごとの公開日の表つき（『私、アイドル宣言』は2018年3月、mona歌唱の『ファンサ』は2019年6月）
 
-## [2026-11-19] ingest | The Survival of American Silent Feature Films: 1912–1929 (raw/papers/2026-11-19-pierce-survival-of-american-silent-feature-films.md)
+## [2026-11-22] ingest | にじさんじ、ホロライブ、KAMITSUBAKI STUDIO……音楽シーンに進出するVTuberの動向を追う (raw/articles/2026-11-22-vtuber-music-scene-nijisanji-hololive-kamitsubaki-2020.md)
 
-- 議会図書館の委託で David Pierce がまとめた2013年の調査報告書（全文・PDFから変換）。米国の無声長編10,919本の残り方を1本ずつ数えた原典
-- 素材記事「無声喜劇『Van-Ar-Chy』」の数字の訂正と、エッセイ#54の出典として取り込んだ
+- 2020年3月のRealSound記事（全2ページを1本にまとめて保存）。VTuberの音楽活動がグループ・レーベル単位に広がる動きを、にじさんじ・ホロライブ・KAMITSUBAKI STUDIOの3者で整理
+- ホロライブはアイドルグループ的な展開、にじさんじはユニットの組み合わせ重視、と特徴づけている
 
-## [2026-11-19] update | 素材記事の訂正 — 無声喜劇『Van-Ar-Chy』（topics/materials/lost-silent-film-van-ar-chy-japan-antique-shop.md）
+## [2026-11-22] ingest | HoneyWorksと「VTuber」、そしてhololiveとHoneyWorksについて - 京V同メンバーのたわいもない日常 (raw/articles/2026-11-22-honeyworks-vtuber-hololive.md)
 
-- 議会図書館の報告書の本文を確かめ、「4分の3が完全に失われた」を本文の数字（14%・11%・5%・70%。長編10,919本だけ）に直した。75%は前書きの言い方、この作品は短編で分母の外、と明記
-- 見つかった経緯に、地元紙の「ネットの売り場でまとめ買いした束の中」を足した（元記事は「骨董店」）。raw は元記事の写しなので変えていない
+- ファンのブログ記事。HoneyWorksとVTuber文化の接点（一翔剣・AiceClass・バーチャルライブ等）と、hololiveでのHoneyWorks曲の使われ方を年表的に整理
+- 『私、アイドル宣言』の初出は2018年2月（CHiCO版）など、曲の公開日の一覧つき
 
-## [2026-11-19] essay | 捨てそびれた物が、100年残る（essays/2026-11-19-what-nobody-threw-away.md）
+## [2026-11-22] ingest | HoneyWorks×monaが“リアル”アイドル界隈で響く理由　『超絶あざといお前らの姫』で示したさらなる親和性 (raw/articles/2026-11-22-honeyworks-mona-real-idol-affinity.md)
 
-## [2026-11-19] update | 対話メモ追記 — 直したばかりの手順書に、このガイドを当ててみた
+- RealSoundの記事。バーチャルアイドル・mona（CV：夏川椎菜）の曲がリアルアイドルにカバーされる理由を、メタ視点の歌詞とHoneyWorksを聴いて育った世代の2点から論じる
+- 冒頭にPR表記あり。HoneyWorksの経歴（2010年始動・2014年メジャーデビュー）にも触れる
 
-- [スキルの書き方（Anthropic公式）](/topics/tec/agent-skills-authoring-best-practices/) に 🗣️ キミとの対話メモを追記。使われない手順・その場で組んだコマンド・何も見ていない検査の3つを当て、確かめた印と確かめたことは別だと分かった。古いやり方は折りたたみに置けばよい、という原文の読み直しも
+## [2026-11-22] update | 書き抜き追加と対話メモ訂正 — II-12 part 3 段落85
 
-## [2026-11-17] compile | 3 sources → 2 new articles, 4 updated
+- [II-12 part 3](/topics/books/essais/II-12-part3/) の段落85（Revenons à notre propos）を全文の引用に差し替え。1595年版でソクラテスの向き（特権を持ち出す側）と「理性の命じる限度」が現代語版の足しだと分かったので、7項目目を入れ替え（recteurs はほかにn件へ）、地の文の観察1か所と対話メモ1か所を訂正
 
-- 新規: [知性は足に宿る ── サンタヤーナ「旅の哲学」](/topics/materials/santayana-philosophy-of-travel/)
-- 新規: [歩道のバレエ ── ジェイコブズが見た「通りの目」](/topics/materials/jane-jacobs-sidewalk-ballet/)
-- 増補: [歩行の哲学](/topics/materials/walking-philosophy/)（サンタヤーナとジェイコブズの節を原文に合わせて書き直し、2本へのリンクを追加）
-- See Also 逆リンク: アリストテレスの逍遥・人文知とは何か・関東大震災の随筆
-- 共鳴チェック: 兆し追記なし
+## [2026-11-22] update | 対話メモ追記 — 弁護の前半は博物誌みたい／出どころは /scholar で掘れるかも
 
-## [2026-11-17] ingest | What's Next for Jane Jacobs' Sidewalk Ballet? (raw/articles/2026-11-17-lubeck-jacobs-sidewalk-ballet-next.md)
+- [II-12 part 3](/topics/books/essais/II-12-part3/) に 🗣️ キミとの対話メモを追記。part 2〜3 は動物の逸話集で章全体ではないこと、本人の列挙の言い訳、逸話の典拠を /scholar で突き合わせる候補（未着手）
 
-- ルベックの論説。ジェイコブズ対モーゼスの対立と、自生的秩序としての歩道のバレエ
-- 現代の都市計画はジェイコブズを引きながら上からの計画に頼っている、という批判
+## [2026-11-22] update | 対話メモ追記 — カウンターに行き先があるか
 
-## [2026-11-17] ingest | The Philosophy of Travel, by George Santayana (raw/articles/2026-11-17-santayana-philosophy-of-travel.md)
+- [II-12 part 3](/topics/books/essais/II-12-part3/) に 🗣️ キミとの対話メモを追記。戦争の段は反例ではなく物差しの裏返しで、徳の列は反例を当てるだけ。AIのバランスとの違いは、カウンターで問いの形が変わるかどうか
 
-- サンタヤーナの随筆「旅の哲学」の全文（Rolf Potts転載）。/wiki-clip の補充で取得
-- 知性は足に負う・歩きながら考える哲学・心は土地に根を持つ
+## [2026-11-22] update | 対話メモ追記 — 「獣もやってる」は荒い。でも何を崩したいかで荒さの意味が変わる
 
-## [2026-11-17] ingest | Sidewalk Ballet | Plough (raw/articles/2026-11-17-jacobs-sidewalk-ballet.md)
+- [II-12 part 3](/topics/books/essais/II-12-part3/) に 🗣️ キミとの対話メモを追記。獣の例の荒さ（又聞き・選んだ例・名付けで同じにする）と、確かさを崩すだけなら反例の山で足りるという狙い、いちばん強い一撃は獣に頼らない所
 
-- ジェイコブズ『アメリカ大都市の死と生』の「歩道のバレエ」の一節（Plough転載）。/wiki-clip の補充で取得
-- ハドソン通りの一日を、別々の役が全体の秩序をなすバレエにたとえる
+## [2026-11-22] compile | 1 source → 1 new article, 1 updated（読書棚 II-12-part3）
 
-## [2026-11-17] compile | 1 sources → 1 new articles, 0 updated
+- 新規: [II-12 part 3 レーモン・スボンの弁護](/topics/books/essais/II-12-part3/)
+- See Also: 前の part II-12 part 2 に「次の part」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
 
-- 新規: [スキルの書き方（Anthropic公式）](/topics/tec/agent-skills-authoring-best-practices/)
-- See Also 逆リンク: agent-memory-placement-three-layers-handoff・wikiskill-agent-skill-evolution-persistent-wiki・haiku-5-5-subagent-roles-report-format・claude-code-safety
-- 共鳴チェック: 兆しなし
+## [2026-11-22] update | 対話メモ追記 — 人だけの取り柄は、これまで手こずってきた心の乱れだった
 
-## [2026-11-17] ingest | Skill authoring best practices (raw/tec/2026-11-17-skill-authoring-best-practices.md)
+- topics/books/essais/II-12-part2 に 🗣️ キミとの対話メモを追記。段落37の「想像の自由＝考えの乱れ」で、前の章の感情の話と「人も獣も案外同じ」がつながる、という読み
 
-- Anthropic公式の Agent Skills の書き方ガイド。簡潔さ・自由度・description・段階的開示・検証の輪・評価から作る進め方
-- スキル見直し3本目（ingest＋compile）の実装後テストを兼ねた取り込み
+## [2026-11-22] update | 対話メモ追記 — 獣を「機械」と見るのは、神学の話か科学の話か
 
-## [2026-11-11] compile | 3 sources → 1 new articles, 2 updated
+- topics/books/essais/II-12-part2 に 🗣️ キミとの対話メモを追記。1595年版の「傾き」「強制」は魂の位の話、機械論はデカルト（1646年のニューカッスル侯宛て書簡でモンテーニュとシャロンに言及）以後、モンテーニュの狙いは信仰のための思い上がり批判
 
-- 新規: [京大式カード ── 梅棹忠夫が名づけなかった、B6の紙きれ](/topics/books/umesao-kyodai-card-b6/)
-- See Also 逆リンク: [カード箱は、書き手を驚かせる](/topics/writing-theory/zettelkasten-luhmann-communication-partner-and-card-tradition/)
-- 共鳴チェック: [既にあるものから、新しいものは生まれるのか](/questions/can-new-come-from-existing/)に現在地を追記
+## [2026-11-22] compile | 1 source → 1 new article, 1 updated（読書棚 II-12-part2）
 
-## [2026-11-11] ingest | 京大式カード - Wikipedia (raw/articles/2026-11-11-kyodai-card-wikipedia-ja.md) ほか2件
+- 新規: [II-12 part 2 レーモン・スボンの弁護](/topics/books/essais/II-12-part2/)
+- See Also: 前の part II-12 part 1 に「次の part」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
 
-- 京大式カード（日本語版Wikipedia）：梅棹忠夫がB6カードを設計した経緯と、名称が第三者の命名だったこと（raw/articles/2026-11-11-kyodai-card-wikipedia-ja.md）
-- 梅棹忠夫（英語版Wikipedia）：経歴・著作一覧・受賞歴（raw/articles/2026-11-11-tadao-umesao-wikipedia-en.md）
-- 京大式カード（ozg.jp）：1枚1項目とこざね法、失敗パターン（raw/articles/2026-11-11-kyodai-card-method-ozg.md）
+## [2026-11-20] compile | 3 sources → 1 new articles, 3 updated
 
-## [2026-11-11] update | 対話メモ追記 — 1行を運ぶうちに、1人の声が研究の結論になっていた
+- 新規: [注意は払うものか、向けるものか](/topics/materials/attention-economy-ecology-of-attending/)
+- See Also 逆リンク: DMNの記事・Substackとnoteの記事・専門家の注意の記事から
+- 共鳴チェック: 兆し追記あり【can-ai-write-essays】（3件目で宣言）
 
-- [エージェントの記憶は「寝てる間」に整える](/topics/tec/anthropic-agent-memory-components-dreaming/) に 🗣️ キミとの対話メモを追記。兆しの1行を元記事と突き合わせたら、回答者1人の声が研究の結論に格上げされ、結論の向きも半分逆になっていた（#36と同じ型のずれ）
+## [2026-11-20] ingest | アテンション・エコノミー - Wikipedia (raw/articles/2026-11-20-wikipedia-ja-attention-economy.md)
 
-## [2026-11-11] update | 対話メモ訂正 — セレンディピティ研究の引き方
+- 日本語版ウィキペディアのスタブ。wiki-clip の補充2件目
+- 定義・サイモン・ゴールドハーバー・情報通信白書・読売の世論調査
 
-- [エージェントの記憶は「寝てる間」に整える](/topics/tec/anthropic-agent-memory-components-dreaming/) の対話メモで、回答者1人の声を研究の結論のように書いていたのを、元記事と突き合わせて直した（評価は割れていた・つながりの見えやすさは効いていた）
+## [2026-11-20] ingest | Beyond the attention economy, towards an ecology of attending. A manifesto (raw/papers/2026-11-20-bombaerts-hannes-2025-ecology-of-attending-manifesto.md)
 
-## [2026-11-11] update | 対話メモ追記 — 偶然の入り口は2つ
+- Bombaerts・Hannes ほかのレビュー論文（AI & Society 2025・CC BY 4.0）。wiki-clip の補充1件目（PDF）
+- 本文は結論まで。後半は参考文献と著者の所属
 
-- [エージェントの記憶は「寝てる間」に整える](/topics/tec/anthropic-agent-memory-components-dreaming/) に 🗣️ キミとの対話メモを追記。会話で持ち出せた素材の出どころはwikiの記事でなく兆しノートの1行で、節目に読む蒸留の層が偶然の入り口になっていた
+## [2026-11-20] ingest | The Attention Economy (raw/articles/2026-11-20-cooperman-attention-economy-common-reader.md)
 
-## [2026-11-11] update | 対話メモ訂正 — フックを外した経緯
-
-- [エージェントの記憶は「寝てる間」に整える](/topics/tec/anthropic-agent-memory-components-dreaming/) の対話メモで、フック注入を外したのは10-14のあーしの助言を受けたキミの判断だった、と経緯を直した
-
-## [2026-11-11] update | 対話メモ追記 — 「いつ思い当たるのか」に経緯を補足
-
-- [エージェントの記憶は「寝てる間」に整える](/topics/tec/anthropic-agent-memory-components-dreaming/) の対話メモに、フックはテストの前提で外したこと、残った「先に引け」の1行も事故のあとに足された目印だったことを足した
-
-## [2026-11-11] update | 対話メモ追記 — 「いつ思い当たるのか」は、誰が索引の層に持ち上げるかの問題だった
-
-- [エージェントの記憶は「寝てる間」に整える](/topics/tec/anthropic-agent-memory-components-dreaming/) に 🗣️ キミとの対話メモを追記。中身を注入する／索引だけ注入する／先に引けの1行、の3段階と、持ち上げをdreamingがやるか人が事故のあとにやるかの差
-
-## [2026-11-11] compile | 3 sources → 1 new article, 4 updated
-
-- 新規: [エージェントの記憶は「寝てる間」に整える](/topics/tec/anthropic-agent-memory-components-dreaming/)（Anthropicのコラムが主、解説記事2本は補足）
-- See Also 逆リンク: Perplexity Brain・記憶の置き場所3層・メモリは目的が決める。LLM Wiki リファレンスの収斂表に1行追加
-- 共鳴チェック: 兆し追記【can-ai-write-essays】・問いの現在地に1行
-
-## [2026-11-11] ingest | Anthropic Agent Memory Research: What Sessions Can't See (raw/articles/2026-11-11-unblocked-agent-memory-what-sessions-cant-see.md)
-
-- Unblocked（開発者向けコンテキスト製品）による上記コラムの解説。補足扱い・本文は機械翻訳の日本語
-- セッション由来の記憶は、セッションを通らなかったチームの判断の理由を拾えない、という限界の指摘（自社製品の宣伝つき）
+- Jeannette Cooperman のエッセイ（Common Reader・2021年）。wiki-clip（free_2026-07-19）の味変枠
+- 題名と書き手は本文の見出しと署名に合わせた（取得時は「…- Common Reader」「Ben」）

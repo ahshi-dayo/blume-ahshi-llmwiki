@@ -2,7 +2,7 @@
 title: "百合の成熟は、男性不在アニメを後押ししたか ── 探した因果と、見つかった時差"
 tags: [yuri, male-absent-anime, yuruyuri, verena-maser, madoka-magica, k-on, watanare, kirara-genre, business-strategy]
 date: 2026-08-13
-updated: 2026-08-13
+updated: 2026-11-22
 sources: [raw/papers/2026-08-13-maser-yuri-genre-dissertation-chapter6-7.md, raw/articles/2026-08-13-mikami-teren-watanare-interview-denfaminico.md, raw/articles/2026-08-13-anime-feminist-history-why-call-yuri.md, raw/articles/2026-08-13-anime-feminist-yuri-demographics-readership.md, raw/notes/2026-08-13-frankhecker-evolutionary-theory-of-yuri.md, raw/notes/2026-08-13-iida-madoka-magica-jiten-note.md, raw/notes/2026-08-13-saki-maki-k-on-what-was-it-2025.md, raw/notes/2026-08-13-nakamorikzs-manga-time-kirara-market-analysis.md, raw/notes/2026-08-13-ratchinco-why-no-heroic-heroine-anime.md, raw/notes/2026-08-13-yuri-genre-history-anond-2019.md, raw/notes/2026-08-13-yuri-eigyou-fujoshi-eigyou-anond-2023.md, raw/articles/2026-08-13-animeanime-yuri-popularity-poll-2026.md, raw/articles/2026-08-12-yuri-genre-wikipedia.md]
 confidence: medium
 summary: "『百合ジャンルの商業的成熟が、男性主人公不在アニメの企画を後押ししたのでは』という仮説を、Verena Maser博士論文の一次インタビューを中心に検証する。核心の因果は裏付けられなかったが、代わりに『百合ジャンル自体、2010年代後半までは商業的にまだ若く、企画が通りにくいジャンルだった』という時系列の逆説が見つかった。"
@@ -115,6 +115,7 @@ BLジャンルとの比較では、「腐営業」という対になる語も存
 - [代行バトルの解消パターン ── 『僕』を強くする系譜と『僕』を消す系譜](/topics/materials/daiko-battle-resolution-patterns/) ── 「僕を消す系譜」の土壌として百合ジャンルに触れた前回記事。この記事はその「片方向の因果」の宿題（逆方向の検証）を引き継ぐ
 - [セカイ系・なろう系・オタクに優しいギャル ── 「オタクと現実」を処理する物語装置の系譜](/topics/materials/otaku-friendly-gyaru-device/) ── 「関係性を明示せず、想像・解釈の余地を残す」という本記事の核心的な設計原理と、無痛コンテンツ志向・少女同士配置の議論が直接重なる
 - [戦闘美少女の精神分析 ── ファリック・ガール論は独自論か、系譜の一部か](/topics/materials/sento-bishoujo-phallic-girl/) ── 本田透の「代行バトル」論の出典元。男性不在系譜のさらに手前にある構造
+- [ハニワのアイドル曲と、VTuberの歌 ── どっちが先だったかを年表で並べる](/topics/materials/honeyworks-idol-songs-vtuber-timeline/) ── 「片方の流行が、もう片方を後押ししたか」を年表で確かめる同じ型の記事。あちらでは、同時に見えたのは始まりじゃなく出会いの時期だった
 
 ## Sources
 

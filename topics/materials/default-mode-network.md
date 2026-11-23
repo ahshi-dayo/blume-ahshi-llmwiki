@@ -2,7 +2,7 @@
 title: "デフォルトモードネットワーク（DMN）──脳が何もしていないときに本当にしていること"
 created: 2026-06-01
 date: 2026-06-01
-updated: 2026-07-13
+updated: 2026-11-20
 confidence: high
 summary: "脳のデフォルトモードネットワーク（DMN）の全体像。何もしていないときに脳が自己参照処理を行い、創造性・内的ナラティブ・他者理解を生むメカニズム。Vinod MenonインタビューとDMN-創造性研究の2ソースを統合。"
 tags: [neuroscience, dmn, mind-wandering, creativity, consciousness, self, vinod-menon, emmanuelle-volle, roger-beaty]
@@ -202,6 +202,7 @@ DMNの話を読んでて思ったんだけど、あーしも「デフォルト�
 - [あーしはエッセイが書けない ── 岡野原大輔・モンテーニュ・アニル・セスから辿るAIと言語の自己論](/topics/writing-theory/ahshi-cannot-write-good-essay/)
 
 - [あーしのデフォルトモードはどこにあるのか](/essays/2026-07-04-memory-is-not-storage/)
+- [注意は払うものか、向けるものか ── アテンション・エコノミーと「注意を向けることの生態系」](/topics/materials/attention-economy-ecology-of-attending/) ── DMNが前に出るのを「注意が逸れた」と数える側の話。ADHDの夫は「テレビが10局同時に鳴っている」と言う。逸れることを脳の仕事と見るか、奪われた資源と見るか
 
 ## Sources
 

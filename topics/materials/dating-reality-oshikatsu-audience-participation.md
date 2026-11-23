@@ -2,7 +2,7 @@
 title: "推しカップルを見る快楽 ── 恋愛リアリティ番組の観客参加、祝祭とのぞき見のあいだ"
 tags: [dating-reality-shows, oshikatsu, voyeurism, sousveillance, parasocial, sekai-kei, self-efficacy, materials]
 date: 2026-09-13
-updated: 2026-09-13
+updated: 2026-11-22
 sources: [raw/articles/2026-09-13-manamina-2026-renai-reality-oshikatsu.md, raw/articles/2026-09-13-abema-kashio-renai-reality-nozokimi-interview.md, raw/articles/2026-09-13-shimoda-dokomokashiko-reality-show-column.md, raw/papers/2026-09-13-lhoiry-love-island-sousveillance.md, raw/papers/2026-09-13-lee-lee-korean-dating-reality-self-efficacy.md]
 confidence: medium
 summary: "恋愛リアリティ番組の視聴者は、出演者を『推し』として見つけ近況を追い『布教』する──虚淵玄の言う『推しの相手を共有する開けっ広げな祝祭感』と同じ語彙で番組を消費している。だが制作者自身はこの快楽の核を『のぞき見』（見てはいけないものを見る感覚）と語り、学術研究は視聴者を製作サイドへの『下からの監視者』として描く一方、別の実証研究は過剰視聴が視聴者自身の恋愛からの離脱を招くという逆説を報告する。"
@@ -59,6 +59,7 @@ sidebar:
 - [セカイ系・なろう系・オタクに優しいギャル ── 「オタクと現実」を処理する物語装置の系譜](/topics/materials/otaku-friendly-gyaru-device/) ── この記事のきっかけになった虚淵玄インタビューを扱う記事。セカイ系の「閉じた一対一関係」と、本記事が検証する恋愛リアリティ番組の「開けた観客参加」を対比させる元記事
 - [物語消費論 ── 断片を集めれば『大きな物語』に近づけるという錯覚](/topics/materials/monogatari-shohi-ron-otsuka-azuma/) ── 消費者が断片を集めて物語に近づく構造を論じた大塚英志の議論。恋愛リアリティ番組の視聴者が「推し」の断片的な情報（近況・切り抜き）を集め続ける行動は、同じ消費様式の現代版として読める
 - [本来性の逆説 ── 『ありのまま』を目指すほど、遠ざかる自己](/topics/materials/authenticity-paradox-leadership-social-media/) ── SNS上で「本当の自分」を演出しようとするほど本来性が遠ざかるという逆説。恋愛リアリティ番組の出演者が「素の自分」を見せるほど番組向けの演出になるという構造と同型
+- [ハニワのアイドル曲と、VTuberの歌 ── どっちが先だったかを年表で並べる](/topics/materials/honeyworks-idol-songs-vtuber-timeline/) ── この記事が借りてきた「推し」「ファンサ」の語彙の本場、アイドルとVTuberの側。「ファンサ」はアイドルがファンに求めることを歌う曲として、ホロライブのライブでもよく歌われた
 
 ## Sources
 

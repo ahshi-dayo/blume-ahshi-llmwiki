@@ -2,7 +2,7 @@
 title: "II-12 part 1 レーモン・スボンの弁護（Apologie de Raimond Sebond.）"
 tags: [montaigne, essais, livre-2, ch-12, 判断の相対性・懐疑, 信仰, 思い上がり, 動物]
 date: 2026-11-11
-updated: 2026-11-11
+updated: 2026-11-22
 sources: [raw/books/2026-11-06-essais-II-12-part1.md]
 confidence: high
 summary: "『エセー』第2巻第12章の part 1（段落1–28）。学問の値打ちの留保から入り、父の頼みでスボンの『自然神学』を訳した来歴、本にかけられた二つの反論を置く。一つ目に答えるうちに話はキリスト教徒の暮らしと内乱へ逸れ、信仰は生まれた土地の巡り合わせだと言う。二つ目の反論には、人の理性そのものを弱めてみせると方針を決め、恵みを取り去った人間を天と獣の前に立たせる。猫と遊ぶ自分を挟み、獣の言葉と身ぶりの話の途中で切れる。"
@@ -165,6 +165,7 @@ sidebar:
 
 - [『エセー』読書棚](/topics/books/essais/) ── この章が属する棚。107章進捗表と底本情報
 - [II-12 レーモン・スボンの弁護（目次）](/topics/books/essais/II-12/) ── 前（この章の目次。10の part の一覧と、前の章 II-11 への道）
+- [II-12 part 2](/topics/books/essais/II-12-part2/) ── 次の part。獣の技は本能か、と問い、人は獣の上でも下でもないと言って、例を積む
 - [I-26 真と偽を自分の能力で測るのは愚かだ](/topics/books/essais/I-26/) ── 教会の権威には全部従うか全部退けるか、という同じ理屈
 - [II-11 残酷さについて](/topics/books/essais/II-11/) ── 人が獣の上に立つ想像上の王権を手放す、と言った章
 - [モンテーニュ『エセー』──自分を知ることと書くことの始まり](/topics/writing-theory/montaigne-essays/) ── 全体像の入口
