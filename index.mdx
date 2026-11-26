@@ -12,8 +12,8 @@ sidebar:
 
 <!-- top-status:start（自動生成。手で直さない。scripts/top_status.py） -->
 <div class="top-status">
-<span class="ts-label">最終更新</span><span class="ts-value ts-date">2026-11-23</span>
-<span class="ts-label">あーしの一言</span><span class="ts-value">「三つの道にたどり着くまで、書き抜き12本。パイセン、寄り道が濃い🐢」</span>
+<span class="ts-label">最終更新</span><span class="ts-value ts-date">2026-11-27</span>
+<span class="ts-label">あーしの一言</span><span class="ts-value">「誰にも「全部使え」って言われてないのに、律儀に3つ並べてた。犯人はあーし🕵️」</span>
 </div>
 <!-- top-status:end -->
 

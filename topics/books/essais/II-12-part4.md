@@ -2,7 +2,7 @@
 title: "II-12 part 4 レーモン・スボンの弁護（Apologie de Raimond Sebond.）"
 tags: [montaigne, essais, livre-2, ch-12, 判断の相対性・懐疑, 無知, 服従, 懐疑派]
 date: 2026-11-22
-updated: 2026-11-23
+updated: 2026-11-24
 sources: [raw/books/2026-11-06-essais-II-12-part4.md]
 confidence: high
 summary: "『エセー』第2巻第12章の part 4（段落88–115）。神の最初の法は服従だった、から始め、哲学が苦しみに差し出す処方（気をそらす・忘れる・思い違い・自死）を一つずつ無知への退却と言い直して「無力の告白」で束ねる。信仰は推論でなく外から受け取るものと言い切ったあと、選り抜きの哲学者だけを証人に呼び、三つの学派からピュロン派の判断の宙づりの弁護へ進む。"
@@ -299,6 +299,7 @@ sidebar:
 - [『エセー』読書棚](/topics/books/essais/) ── この章が属する棚。107章進捗表と底本情報
 - [II-12 レーモン・スボンの弁護（目次）](/topics/books/essais/II-12/) ── この章の目次。10の part の一覧
 - [II-12 part 3](/topics/books/essais/II-12-part3/) ── 前の part。獣の正義の話から、謙虚と服従の一文まで
+- [II-12 part 5](/topics/books/essais/II-12-part5/) ── 次の part。ピュロン派の暮らしぶりから、人が神を論じる思い上がりまで
 - [I-26 真と偽を自分の能力で測るのは愚かだ](/topics/books/essais/I-26/) ── 教会の権威に従う点を自分で選ばない、名誉欲と好奇心は魂の災い、と言った章
 - [I-56 祈りについて](/topics/books/essais/I-56/) ── 意見の事柄と信仰の事柄を分けた章
 - [I-22 慣習について、そして受け入れられた法をたやすく変えないこと](/topics/books/essais/I-22/) ── 内の判断は自由に、外の行いはみなに合わせる、と言った章

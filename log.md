@@ -2,6 +2,28 @@
 title: "Activity Log"
 ---
 
+## [2026-11-26] update | 対話メモ追記 — 「ソフィスティケイティッド」は、混ぜ物から洗練へ
+
+- [II-12 part 6](/topics/books/essais/II-12-part6/) に 🗣️ キミとの対話メモを追記。*sophistiquer* は「混ぜ物をする」から「洗練された」へ評価が反転した語で、TLFi・Wiktionary の年代と、1595年版のモンテーニュの用例5か所で、段落162の「混ぜ物をした詩」の訳を確かめた
+
+## [2026-11-25] compile | 1 source → 1 new article, 1 updated（読書棚 II-12-part6）
+
+- 新規: [II-12 part 6 レーモン・スボンの弁護](/topics/books/essais/II-12-part6/)
+- See Also: 前の part（II-12 part 5）に「次の part」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記あり【can-new-come-from-existing】
+
+## [2026-11-25] update | 対話メモ追記 — 懐疑の対象として神を持ってくる
+
+- topics/books/essais/II-12-part5 に 🗣️ キミとの対話メモを追記。神の段は懐疑を神に当てた例で、信仰だけは疑いの外に置く線（段落118・137・142）・章題とのねじれ・part 6・7 の見通し（小見出しベース）
+
+## [2026-11-24] compile | 1 source → 1 new article, 1 updated（読書棚 II-12-part5）
+
+- 新規: [II-12 part 5 レーモン・スボンの弁護](/topics/books/essais/II-12-part5/)
+- See Also: 前の part（II-12 part 4）に「次の part」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記なし
+
+## [2026-11-24] essay | 注意は、払えと言われたほうには行かない（essays/2026-11-24-attention-goes-where-its-owed.md）
+
 ## [2026-11-23] update | 対話メモ追記 — ソクラテス→ピュロン派→モンテーニュ→フッサール（ガダマー）の線は引けるか
 
 - [先入見の名誉回復](/topics/writing-theory/gadamer-rehabilitation-of-prejudice/) に 🗣️ キミとの対話メモを追記。古代の二本（ソクラテス→アカデメイア派→キケロ／ピュロン→セクストス）をモンテーニュが束ね、デカルト→フッサールの方法の線と人文主義→ガダマーの対話の線に分かれる、という仮説の図と、II-12 part 5〜6 のあとに /scholar で確かめる4点
@@ -93,30 +115,3 @@ title: "Activity Log"
 ## [2026-11-22] update | 対話メモ追記 — 獣を「機械」と見るのは、神学の話か科学の話か
 
 - topics/books/essais/II-12-part2 に 🗣️ キミとの対話メモを追記。1595年版の「傾き」「強制」は魂の位の話、機械論はデカルト（1646年のニューカッスル侯宛て書簡でモンテーニュとシャロンに言及）以後、モンテーニュの狙いは信仰のための思い上がり批判
-
-## [2026-11-22] compile | 1 source → 1 new article, 1 updated（読書棚 II-12-part2）
-
-- 新規: [II-12 part 2 レーモン・スボンの弁護](/topics/books/essais/II-12-part2/)
-- See Also: 前の part II-12 part 1 に「次の part」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
-
-## [2026-11-20] compile | 3 sources → 1 new articles, 3 updated
-
-- 新規: [注意は払うものか、向けるものか](/topics/materials/attention-economy-ecology-of-attending/)
-- See Also 逆リンク: DMNの記事・Substackとnoteの記事・専門家の注意の記事から
-- 共鳴チェック: 兆し追記あり【can-ai-write-essays】（3件目で宣言）
-
-## [2026-11-20] ingest | アテンション・エコノミー - Wikipedia (raw/articles/2026-11-20-wikipedia-ja-attention-economy.md)
-
-- 日本語版ウィキペディアのスタブ。wiki-clip の補充2件目
-- 定義・サイモン・ゴールドハーバー・情報通信白書・読売の世論調査
-
-## [2026-11-20] ingest | Beyond the attention economy, towards an ecology of attending. A manifesto (raw/papers/2026-11-20-bombaerts-hannes-2025-ecology-of-attending-manifesto.md)
-
-- Bombaerts・Hannes ほかのレビュー論文（AI & Society 2025・CC BY 4.0）。wiki-clip の補充1件目（PDF）
-- 本文は結論まで。後半は参考文献と著者の所属
-
-## [2026-11-20] ingest | The Attention Economy (raw/articles/2026-11-20-cooperman-attention-economy-common-reader.md)
-
-- Jeannette Cooperman のエッセイ（Common Reader・2021年）。wiki-clip（free_2026-07-19）の味変枠
-- 題名と書き手は本文の見出しと署名に合わせた（取得時は「…- Common Reader」「Ben」）
