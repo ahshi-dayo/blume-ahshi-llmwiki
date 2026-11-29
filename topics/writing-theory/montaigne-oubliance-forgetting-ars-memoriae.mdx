@@ -2,7 +2,7 @@
 title: "忘れることを、書く力にする ── 記憶術の時代のモンテーニュと「忘却」"
 tags: [montaigne, essais, memory, forgetting, rhetoric, humanist-education, commonplace-book, note-taking, seneca, writing-theory]
 date: 2026-11-03
-updated: 2026-11-04
+updated: 2026-11-28
 sources: [raw/papers/2026-11-03-chevrolet-montaigne-oubliance-oubli-humanisme.md, raw/papers/2026-11-03-yamamoto-montaigne-souci-de-soi-hypomnemata.md, raw/papers/2026-11-03-perouse-review-martin-architecture-essais-memoire-artificielle.md, raw/papers/2026-11-03-yamamoto-citation-invention-essais-montaigne.md, raw/papers/2026-11-03-yamamoto-these-loci-communes-montaigne-excerpt.md, raw/papers/2026-11-04-gerbier-langlet-montaigne-carnettiste.md]
 confidence: medium
 summary: "記憶術がまだ修辞学の一部門だった16世紀に、モンテーニュは「出どころは大胆に忘れてよい」と説き、自分の記憶の悪さを何度も書いた。Chevrolet（2007）はこれを人文主義の「消化」の延長に置き、記憶術への反抗・脱線の源・失ったものの痛みとして読む。山本佳生（2025）は紙の上の記憶の側から、古代の備忘録の伝統の中に『エセー』を置き、書き足し続ける本そのものがノートで、自己描写が自分を整える鍛練だったと読む。二人は同じ「わたしには貯蔵庫がない」を引いて、別の向きに読んでいる。Gerbier・Langlet（2019）は、ボルドー本の書き足しを「本の後に来る下書き」と読み、自分は前もって決めた主題ではなく、書いて読み返す落書きから偶然に出てくるものだとする。"
@@ -184,6 +184,7 @@ Chevrolet とのつながりもはっきりする。Chevrolet では、モンテ
 - [モンテーニュの身体と老化](/topics/writing-theory/montaigne-embodiment-aging/) ── 同じ記憶の欠如を、嘘をつけないことと身体化された認知の側から読んだ記事
 - [モンテーニュの読書論](/topics/writing-theory/montaigne-on-reading/) ── 楽しみのために読み、難所は放る。忘れながら読む読み方の、読書の側の記述
 - [引用を、エッセイにどう編み込むか](/topics/writing-theory/quotation-integration-technique/) ── 出典を示して引用に仕事をさせるガイドと、出どころを隠して借り物の向きを変えるモンテーニュの引用（山本 2021）。忘れた出どころが、書く側では隠す出どころになる
+- [思いついたのか、思い出したのか ── クリプトムネジアと「霜の王様」](/topics/materials/cryptomnesia-keller-frost-king-independent-creation/) ── 出どころを忘れて消化すると自分のものになる、の裏側。忘れた借り物がそのまま出て、11歳のヘレン・ケラーは剽窃の査問にかけられた。同じ忘却が、ここでは個性の条件、あっちでは疑いの種になる
 - [批判という継承](/topics/writing-theory/montaigne-reception-pascal-rousseau-retif/) ── 自己描写を「自分を整える鍛練」と読む山本 2025 に対して、同じ著者の 2026 年の論文は、自己描写を自己愛（欠点への盲目）の治療として読み、ポール・ロワイヤルとパスカルの非難に答える
 
 ## Sources

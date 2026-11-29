@@ -2,7 +2,7 @@
 title: "II-12 part 6 レーモン・スボンの弁護（Apologie de Raimond Sebond.）"
 tags: [montaigne, essais, livre-2, ch-12, 判断の相対性・懐疑, 信仰, 思い上がり, 迷信]
 date: 2026-11-25
-updated: 2026-11-26
+updated: 2026-11-27
 sources: [raw/books/2026-11-06-essais-II-12-part6.md]
 confidence: high
 summary: "『エセー』第2巻第12章の part 6（段落144–162）。神を人に似せて敬う生贄の目録から、神の本性に人のものを当てると汚すという原理を立て、規則は人を縛っても神を縛らないと言う。言葉の弱さから銘「Que sais-je?」に着き、神を人の型で作る例を神格化・論証・三万六千の神々まで積んでから、自然のことなら少しは分かるかと一段下り、太陽の材質も天球の装置も人の作り物だ、哲学は詩だ、まで。"
@@ -190,6 +190,7 @@ sidebar:
 - [『エセー』読書棚](/topics/books/essais/) ── この章が属する棚。107章進捗表と底本情報
 - [II-12 レーモン・スボンの弁護（目次）](/topics/books/essais/II-12/) ── この章の目次。10の part の一覧
 - [II-12 part 5](/topics/books/essais/II-12-part5/) ── 前の part。ピュロン派の弁護の続きから、人が神を論じる思い上がりまで
+- [II-12 part 7](/topics/books/essais/II-12-part7/) ── 次の part。哲学が人の体にあてがった装置から、魂の正体の一覧と、魂は死ぬか死なないかの論まで
 - [I-26 真と偽を自分の能力で測るのは愚かだ](/topics/books/essais/I-26/) ── 神の意志と自然の力を、自分の力量の尺度に引き戻すなと言った章
 - [I-30 人食い人種について](/topics/books/essais/I-30/) ── 自分のところに無いものを野蛮と呼ぶ、と言った章
 - [モンテーニュ『エセー』──自分を知ることと書くことの始まり](/topics/writing-theory/montaigne-essays/) ── 全体像の入口

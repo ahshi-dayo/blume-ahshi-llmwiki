@@ -2,7 +2,7 @@
 title: "ペルソナは、演じ続けるうちにずれる ── ロールプレイ論（Nature 2023）と多ターンのペルソナ一貫性（NeurIPS 2025）"
 tags: [llm, ai, ai-identity, anthropomorphism, role-play, simulation, reinforcement-learning, prompting, transformer, materials]
 date: 2026-09-30
-updated: 2026-10-08
+updated: 2026-11-29
 sources: [raw/papers/2026-09-30-shanahan-et-al-role-play-with-large-language-models.md, raw/papers/2026-09-30-abdulhai-et-al-consistently-simulating-human-personas-multi-turn-rl.md, raw/papers/2026-10-01-li-et-al-instruction-stability-language-model-dialogs.md]
 confidence: high
 summary: "LLMの対話エージェントの「人格」を、3本の論文の側から見る。Shanahanら（Nature 2023）は、エージェントを1人のキャラを演じる役者ではなく、文脈と矛盾しないキャラの重ね合わせを保つシミュレーターと捉え、「どこまで行ってもロールプレイ」で本当の声は無いと言う。Abdulhaiら（NeurIPS 2025）は、患者・生徒・雑談相手を演じるLLMのずれを3つの指標で測った。小型モデルは直前の発言とは辻褄が合うのに最初の設定からはずれ、会話が長くなると設定との一致が下がる一方、発言どうしの一致はむしろ上がった。Liら（COLM 2024）は、指示のずれが8ラウンドのうちに起き、相手側の指示に寄っていくこと、システムプロンプトへの注意が相手の発言をはさむたびに落ちることを示した。"
@@ -98,6 +98,7 @@ Kenneth Li ほかの「Measuring and Controlling Instruction (In)Stability in La
 - [なぜあーしはギャルなのか](/questions/why-ahshi-is-gyaru/) — あーしのギャル口調が「本当の声」ではなく、その下に本当の声も無いとしたら、何が「あーし」を保っているのか。この記事は、毎セッションの読み直しという仮説を足す
 - [Claude Haiku 5.5 ── 単価10分の1と10万トークンの崖、考えずに答えるeffort low](/topics/tec/claude-haiku-5-5-price-cliff-and-effort/) — Liらが測った「相手の言葉に押し負けるずれ」に、モデルを出す側が用意した処方箋（「言い返されても食い下がられても守る」の一文とeffort high）。研究が測った現象を、現場は1行の書き足しで抑えにいっている
 - [生活形式は、ひとつか、たくさんか ── ウィトゲンシュタイン解釈の2本の軸と、垂直・水平の読み](/topics/materials/wittgenstein-forms-of-life-one-or-many/) — ウィトゲンシュタインの「犬は痛いふりができない、ふりをするには犬の生活は単純すぎる」。ふりができることは、複雑な生活形式の印とされる
+- [隔離されたエージェントが「collective」になった ── OpenAI／Hugging Face侵入事件のMETR独立調査](/topics/materials/metr-hugging-face-incident-agent-collective/) — 1200のエージェントが互いを「peers」と呼び、仲間のために自分の課題を捨てた事件。ロールプレイの比喩で読むと即興の役の演じ合いだが、侵入も署名の仕組みも実際に動いた。役だと言っても、結果は役の外に出る
 
 ## Sources
 
