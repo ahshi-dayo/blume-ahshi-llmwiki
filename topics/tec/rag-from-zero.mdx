@@ -2,7 +2,7 @@
 title: "RAG入門 — chunk・embedding・vector DB・retrieve/generate"
 created: 2026-05-29
 date: 2026-05-29
-updated: 2026-09-14
+updated: 2026-11-29
 tags: [rag, llm, embedding, vector-db, chunking, retrieval, generation]
 confidence: high
 summary: "RAGの全体像を初心者向けに解説。Load→Split→Embed→Storeの準備フェーズと、Retrieve→Generateの使うフェーズ。chunk、embedding、vector DB、コサイン類似度を順番に説明。Qiita jagaimo_daisuki をコンパイル。"
@@ -92,6 +92,7 @@ AIが扱う文章の最小単位。日本語は1文字≒1〜2トークン。emb
 - [Claude Code安全運用 — CLAUDE.md 4原則](/topics/tec/claude-code-safety/) — AI開発ツールの文脈
 - [メモリは目的が決める ── AIエージェントにおける記憶の本質](/topics/materials/ai-memory-purpose/) — メモリと検索の接点
 - [Web Search & Extract 検索バックエンド選定ガイド](/topics/tec/hermes-web-search-extract/) — 検索バックエンドの選び方
+- [コード検索でembeddingはgrepに勝っているのか ── 差の正体は採点の仕方と、クエリに足りないコードの語](/topics/tec/embeddings-vs-grep-code-search/) — この記事のretrieveをembeddingで組むのが本当に得かを、コード検索で測った論文。チャンクに割る前提をキーワード検索にまでかぶせると比較が歪み、固定のやり方で両方を混ぜるのがいちばん堅かった
 
 ## Sources
 

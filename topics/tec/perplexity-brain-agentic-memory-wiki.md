@@ -2,7 +2,7 @@
 title: "AIエージェントの記憶をWikiにする ── Perplexity Brainの設計と、実装して分かった落とし穴"
 tags: [ai-memory, perplexity-brain, llm-wiki, dream-agent, semantic-verification, mini-brain]
 date: 2026-08-27
-updated: 2026-09-19
+updated: 2026-11-29
 sources: [raw/tec/2026-08-27-perplexity-brain-agentic-memory-knowledge-wiki.md, raw/tec/2026-08-27-mini-brain-perplexity-brain-reimplementation.md]
 confidence: high
 summary: "Perplexityが2026年8月に公開した記憶システムBrain（Markdown Wiki＋wikilink/cite分離＋Dreamエージェントによるオフライン統合＋二段検証）の設計を、独立した第三者が630行のPythonで再実装・実測した記事とあわせて解説。日本語検索の破綻・検証ゲートの迂回・却下セッションの静かな欠落、そして意味的検証ゲートが正当な更新も20/20で誤却下していた実測など、公式発表だけでは見えない5つの落とし穴を示す。"
@@ -57,6 +57,7 @@ Brainは孤立した発明ではない。2026-02-12にLettaがGit追跡のContex
 - [senses ── Claude Codeのhooks・skills・定期実行だけで作る個人ナレッジ基盤](/topics/tec/claude-code-senses-personal-llm-wiki/) — 同じ原理を企業製品でなく個人開発でClaude Codeの標準機能だけを使って再現した事例
 - [AIの好奇心はどこにあるのか ── 記憶の検索式、見つけても使わないエージェント、旅botの居座る興味](/topics/tec/ai-curiosity-where-does-it-live/) — Brainが「何を残すか」の設計なら、こちらは「何を追い出し、何を浮かび上がらせるか」の設計。同じ記憶の層の裏表
 - [エージェントの記憶は「寝てる間」に整える ── Anthropicの記憶4層とdreaming実験、記憶は未来への予測だという見方](/topics/tec/anthropic-agent-memory-components-dreaming/) — BrainのDreamと同じ処理を、Anthropicが自社の評価実験で測ったもの。Brainは検証ゲートで記憶を守ろうとした。あっちは会話ログと照らし合わせて間違ったメモを直した例を出していて、記憶をどう確かめるかの答え方が違う
+- [コード検索でembeddingはgrepに勝っているのか ── 差の正体は採点の仕方と、クエリに足りないコードの語](/topics/tec/embeddings-vs-grep-code-search/) — Brainがgrepで探す設計を選んだ判断の、英語のコード検索での裏付け。embeddingの上乗せ分は公平に比べると大半が採点の仕方の産物で、BM25に識別子を足せば並ぶ。ただし語を区切れる英語の話で、落とし穴1の日本語とは前提が違う
 
 ## Sources
 

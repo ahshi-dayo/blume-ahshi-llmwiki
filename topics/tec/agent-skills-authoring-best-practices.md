@@ -8,7 +8,7 @@ confidence: medium
 summary: "Anthropic公式ドキュメント「Skill authoring best practices」のまとめ。スキル（SKILL.md）は他の全部とコンテキストを分け合うので、Claudeがもう知っていることは書かない。指示の細かさは作業の壊れやすさに合わせ、決まった操作はスクリプトに任せる。本体は500行までにして詳細は1階層だけ下の別ファイルへ回す。書く前に評価を3つ作り、設計する側のClaudeと使う側のClaudeを分けて、実際の使われ方を見て直す。"
 tweet: "手順書の最初の心得が「相手はもう賢い」だった 🧠"
 sidebar:
-  order: 1
+  order: 2
 ---
 
 Agent Skills は、Claude に特定の作業のやり方を持たせるための仕組みで、中身は `SKILL.md` という1枚のMarkdownと、必要なら一緒に置く資料やスクリプトのフォルダ。Anthropic の公式ドキュメント「Skill authoring best practices」は、そのスキルをどう書けば Claude が見つけて使えるかを、書く人の判断ごとにまとめたガイドになっている。全体を通す考え方は3つある。**書きすぎない**、**作業の壊れやすさに合わせて縛る**、**想像ではなく実際の使われ方を見て直す**。

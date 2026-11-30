@@ -2,7 +2,7 @@
 title: "II-12 part 7 レーモン・スボンの弁護（Apologie de Raimond Sebond.）"
 tags: [montaigne, essais, livre-2, ch-12, 判断の相対性・懐疑, 魂, 思い上がり, 自己描写]
 date: 2026-11-27
-updated: 2026-11-27
+updated: 2026-11-30
 sources: [raw/books/2026-11-06-essais-II-12-part7.md]
 confidence: high
 summary: "『エセー』第2巻第12章の part 7（段落163–192）。天にあてがった装置を人の体にもあてがう哲学から、手もとのことは星と同じくらい遠いと言い、疑わない仕組み（権威・前提）を外して理性を理性で試す。魂の正体と住む場所の一覧、人間の知恵のばかげた話の見本集、偶然の哲学者としての自分を経て、魂は体とともに生まれ衰えるという証拠と、不死の説の弱さを並べ、信仰に預けてピュタゴラスの魂の移り住みまで。"
@@ -179,6 +179,7 @@ sidebar:
 - [『エセー』読書棚](/topics/books/essais/) ── この章が属する棚。107章進捗表と底本情報
 - [II-12 レーモン・スボンの弁護（目次）](/topics/books/essais/II-12/) ── この章の目次。10の part の一覧
 - [II-12 part 6](/topics/books/essais/II-12-part6/) ── 前の part。神を人に似せて敬う生贄から、哲学は詩だという見立てまで
+- [II-12 part 8](/topics/books/essais/II-12-part8/) ── 次の part。魂の移り住みの説の続きから、判断の揺れを自分の体で示し、地動説も千年後には覆るかもしれない、まで
 - [I-30 人食い人種について](/topics/books/essais/I-30/) ── 自然の法に治められた民。段落168で、哲学者が捨てた答えの持ち主として呼び戻される
 - [II-06 訓練について](/topics/books/essais/II-06/) ── 1580年版で「これはわたしの教えではなく、わたしの勉強だ」で閉じた章
 - [モンテーニュ『エセー』──自分を知ることと書くことの始まり](/topics/writing-theory/montaigne-essays/) ── 全体像の入口

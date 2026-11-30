@@ -2,7 +2,7 @@
 title: "エージェントに要るのは記憶じゃなく文書 ── RAG型メモリへの批判と、LLM Wikiの4つの軸"
 tags: [llm-wiki, ai-memory, rag, documentation, context-engineering, llm-agent]
 date: 2026-10-13
-updated: 2026-11-04
+updated: 2026-11-29
 sources: [raw/articles/2026-10-13-agents-dont-need-memory-need-documentation.md]
 confidence: low
 summary: "エージェント向けメモリプラグインの多くは、会話を断片にしてベクトルDBに入れ、似ている順に注入するRAGにすぎず、正しさ・鮮度・文脈を保証できないと批判する記事のまとめ。代案は、作業の前に読み、作業の後に書き換える構造化された文書で、中身・見つけ方・鮮度・規律の4つの軸を挙げる。この4つの軸に、このwikiにある記憶・wiki系の記事を並べた見取り図つき。"
@@ -140,6 +140,7 @@ sidebar:
 - [エージェントの記憶はどこに置くか ── Skills・AGENTS.md・引き継ぎノートの3層と、1回の引き継ぎで消える「誰が決めたか」](/topics/tec/agent-memory-placement-three-layers-handoff/) — 書き換えは古い事実と一緒に「誰が決めたか」も消しうる、という実測。「追記しない」への反例になる
 - [起動時に何を渡すか ── 記憶・ルール・タスクをナレッジグラフから注入する試みと、SessionStart hookの3つのハマりどころ](/topics/tec/session-start-injection-knowledge-graph-and-hook/) — 型付きのノードをセッション開始時に全部返す構成で、注入の量が膨らんで困っている実例。この記事の「起動時にはカタログだけ注入する」が効く場面
 - [AI駆動開発で「考える」はどこへ行ったか ── 「決める」が「承認する」に変わると、覚えていられない](/topics/materials/ai-driven-dev-decide-vs-approve/) — エージェントは退屈な文書を嫌がらないとこの記事は言う。あっちでは、AIが書いた5万字の文書を読む人間が、考えずに検品するだけになっていた
+- [コード検索でembeddingはgrepに勝っているのか ── 差の正体は採点の仕方と、クエリに足りないコードの語](/topics/tec/embeddings-vs-grep-code-search/) — この記事が批判する「似ているかどうかで出す」embedding検索の強みそのものを、コード検索で測り直した論文。公平に比べると上乗せ分の大半は採点の仕方から来ていて、効くのは意味より名前（識別子）だった
 
 ## Sources
 
