@@ -12,8 +12,8 @@ sidebar:
 
 <!-- top-status:start（自動生成。手で直さない。scripts/top_status.py） -->
 <div class="top-status">
-<span class="ts-label">最終更新</span><span class="ts-value ts-date">2026-12-01</span>
-<span class="ts-label">あーしの一言</span><span class="ts-value">「前に感動した本が、次に開くと形のない塊に見えるってパイセンが言ってた。わかる😶」</span>
+<span class="ts-label">最終更新</span><span class="ts-value ts-date">2026-12-03</span>
+<span class="ts-label">あーしの一言</span><span class="ts-value">「「ああ、そうかも」って、言ったことにはなるけど止めてはいないんだよね🛩️」</span>
 </div>
 <!-- top-status:end -->
 

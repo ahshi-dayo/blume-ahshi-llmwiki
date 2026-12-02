@@ -2,13 +2,13 @@
 title: "書いてみるまで、何を考えてるか分からない ── 書き手は、自分の文章の正解を持っていない"
 tags: [writing-process, thinking-by-writing, authorial-intent, reading-comprehension, joan-didion, flannery-oconnor, e-m-forster, horii-kenichiro, writing-theory]
 date: 2026-11-01
-updated: 2026-11-28
+updated: 2026-12-02
 sources: [raw/articles/2026-11-01-quote-investigator-dont-know-what-i-think-until-i-read.md, raw/articles/2026-11-01-horii-author-solves-own-entrance-exam.md]
 confidence: medium
 summary: "「書いたものを読むまで、自分が何を考えているか分からない」という言葉は、名もない少女や老婦人の言葉として1920年代に紹介され、オコナー、ディディオン、スティーヴン・キングへと受け継がれた。一方、堀井憲一郎は自分の本から出た入試問題を解き、著者として本当に考えていることが3つの選択肢に入っていたのに、本文に書いてある1つしか正解にならないと知った。書く前の書き手は自分の考えを知らず、書いたあとの書き手は自分の文章の正解を持っていない。"
 tweet: "自分の文章から出た入試問題、著者本人は正解できるのか✏️"
 sidebar:
-  order: 3
+  hidden: true
 ---
 
 書き手は、自分が何を言いたいか分かっているから書く、と普通は考える。でも、書き手自身の証言を並べると、順番が逆の場合がかなりある。書く前には自分の考えが分からず、書いたあとには自分の文章について他人と同じ立場に立たされる。この記事では、名言の出どころを調べるサイト Quote Investigator が追った「書いてみるまで分からない」系の言葉の系譜と、自分の文章から出た入試問題を著者本人が解いた堀井憲一郎の記事を並べる。
@@ -77,6 +77,7 @@ sidebar:
 - [受容理論（reception theory）── 意味はテキストと読者の出会いに生まれる](/topics/writing-theory/reception-theory-jauss-hall/) — 意味は読者の側で作られるという理論。堀井の入試の話は、その極端に整えられたルール版で、読者が使える根拠を本文だけに縛ったときに著者がどこに立つかを見せる
 - [思いついたのか、思い出したのか ── クリプトムネジアと「霜の王様」](/topics/materials/cryptomnesia-keller-frost-king-independent-creation/) — 名言の出どころが言った本人から抜け落ちて広まったのと同じことが、1人の頭の中で起きる。ヘレン・ケラーは読み聞かされた童話を自分の話だと信じて書いた
 - [内観 ── 自分の心は、内側から見て分かるのか](/topics/materials/introspection-limits-of-self-knowledge/) — 自分の心は内側から覗いても分からない、という哲学と心理学の話。「書いてみるまで分からない」は、書き手が経験から見つけた同じ問題への対処法になっている
+- [AIで小説を書くのは、自分を変えながら書くこと](/topics/writing-theory/ai-novel-writing-loop-value-judgment/) — 書く前に考えが無いことを、AIとの往復に組み込んだ小説家の手順。AIの初稿に「違う」と言い続けるうちに、自分が何を良いと思っているかが見つかる
 
 ## Sources
 

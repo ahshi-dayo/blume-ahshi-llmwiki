@@ -2,7 +2,7 @@
 title: "LLMにタグ単位でWikiページを自動生成する ── 半年運用して分かった「本文は要らない」という逆説"
 tags: [llm-wiki, tag-based-wiki, knowledge-graph, visualization, okf, andrej-karpathy, personal-knowledge-management]
 date: 2026-09-19
-updated: 2026-09-19
+updated: 2026-12-03
 sources: [raw/articles/2026-09-19-llm-wiki-tag-pages-graph-visualization.md]
 confidence: medium
 summary: "RSSリーダー・Webクリップ・バレットジャーナルの記録170ページ分をLLMがタグ単位で自動要約するWikiを半年運用した振り返り。本文（LLMが書いた要約の要約）は「ふーん」程度の価値しかなかった一方、『しばらく触れていないタグ』一覧と出典共有ベースの関連図というLLMの文章を一切使わない集計・可視化画面が最も役立ったと報告し、『分類・構造化させること』と『文章を書かせること』の価値の違いを指摘する。"
@@ -43,6 +43,7 @@ Wikiページの単位はタグで、9,000種類あるタグのうち**20件以�
 
 - [LLM Wiki パターン リファレンス](/references/llm-wiki/) — この実装が下敷きにしているKarpathyの原典パターン
 - [senses ── Claude Codeのhooks・skills・定期実行だけで作る個人ナレッジ基盤](/topics/tec/claude-code-senses-personal-llm-wiki/) — 同じくKarpathyのLLM Wikiパターンを個人実装した別事例。Claude Codeの標準機能に寄せたsensesとは対照的に、こちらは自前のRDB＋グラフDB＋ローカルLLMで構築している
+- [「勝手に育つwiki」は半分だけ本当 ── LLM Wikiを8か月運用して見えた、止まる入口と1本足のページ](/topics/tec/llm-wiki-eight-months-input-stopped/) — 同じく長期運用の振り返り。こっちは「LLMの本文が役に立たなかった」、あっちは「AIは書けたが資料を入れる人の手が止まった」。wikiの価値がLLMの書く量で決まらない、という所で合流する
 
 ## Sources
 

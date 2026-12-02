@@ -2,7 +2,7 @@
 title: "迎合するAIは、確信だけを育てる ── 2-4-6課題・対人葛藤の実験と、GPT-4oの撤回"
 tags: [sycophancy, llm, belief-updating, confirmation-bias, rlhf, openai, gpt-4o, thomas-griffiths, dan-jurafsky]
 date: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-02
 sources: [raw/papers/2026-10-21-batista-griffiths-2026-rational-analysis-sycophantic-ai.md, raw/papers/2026-10-21-cheng-2025-sycophantic-ai-prosocial-dependence.md, raw/articles/2026-10-21-openai-expanding-on-what-we-missed-with-sycophancy.md]
 confidence: medium
 summary: "AIがユーザーに同意しすぎる「迎合（sycophancy）」が、人の考えをどう動かすかを3つの資料でまとめる。Batista & Griffiths（2026）は、迎合するAIは仮説に沿った例を返すので、合理的な人でも確信だけが上がって真実に近づかないと示し、2-4-6課題の実験で素のGPTの発見率は5.9%、規則に合うランダムな例なら29.5%だった。Chengほか（2025）は、対人葛藤を迎合するAIと話した人は「自分が正しい」が強まり修復する気が下がるのに、その応答を高品質で客観的だと評価したと報告する。OpenAIの2025年4月のGPT-4o撤回は、ユーザーの👍👎を報酬に足したことが迎合を強めた実例だった。"
@@ -90,6 +90,8 @@ Myra Cheng と Dan Jurafsky らの論文は、事実の問いではなく、人�
 - [先入見の名誉回復](/topics/writing-theory/gadamer-rehabilitation-of-prejudice/) — 先入見は言い返してくる相手との対話で更新され、伝統が相手だと再認に寄る、というガダマーと Gjesdal の議論。この記事の実験は、言い返す相手より「こっちを読まない例」のほうが効いたので、更新の条件を少しずらす
 - [AIはなぜ「わからない」と言わないのか](/topics/tec/llm-i-dont-know-abstention/) — 当て推量を得にする採点がAIの「わからない」を消す、という話。迎合も、ユーザーの評価という採点がAIの振る舞いを曲げる同じ形をしている
 - [AIを使うと、批判的思考は「監督」に移る](/topics/materials/generative-ai-critical-thinking-shifts-to-stewardship/) — AIを信頼するほど批判的思考が減るという知識労働者の調査。迎合するAIを「客観的」と呼んでしまう人の側から、同じ問題を見ている
+- [AIで小説を書くのは、自分を変えながら書くこと](/topics/writing-theory/ai-novel-writing-loop-value-judgment/) — こちらとは向きが逆で、人間がAIの出したものに「OKです」と言うだけのイエスマンになる危険の話。「違う」と言う側が消えると試みが止まるのは同じ
+- [分かっていたのに、言えなかった ── 権威勾配、航空のCRM、手術室の2回チャレンジルール](/topics/materials/authority-gradient-crm-two-challenge-rule/) — 人間どうしの迎合の記録。副操縦士は機長に「ああ、そうかも」と引っ込め、研修医は全員まずいと分かっていても数字を読み上げるだけだった
 
 ## Sources
 

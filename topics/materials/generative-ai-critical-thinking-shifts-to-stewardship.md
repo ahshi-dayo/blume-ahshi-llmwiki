@@ -2,7 +2,7 @@
 title: "AIを使うと、批判的思考は「監督」に移る ── 知識労働者319人の調査と、自動化の皮肉"
 tags: [generative-ai, critical-thinking, knowledge-work, cognitive-offloading, ironies-of-automation, stewardship, lisanne-bainbridge]
 date: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-02
 sources: [raw/papers/2026-10-21-lee-2025-generative-ai-critical-thinking-knowledge-workers.md]
 confidence: medium
 summary: "CMUとMicrosoft ResearchのLeeほか（CHI'25）は、週1回以上生成AIを使う知識労働者319人から936件の実例を集め、AIを使うと批判的思考がどう変わるかを調べた。AIがうまくやると思っている作業ほど批判的思考は少なく、自分でできると思っている作業ほど多かった。批判的思考の手間は、情報を集める→確かめる、問題を解く→AIの答えを組み込む、作業する→監督する（stewardship）へ移る。冒頭でBainbridgeの「自動化の皮肉」を引く。「人間は編集者・監督者になればいい」という言い方を、監督する力はどこで育つのかという問いに戻す材料。自己申告の調査で、因果は示していない。"
@@ -73,6 +73,7 @@ sidebar:
 
 - [AI駆動開発で「考える」はどこへ行ったか](/topics/materials/ai-driven-dev-decide-vs-approve/) — 仕様の決定をAIに任せて承認するだけになったら覚えていられなくなった、というエンジニアの一人称の記録。この調査の「実行から監督へ」を、一人の人の内側から見たもの
 - [迎合するAIは、確信だけを育てる](/topics/tec/sycophantic-ai-confidence-without-discovery/) — AIを信頼すると考えなくなる、の先で、同意するAIが確信だけを上げる仕組み。法律家の「何でも同意するようにでっち上げる」の実験版
+- [分かっていたのに、言えなかった ── 権威勾配、航空のCRM、手術室の2回チャレンジルール](/topics/materials/authority-gradient-crm-two-challenge-rule/) — 監督する側が機長の席に座ると、下からの「おかしくないですか」は届きにくくなる。航空と医療が、その勾配をどう扱ってきたかの記録
 
 ## Sources
 
