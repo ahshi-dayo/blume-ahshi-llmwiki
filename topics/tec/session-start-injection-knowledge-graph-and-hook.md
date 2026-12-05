@@ -2,7 +2,7 @@
 title: "起動時に何を渡すか ── 記憶・ルール・タスクをナレッジグラフから注入する試みと、SessionStart hookの3つのハマりどころ"
 tags: [claude-code, hooks, ai-memory, handoff, context-engineering, knowledge-graph, mcp, tec]
 date: 2026-10-13
-updated: 2026-10-13
+updated: 2026-12-06
 sources: [raw/tec/2026-10-13-agent-collab-knowledge-graph.md, raw/tec/2026-10-13-claude-code-sessionstart-hook-handoff.md]
 confidence: medium
 summary: "セッションの開始時にエージェントへ状態を渡す2つの実践をまとめる。1つは記憶・共通ルール・プロジェクト間のタスクを自作のナレッジグラフ（MCPサーバー）に置き、起動時に1回の呼び出しでまとめて取ってくる構成。もう1つはClaude CodeのSessionStart hookで引き継ぎメモとgitの状態を流し込む実装手順。どちらも、/compact の後に注入した情報が消える問題と、注入量が膨らむ問題に行き当たっている。"
@@ -92,6 +92,8 @@ KGの記事でいちばん引っかかったのは、圧縮の話を「経験し
 - [Haiku 5.5に任せられるサブエージェントはどれか ── 線は「決まった形に写すだけか」、安いモデルを活かすのは報告の形](/topics/tec/haiku-5-5-subagent-roles-report-format/) — 同じ日にまとめた、エージェントの出口側（何をどんな形で報告させるか）の記事。こっちは入口側（起動時に何を渡すか）で、両方そろって1つの受け渡しになる
 - [AI駆動開発で「考える」はどこへ行ったか ── 「決める」が「承認する」に変わると、覚えていられない](/topics/materials/ai-driven-dev-decide-vs-approve/) — 何度も許可してきた確認画面で引数を見ずに通して11件消えた事故は、「承認しただけのことは覚えていない」の実例になる
 - [Claude Codeはアカウントのメールアドレスを毎回モデルに渡している ── User-Agentに乗った実例と、「使うな」では消えない値を出口で止めるフック](/topics/tec/claude-code-account-email-injection-exit-guard/) — こっちは自分で選んで起動時に入れるもの、あっちは頼んでないのに起動時に入っているもの（アカウントのメールアドレス）。注入されたものは何でも、モデルが外へ書き出せる材料になる
+- [Claude Code hooksの仕組み（公式ドキュメント）── 返事は終了コードとstdoutだけ、止められるイベントと止められないイベント](/topics/tec/claude-code-hooks-exit-code-stdout-decision/) — こっちの3つのハマりどころ（exit 2で止まらない・`CLAUDE_ENV_FILE` は追記・`compact` を入れる）を、公式の表の側から見た総論
+- [圧縮をまたいで文脈を守るClaude Code hooks ── PreCompactで退避と要約への注文、PostCompactで記録、SessionStartで戻す](/topics/tec/claude-code-compaction-hooks-save-steer-restore/) — こっちの答えは「matcherに `compact` を入れて圧縮のあとに入れ直す」まで。あっちは圧縮の前にも手を打つ。ファイルへの退避と、`PreCompact` のstdoutで要約の書き手に注文を付けること
 
 ## Sources
 

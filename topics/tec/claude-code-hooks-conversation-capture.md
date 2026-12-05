@@ -2,7 +2,7 @@
 title: "Claude Code Hooksで会話ログを蒸留する — SessionEnd起点のナレッジ捕捉設計"
 tags: [claude-code, hooks, session-end, subagent-stop, precompact, knowledge-management, automation]
 date: 2026-08-21
-updated: 2026-10-13
+updated: 2026-12-06
 sources: [raw/tec/2026-08-21-claude-code-hooks-conversation-capture.md]
 confidence: low
 summary: "Claude CodeのHooksを使い、会話ログに残る『判断の過程』を後から蒸留するパイプライン設計。SessionEndでは会話ログ本体をコピーせずパスだけキューに積み、重い処理は後回しにする。SubagentStopが最も情報を捨てている（実測中央値68.9%喪失）という指摘が核。"
@@ -73,6 +73,7 @@ Hermes Agentの`hermes-event-hooks`にも実は `subagent_stop` フックがす�
 - [起動時に何を渡すか ── 記憶・ルール・タスクをナレッジグラフから注入する試みと、SessionStart hookの3つのハマりどころ](/topics/tec/session-start-injection-knowledge-graph-and-hook/) — こっちはフックの出口側（終わりに何を拾うか）、あっちは入口側（起動時と圧縮の後に何を入れ直すか）。拾ったものを次に渡す経路の、もう半分
 - [Claude Code安全運用 — CLAUDE.md 4原則とplugin/skills設計](/topics/tec/claude-code-safety/) — 同じClaude Codeの運用文脈だが、こちらは行動制約（CLAUDE.md）、この記事は情報捕捉（Hooks）という別の軸
 - [Claude Codeはアカウントのメールアドレスを毎回モデルに渡している ── User-Agentに乗った実例と、「使うな」では消えない値を出口で止めるフック](/topics/tec/claude-code-account-email-injection-exit-guard/) — 同じフックの仕組みを、こっちは記録を拾う起点に、あっちはPreToolUse/PostToolUseで書き出しを拒む関所に使っている
+- [圧縮をまたいで文脈を守るClaude Code hooks ── PreCompactで退避と要約への注文、PostCompactで記録、SessionStartで戻す](/topics/tec/claude-code-compaction-hooks-save-steer-restore/) — こっちのフックポイント表にあるPreCompactを、拾う起点ではなく「要約で落ちる前に控えを取る」場所として使う設計。PostCompactなら要約の全文も受け取れる
 
 ## Sources
 

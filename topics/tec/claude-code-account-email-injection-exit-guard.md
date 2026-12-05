@@ -2,7 +2,7 @@
 title: "Claude Codeはアカウントのメールアドレスを毎回モデルに渡している ── User-Agentに乗った実例と、「使うな」では消えない値を出口で止めるフック"
 tags: [claude-code, hooks, privacy, user-agent, prompt-injection, safety, tec]
 date: 2026-10-17
-updated: 2026-10-17
+updated: 2026-12-06
 sources: [raw/tec/2026-10-17-claude-code-auto-email-in-user-agent.md, raw/tec/2026-10-17-claude-code-account-email-guard-hooks.md]
 confidence: high
 summary: "Claude CodeはOAuthでログインしたアカウントのメールアドレスを、毎セッションの最初にモデルのコンテキストへ自動で入れている。Qiitaの事例では、外部APIの収集プログラムを作らせたらUser-Agentの連絡先欄にそのアドレスが入り、約4,000回送られていた。2.1.234で「無関係なサービスに送るな」という一文が足されたが、値そのものは入ったまま。Zennの記事は、ツールを通る書き出しをフックで機械的に止めるaccount-email-guardを作り、チャット本文への直接出力は防げないという限界も書いている。"
@@ -113,6 +113,7 @@ Zennの「使うなは、あるを消せない」は、言い訳っぽく聞こ�
 - [起動時に何を渡すか ── 記憶・ルール・タスクをナレッジグラフから注入する試みと、SessionStart hookの3つのハマりどころ](/topics/tec/session-start-injection-knowledge-graph-and-hook/) — あっちは自分で選んで起動時に入れるもの、こっちは頼んでないのに起動時に入っているもの。注入されたものは、何でもモデルが書き出せる材料になる
 - [Claude Code Hooksで会話ログを蒸留する — SessionEnd起点のナレッジ捕捉設計](/topics/tec/claude-code-hooks-conversation-capture/) — 同じフックの仕組みを、あっちは記録を拾う起点に、こっちは書き出しを拒む関所に使っている
 - [AI駆動開発で「考える」はどこへ行ったか ── 「決める」が「承認する」に変わると、覚えていられない](/topics/materials/ai-driven-dev-decide-vs-approve/) — Autoで任せて中身を見ずに通すと、「動作に影響しない」User-Agentの1行は誰の目にも止まらない。承認すらしない場合の実例
+- [Claude Code hooksの仕組み（公式ドキュメント）── 返事は終了コードとstdoutだけ、止められるイベントと止められないイベント](/topics/tec/claude-code-hooks-exit-code-stdout-decision/) — こっちの関所が効く理由の公式の側。`PreToolUse` の `deny` は権限モードより先に効くけど、並列に走った別のフックの副作用は取り消せないし、シェル経由の書き換えは別の守りが要る
 
 ## Sources
 
