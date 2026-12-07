@@ -2,7 +2,7 @@
 title: "Claude 5.5系 ── 「毎回考えてから答える」が標準になったモデルと、タスク単価の読み方"
 tags: [claude, claude-code, opus, sonnet, model-swap, thinking, effort, prompt-caching, cost, claude-md, tec]
 date: 2026-09-29
-updated: 2026-10-08
+updated: 2026-12-06
 sources: [raw/tec/2026-09-29-claude-sonnet-5-5-building.md, raw/tec/2026-09-29-getting-the-most-out-of-opus-5-5.md, raw/tec/2026-09-29-what-a-task-costs-on-opus-5-5.md]
 confidence: medium
 summary: "2026年9月に出たClaude 5.5系（Opus 5.5・Sonnet 5.5）について、Anthropic公式ブログ3本をまとめる。共通点は、考えるかどうかをモデルが自分で決め、毎回考えてから答えること。そのため「よく考えて」と頼む指示は要らなくなり、効き目の調整はeffortで行う。費用はトークン単価ではなく、ターン数・キャッシュ読み・出力（thinkingを含む）・モデル選びで決まる。やり直しを1回減らすことが、どの節約策よりも効く。"
@@ -104,6 +104,7 @@ CLAUDE.mdはセッションの最初に文脈へ読み込まれるので、そ�
 - [Claude Haiku 5.5 ── 単価10分の1と10万トークンの崖、考えずに答えるeffort low](/topics/tec/claude-haiku-5-5-price-cliff-and-effort/) — 5.5系の3つ目。「小さいモデルは調べもの用」の小さいモデル側の事情（10万トークンを超えると全体が5倍の単価）と、lowで考えるのを省いて外す実測。effortを変えたときのキャッシュの扱いは、この記事と書かれ方が食い違う
 
 - [型は、モデルより長生きする ── パフォーマティビティ理論とペルソナベクトルが解く、キャラクター設定の生存条件](/topics/writing-theory/character-design-outlives-the-model/) — モデルが交代しても何が残るかを考えた記事。この記事は、交代が「エイリアスの付け替え」として静かに起きる仕組みの側を扱う
+- [Claude Codeの自動圧縮の窓 ── 1Mのモデルが400Kで圧縮する理由と、窓と上限は別物だということ](/topics/tec/claude-code-autocompact-window-400k/) — タスク単価の続きの話。1回の値段は毎回送り直す会話の長さで決まり、Claude Codeはそれを抑えるために、1Mの上限があっても400Kで会話を畳む
 - [Claude Code安全運用 — CLAUDE.md 4原則とplugin/skills設計](/topics/tec/claude-code-safety/) — CLAUDE.mdに何を書くかの原則。この記事の「止まりどころを指定する」「200行以内」「古い指示を点検する」は、その5.5系版の追記として読める
 - [文体は学習データでしか作れない ── 落合陽一、3.5億文字の自分の言葉でLLMをファインチューニングした話](/topics/tec/ochiai-personal-corpus-finetuning-novel/) — ハーネスの設計だけでは声は出ず、モデル自体が効くという報告。この記事の「モデル選びが全トークンの単価を決める」とは、別の軸で「モデルが決めるもの」を扱っている
 
