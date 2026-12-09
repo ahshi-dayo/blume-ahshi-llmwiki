@@ -2,7 +2,7 @@
 title: "AIの「平均」は、人間の好みでできている ── 典型性バイアスとモード崩壊、共同執筆の均質化"
 tags: [mode-collapse, typicality-bias, rlhf, output-diversity, homogenization, co-writing, llm, ai-critique, materials]
 date: 2026-09-27
-updated: 2026-10-08
+updated: 2026-12-08
 sources: [raw/papers/2026-09-27-verbalized-sampling-mode-collapse-typicality-bias.md, raw/papers/2026-09-27-padmakumar-he-writing-with-lm-content-diversity.md]
 confidence: high
 summary: "AIの文章が似通うのはなぜか。Padmakumar & He（ICLR 2024）は、人間のフィードバックで調整したInstructGPTと一緒に書くと書き手同士の論説文が似てくるが、調整前のGPT-3ではそうならないことを示した。Zhangら（ICML 2026）はその原因を、選好データの『典型性バイアス』に求める。人間の評価者は、正しさが同じなら見慣れた文章をより良いと判定する。この好みを学んだモデルは典型的な応答に集中する（モード崩壊）。ただし、複数の答えと確率を言わせるだけで、多様性は一部回復する。"
@@ -71,6 +71,7 @@ AIの文章はどれも似ている、とよく言われる。[SlopShape論文](
 - [物語の良し悪しを、機械は票から学べるか ── LitBench（EACL 2026）とRedditの読者の好み](/topics/materials/litbench-reddit-upvotes-creative-writing-judge/) — 評価者は見慣れた回答を好む、という本記事の結果の向かい側。楽しみで読むRedditの読者の票は、意外なひねりと笑いに集まった。好みの向きは読み方で変わるのかもしれない
 - [AIが書いたとは見抜けない、でも「AIが書いた」と聞くと評価が下がる](/topics/materials/ai-text-human-detection-and-label-effect/) — 読者はAIの短編のほうを高く評価した。研究者はその理由を「平均した顔は魅力的に見える」にたとえている。平均に寄った文章は、読者にも好まれてしまう
 - [採点する人は、読みやすい答案をひいきするのか ── 処理流暢性・文字の美醜効果・五段落エッセイの採点基準](/topics/writing-theory/graders-favor-legible-writing-processing-fluency/) — 評価者が典型を好む、という本記事の結果を人間の作文採点で確かめに行った記事。裏が取れたのは字の読みやすさが点数に入るところまでで、型どおりの中身がひいきされるかはまだ確かめられていない
+- [AIは書き手より、編集者として使う ── Felix Riesebergの「スロップ製造機は優れた編集者だ」](/topics/writing-theory/ai-as-editor-not-author-slop-machine/) — 本記事の論文を「AIが書き手として弱い理由」に引いた、作る側の人の実践記事。評価者の好みが平均を作るなら、AIは書かせずに読ませる側に回す、という答え方
 
 ## Sources
 

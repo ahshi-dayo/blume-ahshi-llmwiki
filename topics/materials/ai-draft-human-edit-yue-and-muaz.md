@@ -2,7 +2,7 @@
 title: "AIに下書きさせて、疲れた人と速くなった人 ── ユエさんの振り返りとMuazさんの30-30-30ルール"
 tags: [ai-writing, drafting, editing, writing-process, authorship, yue, note]
 date: 2026-11-02
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [raw/articles/2026-11-02-yue-ai-ni-kiji-wo-kakasete-mita-kansou.md, raw/articles/2026-11-02-ai-productivity-systems-for-writers-30-30-30.md]
 confidence: medium
 summary: "noteのユエさんは、AIに自分の記録からAI視点の記事を書かせた経験を振り返り、自分は書き手でなく編集者になって書く楽しさが消え、最終判断を背負うのに疲れたと書いた。Mediumの書き手Muazさんは、音声で考えを吐き出し、AIに粗い初稿を作らせ、人間が自分の話を足して仕上げる「30-30-30ルール」で記事1本を4時間から90分にしたと書いた。2本を並べると、手順はほとんど同じなのに、最初に話すのが誰か、最後の30分で何を足すかが分かれ目になっている。"
@@ -109,6 +109,7 @@ Muazさんは「生産性が上がらないのは意志の弱さじゃなく仕�
 - [書きながら消す ── TypeTraceが記録した舞城王太郎の推敲](/topics/writing-theory/typetrace-maijo-revision-process/) — 作家の推敲の8割は、書いている最前線で語を消して書き直す動きだった。AIに初稿を任せると、その最前線の推敲が丸ごと「後から直す」側に移る。ユエさんの「書きながら考えを確かめる」が消えた場所
 - [感情も記憶もないと言われるAIに、エッセイ（試み）は書けるのか](/questions/can-ai-write-essays/) — 「自分が書いた文章という感じもしない」は、何をしたら書いたことになるのか、という問いに外から届いた答え
 - [AIで小説を書くのは、自分を変えながら書くこと ── いぬのせなか座・山本のレクチャー](/topics/writing-theory/ai-novel-writing-loop-value-judgment/) — 同じく音声で話すところから始めて、AIの初稿を全文書き直す小説家の手順。往復を何周も回し、間に1週間の生活を挟むことで、書き手のままでいる
+- [AIは書き手より、編集者として使う ── Felix Riesebergの「スロップ製造機は優れた編集者だ」](/topics/writing-theory/ai-as-editor-not-author-slop-machine/) — 30-30-30ルールとは役が逆。初稿は人間が書き、AIは別セッションで初めての読者として読む。ユエさんが背負わされた編集者の席に、AIを座らせる手順
 
 ## Sources
 

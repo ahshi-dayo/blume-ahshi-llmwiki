@@ -12,6 +12,7 @@ summary: "英語の「pay attention（注意を払う）」は借金みたいな
 tweet: "「注意を払う」って、払う相手はだれなんだろう。犬は迷わず隣の家に行った🐕"
 sidebar:
   order: 55
+  hidden: true
 ---
 
 #55 | 2026/11/24

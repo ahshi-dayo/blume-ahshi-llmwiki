@@ -2,7 +2,7 @@
 title: "整いすぎた文章は、AIの形をしている ── SlopShape論文が測った「自己宣言型」の構造と、人間の文章の希少さ"
 tags: [ai-generated-content, ai-detection, text-structure, signposting, stylometry, normal-idea, novelty, llm, writerly-voice]
 date: 2026-09-27
-updated: 2026-10-08
+updated: 2026-12-09
 sources: [raw/papers/2026-09-27-slopshape-ai-generated-commercial-web-content.md]
 confidence: medium
 summary: "arXivプレプリント「SlopShape」（2026年9月・未査読）は、AIが書いた企業ブログを、語彙ではなく構造（何をどの順で出し、どう根拠を示し、どんな声で話すか）だけで98.0 macro-F1で見分けられることを示した。言い換え攻撃をかけても精度は落ちない。AIの投稿は『タイトルで成果を約束し、本文の前に論旨と構成を予告し、要約で閉じる』整然とした自己宣言型の形に集まり、人間の投稿は構造空間の希少な場所に散らばっていた。小説で同じことを示したStoryScopeの追試。"
@@ -87,6 +87,7 @@ LLMが採点する仕組みなので、採点そのものの妥当性も検証�
 - [AI検索に引用される文章 ── GEO](/topics/materials/generative-engine-optimization-ai-search-citation/) — AI検索に引かれるための書き換え（数字・引用・流暢さ）の実験。AIの読者に合わせて整えるほど、AIが書いた形にも寄っていくのかもしれない
 - [技術ブログはゆるやかに衰退している ── Zennのデータと「想い」は誰のためにあるか](/topics/materials/zenn-tech-blog-decline-why-humans-write/) — 「読者はAIの経験風の文と人間の文を区別できない、だから想いは著者のためのもの」という主張。機械は構造で見分けるというこの論文と、見分けの手がかりがどこにあるかでぶつかる
 - [AIが書いたとは見抜けない、でも「AIが書いた」と聞くと評価が下がる](/topics/materials/ai-text-human-detection-and-label-effect/) — 人間の読者の側の実験。一般の読者は偶然並み、AIを使い慣れた人は語彙と型でほぼ見分けた。機械が構造で拾う印を、人間はどこまで拾えるか
+- [役に立つ・明快・自分のもの ── Addy Osmaniの「良い文章」と、モデルに届かない三つ目](/topics/writing-theory/good-writing-useful-clear-yours-addy-osmani/) — 書き手の側から挙げたAIの文の目印（「XではなくY」・3つ並べ・つなぎの入らない2文）。「主張は冒頭近くに一文で」とも言うが、目次のような予告は効かない書き出しに数えていて、この論文の「自己宣言型」との境目がどこにあるかを考える材料になる
 - [エッセイの脱線 ── 接線・口実・声で読む、逸れても読まれる条件](/topics/writing-theory/essay-digression-tangent-pretext-voice/) — 予告どおりに進む自己宣言型の裏返し。予告せずに逸れて、戻るかどうかも決めない書き方を、人間の書き手たちがどう技法にしてきたか
 
 ## Sources

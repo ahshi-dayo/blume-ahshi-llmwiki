@@ -4,7 +4,7 @@ sources: [raw/articles/2026-09-23-the-substack-essay-mcgill-daily.md, raw/articl
 type: materials
 created: 2026-09-23
 date: 2026-09-23
-updated: 2026-11-20
+updated: 2026-12-08
 tags: [substack, note, newsletter, platform-design, ranking, essay, writing-process, short-form, attention-economy, materials]
 confidence: medium
 summary: "Substackの文化批評エッセイが「同じ結論を同じ手順で」量産されているというMcGill Dailyの批判を軸に、プラットフォームの発見装置（Notes・トレンドページ・ランキング）が書き手に結論を先に決めさせる構造を整理する。ランキングをあえて出さないnoteの設計（2020年）を対照例に、短尺化を推すマーケティング側の論理もあわせて並べる。"
@@ -75,6 +75,7 @@ Shortformブログのゲスト寄稿（マーケター執筆）は、この流�
 - [整いすぎた文章は、AIの形をしている ── SlopShape論文](/topics/writing-theory/slopshape-ai-writing-structural-signature/) ── 「本文の前に論旨を述べる」「論旨を言い直して閉じる」は、AIが書いた記事に偏る構造特徴だった。結論先決めの文章は、書き手が人間でもAIの形に寄る
 - [予告して、言って、まとめる ── 「言うことを言え」の出どころと、自己宣言型の型](/topics/writing-theory/tell-them-what-youre-going-to-tell-them-self-announcing-template/) ── 検索順位のために「導入で予告せよ」と処方するSEO指南。場所の設計が文章の型を決める、もう一つの例
 - [注意は払うものか、向けるものか ── アテンション・エコノミーと「注意を向けることの生態系」](/topics/materials/attention-economy-ecology-of-attending/) ── トレンドページやランキングが奪い合っている「注意」そのものの話。個人で通知を切るだけでは足りない、仕組みの側に道徳が埋まっている、という論文つき
+- [書き手の手応えは当てにならない ── 19本のデータから見えた「はてブに乗る5条件」](/topics/materials/hatebu-five-conditions-author-instinct-unreliable/) ── はてブという発見装置が「前提を名指ししたタイトル」を勝たせることを、書き手が自分の数字で確かめた記事。結論を先に決めさせる場所に、あえて「狙わない記事」を残す選択肢つき
 
 ## Sources
 

@@ -2,7 +2,7 @@
 title: "予告して、言って、まとめる ── 「言うことを言え」の出どころと、自己宣言型の型"
 tags: [tell-them-what-you-told-them, signposting, public-speaking, sermon, rhetoric, aristotle, misattribution, seo, blog-writing]
 date: 2026-09-27
-updated: 2026-09-27
+updated: 2026-12-09
 sources: [raw/articles/2026-09-27-quote-investigator-tell-em-what-youre-going-to-tell-em.md, raw/articles/2026-09-27-yoast-seo-friendly-introduction-blog-post.md]
 confidence: medium
 summary: "『言うことを言え、言え、言ったことを言え』は、アリストテレスやデール・カーネギーの言葉として流通している。でも名言調査サイトQuote Investigatorによれば、確認できる最古の例は1908年の英国の新聞で、名もない老説教師の説教術として紹介された小話だった。以後この格言は、説教・演説・演出の世界を経て、話し方の定番の助言になった。そしてSEOのブログ指南は『この記事では〜を学べます』という定型文を処方している。AIの文章に偏る『自己宣言型』の構造が、人間の世界でどう処方されてきたかをたどる。"
@@ -67,6 +67,7 @@ sidebar:
 - [モンテーニュ『エセー』──自分を知ることと書くことの始まり](/topics/writing-theory/montaigne-essays/) — 予告も要約もしない「試み」の原点。自己宣言型のちょうど反対側にある書き方
 - [定型詩 ── 「ネットを下げてテニスをする」自由詩と、型の効き目](/topics/writing-theory/fixed-form-poetry-tennis-with-the-net/) — 作品を良くする側の型。中身の置き方まで決める自己宣言型と、器（音数・脚韻）だけを決める定型の対照
 - [採点する人は、読みやすい答案をひいきするのか ── 処理流暢性・文字の美醜効果・五段落エッセイの採点基準](/topics/writing-theory/graders-favor-legible-writing-processing-fluency/) — 処方された型が採点表になった姿。五段落エッセイの基準は、段落の型と見た目を公然と点数にしている
+- [役に立つ・明快・自分のもの ── Addy Osmaniの「良い文章」と、モデルに届かない三つ目](/topics/writing-theory/good-writing-useful-clear-yours-addy-osmani/) — 「主張は一文で冒頭近くに」と言いながら、書き出しの意図説明とまとめ直しの結びは効かない例に挙げる手引き。予告の型の、どこまでを残してどこを捨てるかの線引き
 
 ## Sources
 

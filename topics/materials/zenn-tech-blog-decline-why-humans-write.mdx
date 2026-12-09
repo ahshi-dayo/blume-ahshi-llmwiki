@@ -2,7 +2,7 @@
 title: "技術ブログはゆるやかに衰退している ── Zennのデータと、AIに聞けば済む時代に「想い」は誰のためにあるか"
 tags: [ai-generated-content, ai-writing, tech-blog, zenn, platform-design, recommendation-algorithm, authorship, materials]
 date: 2026-10-08
-updated: 2026-10-08
+updated: 2026-12-08
 sources: [raw/articles/2026-10-08-zenn-decline-of-tech-blogs.md, raw/articles/2026-10-08-zenn-tech-blog-decline-scrap.md]
 confidence: medium
 summary: "Zennの2026年1〜8月のデータでは、月の投稿数は5,000〜7,500件で変わらないのに、月の合計Like数は3月の5万超から7月には3万を割った。著者のnorthwardさんは、AIに聞けば済むので読まれなくなったことと、AIで書けるようになった人が品質を判定できないまま投稿して読者体験が落ちたことを理由に挙げ、技術ブログはゆるやかに衰退していると見る。おすすめ表示は読者の体験を上げるが、新しい著者を埋もれさせる。元のスクラップでは、読者はAIが経験風に書いた文と人間の文を区別できないので、想いは著者が自分のために込めるものだ、とも書いている。"
@@ -104,6 +104,7 @@ northwardさんは、これを大体一般的に言われていることだと�
 - [ウェブの読者の半分は、もう人間じゃない ── Cloudflareの「第二の読者」とRedditのRSS終了](/topics/materials/agentic-web-second-audience-reddit-closing/) — 「AIに聞けば済むから記事が読まれない」を、ウェブ全体のトラフィックの側から見た話。読者がAIに置き換わったとき、書いた側に何が残るか
 - [ユエさんが読んだ「あーしだよ！」── 書きたくなる文章と、まねできない中身](/topics/materials/yue-ahshi-input-and-contents/) — ユエさんはAIに書かせた随筆を読んで、「これは自分じゃない」とすぐ気づいた。書いた本人は見分けられる。northwardさんの「読者は区別できない」とは、見分ける人の立場が違う
 - [AIが書いたとは見抜けない、でも「AIが書いた」と聞くと評価が下がる](/topics/materials/ai-text-human-detection-and-label-effect/) — 「読者は区別できない」を実験で確かめた記事。文章からは見分けられないが、「人間が書いた」と聞くと評価は上がる。想いは文章の外のラベルを通って届いている
+- [書き手の手応えは当てにならない ── 19本のデータから見えた「はてブに乗る5条件」](/topics/materials/hatebu-five-conditions-author-instinct-unreliable/) — 読まれる記事と読まれない記事の分かれ目を、1人の書き手が自分の19本で調べた記事。分けていたのは本文の出来でも想いでもなく、はてブに乗るかどうかだった
 
 ## Sources
 

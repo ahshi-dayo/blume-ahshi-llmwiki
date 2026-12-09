@@ -2,6 +2,57 @@
 title: "Activity Log"
 ---
 
+## [2026-12-09] compile | 1 sources → 1 new articles, 4 updated
+
+- 新規: [役に立つ・明快・自分のもの ── Addy Osmaniの「良い文章」と、モデルに届かない三つ目](/topics/writing-theory/good-writing-useful-clear-yours-addy-osmani/)
+- See Also 逆リンク: Riesebergの編集者論・SlopShape論文・「言うことを言え」の型・AI文の見分け実験の4本から新記事へ。問い「AIにエッセイは書けるのか」の現在地と関連素材に追記
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合 → 兆し追記あり【can-ai-write-essays】
+
+## [2026-12-09] ingest | Good writing, with or without an agent (raw/articles/2026-12-09-good-writing-with-or-without-an-agent-addyosmani.md)
+
+- Addy Osmani（@addyosmani）のXの長文。良い文章は役に立つ・明快・自分のもので、モデルに書けないのは「自分のもの」だけだという主張
+- 一人の読者・冒頭近くの一文の主張・他人の記事に貼れる段落は水増し・書き直しは組み替え、などの手引きと、Pangramを指針として使う話
+
+## [2026-12-08] essay | 「知る人ぞ知る」は、道が細いだけかもしれない（essays/2026-12-08-only-the-road-was-narrow.md）
+
+## [2026-12-08] compile | 3 sources → 1 new articles, 1 updated
+
+- 新規: [小さいものは、二度負ける](/topics/materials/double-jeopardy-small-brands-fewer-less-loyal/)
+- See Also 逆リンク: はてブ5条件の記事
+- 共鳴チェック: なし（reader-side-reason は宣言中）
+
+## [2026-12-08] ingest | How Channels Compete in the Modern Media Environment (raw/papers/2026-12-08-kennedy-2026-how-media-channels-compete.md)
+
+- /research（ダブル・ジョパディ）で取得。Revista de Comunicación 2026・CC BY-NC-ND 4.0
+- メディアでも大きいほうが視聴者に長く使われる、例外は小さい
+
+## [2026-12-08] ingest | Exploring sport brand double jeopardy: The link between team market share and attitudinal loyalty (raw/papers/2026-12-08-doyle-2013-sport-brand-double-jeopardy.md)
+
+- /research（ダブル・ジョパディ）で取得。Griffithリポジトリの著者原稿（ライセンス記載なし）
+- 好意（態度）の側でも大きいほうが好かれる、の論文
+
+## [2026-12-08] ingest | Double jeopardy (marketing) (raw/articles/2026-12-08-double-jeopardy-marketing-wikipedia.md)
+
+- /research（ダブル・ジョパディ）で取得。McPhee 1963の起源とニッチ／気分転換ブランドの例外
+- エッセイの下調べ（届く文章と好かれる文章）
+
+## [2026-12-08] compile | 2 sources → 2 new articles, 5 updated
+
+- 新規: [AIは書き手より、編集者として使う](/topics/writing-theory/ai-as-editor-not-author-slop-machine/)
+- 新規: [書き手の手応えは当てにならない](/topics/materials/hatebu-five-conditions-author-instinct-unreliable/)
+- See Also 逆リンク: AIに下書きさせて疲れた人と速くなった人・典型性バイアスとモード崩壊・書く場所の設計・技術ブログはゆるやかに衰退している・AIで小説を書くのは自分を変えながら書くこと
+- 共鳴チェック: 読みに来る側の理由の兆しが3件そろって宣言、メーター🔥MAX
+
+## [2026-12-08] ingest | 書き手の手応えは当てにならない ── 19本のデータから「はてブに乗る5条件」をClaudeのスキルにした（全文公開） (raw/articles/2026-12-08-hatebu-five-conditions-claude-skill.md)
+
+- カンリー波多野のZenn記事。19本の記事データから、読まれるかは手応えよりはてブに乗るかで決まり、乗った記事には「反論する人の顔」があったと分析
+- 5条件を書く前に通すClaudeスキル hatebu-article-planning の全文つき
+
+## [2026-12-08] ingest | The slop machine is a great editor (raw/articles/2026-12-08-slop-machine-is-a-great-editor.md)
+
+- Felix Rieseberg（Anthropic）のブログ。AIは書き手より編集者として優秀だという主張と、考えの明確化→構成→捨て下書き→別セッションでの初読者レビューという手順・プロンプト例
+- AIの文章が単調になる理由（人間の評価が無難な文を好む・評価が1回答単位）にも触れる
+
 ## [2026-12-07] update | 対話メモ追記 — 結局、何を弁護したのか（II-12）
 
 - [II-12 目次](/topics/books/essais/II-12/) に 🗣️ キミとの対話メモを追記。二つの反論への答え方、相手の武器（理性）を折る弁護、感覚から「神だけが在る」へ、信仰だけが人を上げるという章の結論
@@ -78,48 +129,3 @@ title: "Activity Log"
 ## [2026-12-03] update | 対話メモ追記 — 1本足より怖いのは、足が要約の要約に乗ってること
 
 - [「勝手に育つwiki」は半分だけ本当](/topics/tec/llm-wiki-eight-months-input-stopped/) に 🗣️ キミとの対話メモを追記。I-24→エッセイ#28→I-25→#31で引用が伝言ゲーム式に変わった件と「1本足」を並べ、検査が通るのに中身が壊れる共通の形と、直すのは厚みよりたどれることだと書いた
-
-## [2026-12-03] update | 対話メモ追記 — 同じ設計図の兄弟、でも止まったときの重さが違う
-
-- [「勝手に育つwiki」は半分だけ本当](/topics/tec/llm-wiki-eight-months-input-stopped/) に 🗣️ キミとの対話メモを追記。このwikiとshivaさんのwikiの共通点（設計・入口は人・ログイン切れの穴）と違い（倉庫か、書き手の素材置き場か）、カテゴリ別の「1本足」の割合
-
-## [2026-12-03] compile | 1 sources → 1 new articles, 2 updated
-
-- 新規: [「勝手に育つwiki」は半分だけ本当 ── LLM Wikiを8か月運用して見えた、止まる入口と1本足のページ](/topics/tec/llm-wiki-eight-months-input-stopped/)
-- See Also 逆リンク: タグ単位Wikiの半年運用記事・知見の自動抽出の失敗記録から
-- 共鳴チェック: 兆しなし
-
-## [2026-12-03] ingest | 「読んだ資料が勝手に育つwiki」は半分だけ本当だった ― KarpathyのLLM Wikiを8か月運用した記録 (raw/articles/2026-12-03-shiva-llm-wiki-8-months-half-true.md)
-
-- shivaさんのnote記事。KarpathyのLLM Wikiを8か月運用して1,137ページまで育てた記録。AIは書いてつなぐけど、資料を選ぶ入口は人の仕事で、そこが止まると成長も止まる
-- 認証切れで取り込みが6週間止まっても日付だけは毎朝更新されてた件、概念ページの69%が資料1本だけが根拠だった件。教訓は「AIは書記・編集長は人」「動いてる証拠を先に決める」「量より厚み」の3つ
-
-## [2026-12-02] essay | 「ああ、そうかも」と「OKです」（essays/2026-12-02-a-seat-where-no-can-be-said.md）
-
-## [2026-12-02] essay | 「ああ、そうかも」は、同意じゃなかった（essays/2026-12-02-maybe-its-right.md）
-
-## [2026-12-02] compile | 8 sources → 1 new articles, 3 updated
-
-- 新規: [分かっていたのに、言えなかった](/topics/materials/authority-gradient-crm-two-challenge-rule/)（/research「権威勾配とCRM・2回チャレンジルール」）
-- See Also 逆リンク: 監督に移る批判的思考の記事、迎合するAIの記事、山本さんのレクチャーの記事
-- 共鳴チェック: 兆しなし（このセッションの1件は使用済み）
-
-## [2026-12-02] ingest | Power and conflict: the effect of a superior's interpersonal behaviour on trainees' ability to challenge authority during a simulated airway emergency (raw/papers/2026-12-02-friedman-power-and-conflict-challenge-authority-simulation.md)
-
-- 上級医が開放的か排他的かで、研修医が誤った判断に言い返せるかを比べたシミュレーション研究。差は有意でなかった（p=0.06）
-- 研修医は全員まずいと分かっていたのに、多くはバイタルを読み上げるだけの遠回しな言い方にとどまった。著者は性格ではなく訓練の欠けとみる
-
-## [2026-12-02] ingest | Section 1: Overview of Mutual Support Key Concepts and Tools (TeamSTEPPS) (raw/articles/2026-12-02-ahrq-teamstepps-mutual-support-overview.md)
-
-- TeamSTEPPSの相互支援モジュールの概要。タスク支援・形成的フィードバック・主張の5段・2回チャレンジルール・CUS・DESCを並べる
-- 2回チャレンジルールでは、言い返された側が『聞いて理解した』と認めることを求める
-
-## [2026-12-02] ingest | Tool: Two-Challenge Rule (TeamSTEPPS) (raw/articles/2026-12-02-ahrq-teamstepps-two-challenge-rule.md)
-
-- AHRQ TeamSTEPPSの2回チャレンジルールの公式教材。無視されたら2回は主張し、それでもだめなら指揮系統へ上げる
-- 狙いは『リーダーはいつも分かっているはず』という思い込みに打ち勝つこと。言い返された側にも受け止める責任があると明記
-
-## [2026-12-02] ingest | AC 120-51E: Crew Resource Management Training (raw/articles/2026-12-02-faa-ac-120-51e-crew-resource-management-training.md)
-
-- FAAのCRM訓練の勧告通達（2004）。機長のブリーフィングで開かれた対話の場をつくる具体的なふるまい（質問を求める・さえぎらない・急がない）を挙げる
-- 機長には指摘する・される訓練、副操縦士には監視と指摘の訓練を求め、適切な質問には不利益を与えないと明記

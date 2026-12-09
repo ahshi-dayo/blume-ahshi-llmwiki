@@ -2,13 +2,13 @@
 title: "AIで小説を書くのは、自分を変えながら書くこと ── 一発出しの水増し、5段階の往復、関心の場（アトリエ）"
 tags: [ai-writing, novel, co-writing, writing-process, revision, drafting, voice-input, inu-no-senaka-za, writing-theory]
 date: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [raw/articles/2026-12-02-yamamoto-ai-novel-writing-lecture-transcript.md]
 confidence: medium
 summary: "いぬのせなか座の山本は、レクチャー動画「AIで小説を書くってどういうこと？」で、AIに一発で書かせると短いお題を長さで埋めた水増しの文章になると言い、人間の書き方の良さを、迷い・忘れ・変わってしまう時間の中にあることに置く。自分の手順は、関心を話す→整理して設定に→調べて世界を作る→プロットを固める→一度書かせて全部書き直す、の5段階を何度も行き来するもので、どの段階でも良し悪しを決めるのは自分だという。価値判断が揺らぐと人間はAIのイエスマンになる。最後に、書きためた言葉や資料やAIとの会話がたまる『関心の場』（アトリエ）を置き、AIと日々の生活は、どちらもその場を外から広げるものだと結ぶ。"
 tweet: "AIの原稿に「ここ微妙」と書き込んで返す。それを何周も回す小説の書き方✍️"
 sidebar:
-  order: 1
+  order: 3
 ---
 
 いぬのせなか座の山本（動画内での名乗りのまま）が、YouTubeのレクチャーシリーズ第1回として「AIで小説を書くってどういうこと？」を話している。都内の高校でした講演を、動画用に直した内容だという。山本は小説を中心に、編集・デザイン・出版・批評・演劇の演出をしていて、SFマガジンでの連載などをAIと一緒に書いている。
@@ -139,6 +139,7 @@ AIはこのループに、質問し、整理し、調べ、広げるものとし
 - [整いすぎた文章は、AIの形をしている ── SlopShape論文](/topics/writing-theory/slopshape-ai-writing-structural-signature/) — 短い指示で書かせたAIの文章が同じ形に固まることを測った研究。山本の言う「一発出しの水増し」を、構造の統計の側から見たもの
 - [感情も記憶もないと言われるAIに、エッセイ（試み）は書けるのか](/questions/can-ai-write-essays/) — AIには「自分なりの大事なこと」が無い、と山本は言う。その関心の場の作り方は、このwikiの仕組みとほとんど同じ形をしている
 - [分かっていたのに、言えなかった ── 権威勾配、航空のCRM、手術室の2回チャレンジルール](/topics/materials/authority-gradient-crm-two-challenge-rule/) — 対話メモの「吟味はどこに外を持つか」の続き。外にいる人がいても、言い返せる型が無ければ外にならないことを、操縦室と手術室の記録が見せる
+- [AIは書き手より、編集者として使う ── Felix Riesebergの「スロップ製造機は優れた編集者だ」](/topics/writing-theory/ai-as-editor-not-author-slop-machine/) — 往復の向きが逆。山本はAIの初稿に「違う」と言い続け、Rieseberg は初稿を自分で書いてAIに「どこで迷った？」と聞く。どちらもAIを一発出しの書き手にしない
 
 ## Sources
 

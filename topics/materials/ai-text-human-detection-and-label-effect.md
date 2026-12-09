@@ -2,7 +2,7 @@
 title: "AIが書いたとは見抜けない、でも「AIが書いた」と聞くと評価が下がる ── 人間の目の手がかりと、書き手のラベル"
 tags: [ai-generated-content, ai-detection, disclosure, human-evaluation, heuristics, fiction-reading, materials]
 date: 2026-10-08
-updated: 2026-10-11
+updated: 2026-12-09
 sources: [raw/papers/2026-10-08-jakesch-human-heuristics-ai-language-flawed.md, raw/papers/2026-10-08-sears-weisberg-bot-or-not-ai-stories.md, raw/papers/2026-10-08-russell-chatgpt-users-detect-ai-text.md]
 confidence: high
 summary: "AIが書いた文章を人間が当てる実験では、自己紹介文でも短編小説でも正解率は偶然並み（50%前後）だった。人は一人称・家族の話題・くだけた言葉を『人間らしさ』の手がかりにするが、それは当てにならず、逆用したAIの文は本物より人間らしく見えた。一方、書く作業でAIを日常的に使う人は、訓練なしでほぼ見分けた。そして同じ短編でも『人間が書いた』と伝えると評価が上がり、読者はAIの話を好みながらAIの話は劣ると信じていた。文章からは見分けられないのに、誰が書いたかは評価を動かす。"
@@ -87,6 +87,7 @@ Sears・Weisbergの研究1は、1,682人に短編を1本だけ読ませた。読
 - [整いすぎた文章は、AIの形をしている ── SlopShape](/topics/writing-theory/slopshape-ai-writing-structural-signature/) — 機械は構造だけで98%見分けた。人間の一般読者は偶然並み、AIを使い慣れた人は語彙と型でほぼ見分けた。見分ける側によって、見えている手がかりが違う
 - [AIの「平均」は、人間の好みでできている ── 典型性バイアスとモード崩壊、共同執筆の均質化](/topics/materials/typicality-bias-mode-collapse-homogenization/) — Searsらは、AIの話が好まれる理由を「平均した顔は魅力的に見える」にたとえた。その平均がどこから来たかの話
 - [「Twitterエッセイ」── 140字で論証するという課題](/topics/writing-theory/twitter-essay-140-characters/) — テキスト語を「逸脱」の印とみなす通説を、言語学者クリスタルはデータで退けた。くだけた言い回しを人間らしさの印とみなす思い込みと同じく、印を語の性質に求める見方が外れた例
+- [役に立つ・明快・自分のもの ── Addy Osmaniの「良い文章」と、モデルに届かない三つ目](/topics/writing-theory/good-writing-useful-clear-yours-addy-osmani/) — 書き手の側の対策。読者に「これはスロップか」と気づかれるのを恐れ、AI判定ツールPangramを推敲の点検に使う。一般の読者は見分けられないという実験とは、読者の目の見積もりが違う
 
 ## Sources
 
