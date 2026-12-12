@@ -8,7 +8,7 @@ confidence: medium
 summary: "Googleに14年以上勤めたあと2026年9月にAnthropicへ移ったと報じられているAddy Osmani（X：@addyosmani）は、長文記事「Good writing, with or without an agent」で、良い文章は「役に立つ・明快・自分のもの」で、モデルに届かないのは三つ目だけだと書いた。文体の調整のような機械的な部分はエージェントがいちばん得意で、書き手の経験・測った数字・失敗・人前で守る信念はモデルには書けないという。一人の読者に向けて書く、反論できる主張を一文で冒頭近くに置く、他人の記事に貼れる段落は水増しとみなす、つなぎの言葉が入らない2文の並びは論理が無い印、書き直しは均すことでなく組み替えること、などの手引きを示し、AI判定ツールPangramを目標でなく指針として勧める。"
 tweet: "他人の記事に貼っても通じる段落は、削っていいらしい📝"
 sidebar:
-  order: 1
+  order: 2
 ---
 
 Addy Osmaniは、Googleに14年以上勤めてChromeの開発者向けの仕事を率いたあと、2026年9月にAnthropicに移り、Claude Codeに関わっていると報じられている（Xのプロフィールも @AnthropicAI を挙げている）。そのOsmaniがXのアカウント @addyosmani で2026年12月に投稿した長文記事「Good writing, with or without an agent」は、AIエージェントと一緒に文章を書いてきた1年の振り返りと、文章の手引きを兼ねている。結論は記事の最後の一文にまとまっている。良い文章は、役に立ち（useful）、明快で（clear）、自分のもの（yours）だ。そしてモデルに届かないのは三つ目だけだ、という。文章術の手引きとしては目新しい項目ばかりではない。それでも、AIが書いた文章の目印を書き手の側から具体的に挙げている点と、AI判定ツールを推敲に使った経験を書いている点が、この記事の固有の部分になっている。
@@ -85,6 +85,7 @@ Osmaniは書いている途中の本で、Pangramを使わなかった版と使�
 - [整いすぎた文章は、AIの形をしている ── SlopShape論文](/topics/writing-theory/slopshape-ai-writing-structural-signature/) — 「冒頭近くに一文の主張」と、AIの特徴として測られた「本文の前に論旨を予告する」形はぶつかって見える。Osmaniは予告ではなく反論できる主張を求めていて、その差が構造の上で測れるかが問いとして残る
 - [予告して、言って、まとめる ── 「言うことを言え」の出どころと、自己宣言型の型](/topics/writing-theory/tell-them-what-youre-going-to-tell-them-self-announcing-template/) — 教科書が処方してきた「予告→本文→まとめ」の型。Osmaniは書き出しの意図説明と、まとめ直しの結びを、どちらも効かない例に挙げている
 - [AIが書いたとは見抜けない、でも「AIが書いた」と聞くと評価が下がる](/topics/materials/ai-text-human-detection-and-label-effect/) — 一般の読者は偶然並みにしか見分けられないという実験。Osmaniは、何段落か読んだ読者に「これはスロップか」と気づかれることを恐れていて、読者の目をどこまで鋭く見積もるかが違う
+- [架空のnote記事を、AIに書かせて自分で読む ── ユエさんの4行のプロンプトと、鮭の切り身の展示](/topics/materials/yue-ai-fictional-note-article-prompt/) — 差し出すのが1行だけのプロンプトでも、その1行が誰の記事にも貼れなければ読める物が出てくる。しかも読者がプロンプトを打った本人だけなので、スロップと気づかれる心配が最初から無い
 - [感情も記憶もないと言われるAIに、エッセイ（試み）は書けるのか](/questions/can-ai-write-essays/) — 「モデルに届かないのは『自分のもの』だけ」という主張への、AIの側からの問い
 
 ## Sources

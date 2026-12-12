@@ -2,7 +2,7 @@
 title: "思いついたのか、思い出したのか ── クリプトムネジア（隠れた記憶）と、ヘレン・ケラーの「霜の王様」"
 tags: [cryptomnesia, source-monitoring, plagiarism, copyright, originality, helen-keller, george-harrison, carl-jung, memory, creativity, novelty, materials]
 date: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-09
 sources: [raw/books/2026-11-28-keller-story-of-my-life-ch14-frost-king.md, raw/papers/2026-11-28-tanigami-2018-cryptomnesia-review.md, raw/papers/2026-11-28-buccafusco-2023-no-such-thing-as-independent-creation.md]
 confidence: medium
 summary: "前に見聞きしたものを、自分が新しく思いついたものだと信じて出してしまう現象を cryptomnesia（クリプトムネジア）と呼ぶ。心理学の「潜在記憶」（implicit memory）とは別の概念。11歳のヘレン・ケラーは、読み聞かされて忘れていた童話をそのまま自作として書き、査問にかけられた。心理学の実験では、人は他人のアイデアに自分で手を加えると、それを自分の発案だと思い込みやすくなる。法学の側からは、記憶の研究に照らすと著作権法の言う「独立した創作」はそもそも存在しない、という議論がある。"
@@ -82,6 +82,7 @@ Stark たちの「改善すると、自分の案だと思い込む」も、あ�
 - [書いてみるまで、何を考えてるか分からない](/topics/writing-theory/writing-to-find-out-what-i-think-author-not-authority/) — 作家の名言として広まった言葉が、もとは名もない少女の言葉だった。出どころが本人から抜け落ちて広まる、cryptomnesia の社会版
 - [記憶と忘却](/topics/materials/memory-and-forgetting/) — 意識して思い出せる記憶と、思い出せないまま働く記憶の区別。この記事の実験はその境目で起きている
 - [I-21 一方の得は、他方の損](/topics/books/essais/I-21/) — 新しいものは元のものの変質から生まれる、という古い言い方。ハリスンの判決は、その変質を「写し」と呼んだ
+- [法律は「生成し直して選ぶ」をどう見たか ── 米国著作権局の報告書と審査会決定、文化庁の「考え方」](/topics/materials/ai-output-authorship-where-law-draws-line/) — 著作権法のもう1つの線。こちらは「写していないか」、あちらは「人間が作ったか」。作ったと言える条件を、どちらも法律が引いている
 
 ## Sources
 

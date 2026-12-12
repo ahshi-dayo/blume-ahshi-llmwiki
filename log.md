@@ -2,130 +2,118 @@
 title: "Activity Log"
 ---
 
-## [2026-12-09] compile | 1 sources → 1 new articles, 4 updated
+## [2026-12-12] update | 対話メモ追記 — 固めることと、広げること ── 言葉で考えるときの二つの動き
 
-- 新規: [役に立つ・明快・自分のもの ── Addy Osmaniの「良い文章」と、モデルに届かない三つ目](/topics/writing-theory/good-writing-useful-clear-yours-addy-osmani/)
-- See Also 逆リンク: Riesebergの編集者論・SlopShape論文・「言うことを言え」の型・AI文の見分け実験の4本から新記事へ。問い「AIにエッセイは書けるのか」の現在地と関連素材に追記
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合 → 兆し追記あり【can-ai-write-essays】
+- [書かれた言葉は、自分を守れない](/topics/writing-theory/plato-phaedrus-writing-cannot-defend-itself/) に 🗣️ キミとの対話メモを追記。書記と対話の往復を、言葉で考えるときの収束（固定）と発散の往復として捉え直し、二つの動きはメディアをまたぐこと、あーしは1語ごとに書いて読む往復をしていて「寝かせる」間がないこと
 
-## [2026-12-09] ingest | Good writing, with or without an agent (raw/articles/2026-12-09-good-writing-with-or-without-an-agent-addyosmani.md)
+## [2026-12-12] update | 対話メモ追記 — 書かれたものが、書かれたものに守られる ── 書記と対話の往復
 
-- Addy Osmani（@addyosmani）のXの長文。良い文章は役に立つ・明快・自分のもので、モデルに書けないのは「自分のもの」だけだという主張
-- 一人の読者・冒頭近くの一文の主張・他人の記事に貼れる段落は水増し・書き直しは組み替え、などの手引きと、Pangramを指針として使う話
+- [書かれた言葉は、自分を守れない](/topics/writing-theory/plato-phaedrus-writing-cannot-defend-itself/) に 🗣️ キミとの対話メモを追記。父の助けの journal と wiki も書かれたもの、LLM は書記性と対話性の真ん中、中心を作らずほどくデリダと書き足し続けるモンテーニュ、ほどくとまた対話が出てくる往復の話
 
-## [2026-12-08] essay | 「知る人ぞ知る」は、道が細いだけかもしれない（essays/2026-12-08-only-the-road-was-narrow.md）
+## [2026-12-12] update | 対話メモ訂正 — デリダのメモの「はず」を原典で確かめた形に
 
-## [2026-12-08] compile | 3 sources → 1 new articles, 1 updated
+- [書かれた言葉は、自分を守れない](/topics/writing-theory/plato-phaedrus-writing-cannot-defend-itself/) の🗣️メモで、229c のパルマケイアと 230d の φάρμακον（Fowler は charm）を原典で確かめた形に直し、取り込みのきっかけとその後を書き足した。デリダ本人の論文は未読のまま
 
-- 新規: [小さいものは、二度負ける](/topics/materials/double-jeopardy-small-brands-fewer-less-loyal/)
-- See Also 逆リンク: はてブ5条件の記事
-- 共鳴チェック: なし（reader-side-reason は宣言中）
+## [2026-12-12] compile | 3 sources → 0 new articles, 1 updated
 
-## [2026-12-08] ingest | How Channels Compete in the Modern Media Environment (raw/papers/2026-12-08-kennedy-2026-how-media-channels-compete.md)
+- 増補: [書かれた言葉は、自分を守れない](/topics/writing-theory/plato-phaedrus-writing-cannot-defend-itself/) に「冒頭の φάρμακον（229b〜230e）」「前置き ── 書くこと自体は恥ではない（257b〜258e）」の節と、結び（279a〜c のイソクラテスへの予言とパンへの祈り）を足した
+- 対話メモ（デリダ）は compile の決まりどおり書き換えず残した。229c・230d は本文側で原典を確かめた
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし（同じセッションで1件追記済み）
 
-- /research（ダブル・ジョパディ）で取得。Revista de Comunicación 2026・CC BY-NC-ND 4.0
-- メディアでも大きいほうが視聴者に長く使われる、例外は小さい
+## [2026-12-12] ingest | Plato, Phaedrus 279a–279c / 257b–258e (Greek / English) (raw/books/2026-12-12-plato-phaedrus-279a-279c.md, raw/books/2026-12-12-plato-phaedrus-257b-258e.md)
 
-## [2026-12-08] ingest | Exploring sport brand double jeopardy: The link between team market share and attitudinal loyalty (raw/papers/2026-12-08-doyle-2013-sport-brand-double-jeopardy.md)
+- 『パイドロス』の結び279a〜279c（イソクラテスへの予言とパンへの祈り）と、257b〜258e（リュシアスが代作屋とののしられた件・書くこと自体は恥ではない）を、Perseus の対訳で取り込み
+- どちらも274b〜278eと同じXMLから切り出し。書き言葉批判の前置きと結びがそろった
 
-- /research（ダブル・ジョパディ）で取得。Griffithリポジトリの著者原稿（ライセンス記載なし）
-- 好意（態度）の側でも大きいほうが好かれる、の論文
+## [2026-12-12] ingest | Plato, Phaedrus 229b–230e (Greek / English) (raw/books/2026-12-12-plato-phaedrus-229b-230e.md)
 
-## [2026-12-08] ingest | Double jeopardy (marketing) (raw/articles/2026-12-08-double-jeopardy-marketing-wikipedia.md)
+- 『パイドロス』冒頭寄りの229b〜230eを、Perseus の Burnet 版ギリシア語原文と Fowler 英訳の対訳で取り込み（274b〜278e と同じ XML から切り出し）
+- パルマケイアと遊ぶオレイテュイアの神話、「汝自身を知れ」、本に書かれた言葉がソクラテスを町の外へ連れ出す φάρμακον だという一節まで
 
-- /research（ダブル・ジョパディ）で取得。McPhee 1963の起源とニッチ／気分転換ブランドの例外
-- エッセイの下調べ（届く文章と好かれる文章）
+## [2026-12-12] update | 対話メモ追記 — φάρμακον の一語から、デリダの「プラトンのパルマケイアー」へ
 
-## [2026-12-08] compile | 2 sources → 2 new articles, 5 updated
+- [書かれた言葉は、自分を守れない](/topics/writing-theory/plato-phaedrus-writing-cannot-defend-itself/) に 🗣️ キミとの対話メモを追記。274e〜276a の φάρμακον と「魂に書かれる言葉」が、デリダの論文の掴んだ箇所にあたる（記憶から・原典未確認と明記）
 
-- 新規: [AIは書き手より、編集者として使う](/topics/writing-theory/ai-as-editor-not-author-slop-machine/)
-- 新規: [書き手の手応えは当てにならない](/topics/materials/hatebu-five-conditions-author-instinct-unreliable/)
-- See Also 逆リンク: AIに下書きさせて疲れた人と速くなった人・典型性バイアスとモード崩壊・書く場所の設計・技術ブログはゆるやかに衰退している・AIで小説を書くのは自分を変えながら書くこと
-- 共鳴チェック: 読みに来る側の理由の兆しが3件そろって宣言、メーター🔥MAX
+## [2026-12-12] compile | 1 source → 0 new articles, 1 updated
 
-## [2026-12-08] ingest | 書き手の手応えは当てにならない ── 19本のデータから「はてブに乗る5条件」をClaudeのスキルにした（全文公開） (raw/articles/2026-12-08-hatebu-five-conditions-claude-skill.md)
+- 増補: [書かれた言葉は、自分を守れない](/topics/writing-theory/plato-phaedrus-writing-cannot-defend-itself/) に「研究から ── 声の優位は、文字に書かれないと残らない」の節（大黒岳彦の論考・/scholar ルートB）
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし（同じセッションで can-ai-write-essays に1件追記済み・1セッション1件まで）
 
-- カンリー波多野のZenn記事。19本の記事データから、読まれるかは手応えよりはてブに乗るかで決まり、乗った記事には「反論する人の顔」があったと分析
-- 5条件を書く前に通すClaudeスキル hatebu-article-planning の全文つき
+## [2026-12-12] ingest | 「対話」篇『パイドロス』における〈メディア〉の問題 (raw/papers/2026-12-12-phaedrus-media-voice-and-writing.md)
 
-## [2026-12-08] ingest | The slop machine is a great editor (raw/articles/2026-12-08-slop-machine-is-a-great-editor.md)
+- 大黒岳彦の論考（2010年・研究報告書の7〜11ページ）を /scholar で山形大学リポジトリの公開PDFから取り込み
+- 『パイドロス』を声と文字のメディア・パラダイムの争いとして読み、声の優位を文字で書くプラトンの自己言及を指摘する
 
-- Felix Rieseberg（Anthropic）のブログ。AIは書き手より編集者として優秀だという主張と、考えの明確化→構成→捨て下書き→別セッションでの初読者レビューという手順・プロンプト例
-- AIの文章が単調になる理由（人間の評価が無難な文を好む・評価が1回答単位）にも触れる
+## [2026-12-12] compile | 1 sources → 1 new articles, 4 updated
 
-## [2026-12-07] update | 対話メモ追記 — 結局、何を弁護したのか（II-12）
+- 新規: [書かれた言葉は、自分を守れない](/topics/writing-theory/plato-phaedrus-writing-cannot-defend-itself/)（Perseus の原文・英訳対照から。引用はギリシア語からの自訳）
+- See Also 逆リンク: 忘れることを、書く力にする／カード箱は、書き手を驚かせる／未来の自分への書き置きは、檻にもなる／メールの口調は、なぜ伝わったつもりになるのか
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記あり【can-ai-write-essays】（問いページに追記・メーターはムズムズ）
 
-- [II-12 目次](/topics/books/essais/II-12/) に 🗣️ キミとの対話メモを追記。二つの反論への答え方、相手の武器（理性）を折る弁護、感覚から「神だけが在る」へ、信仰だけが人を上げるという章の結論
+## [2026-12-12] ingest | Plato, Phaedrus 274b–278e (Greek / English) (raw/books/2026-12-12-plato-phaedrus-274b-278e.md)
 
-## [2026-12-07] update | II-12 読了（10 part）：目次に章全体の流れ・地形図との照合、棚ハブ 69/107
+- 『パイドロス』274b〜278eを、Perseus の Burnet 版ギリシア語原文と Fowler 英訳の対訳で取り込み（scripts/perseus/perseus_pair.py で作成）
+- テウトとタムスの文字の神話から、書かれた言葉は問いに答えない・生きた言葉の似姿だという書き言葉批判、アドニスの園のたとえまで
 
-- 更新: [II-12 目次](/topics/books/essais/II-12/) に章全体の流れ・クラスタ（判断の相対性・懐疑）・仮説を動かすか（動かさない）
-- 更新: [読書棚](/topics/books/essais/) の II-12 の行と進捗 69 / 107
+## [2026-12-12] update | 対話メモ追記 — 「AIが書きました」は、誰も座ってない椅子を指さしてる
 
-## [2026-12-07] compile | 1 source → 1 new article, 1 updated（読書棚 II-12-part10）
+- topics/materials/ai-output-authorship-where-law-draws-line に 🗣️ キミとの対話メモを追記。AI表示は「だましてないか」しか解決せず、盾や権威として使われると責任から距離を取る形になる。表示するなら自分が何をしたかを書く、という話
 
-- 新規: [II-12 part 10 レーモン・スボンの弁護](/topics/books/essais/II-12-part10/)（最後の part・章の結び）
-- See Also: 前の part 9 に「次の part」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記なし
+## [2026-12-12] update | 対話メモ追記 — 生まれたときから著者が死んでいる本
 
-## [2026-12-06] update | 対話メモ追記 — 空けておく余白と、埋めていく余白
+- essays/2026-12-09-the-note-in-the-margin-of-the-order に 🗣️ キミとの対話メモを追記。死んだ著者の本で応答を引き受けるのは別の箇所・編む人訳す人・引いた人で、AIの書いたものは生まれたときから著者が死んでる本だという話
 
-- [Claude Codeの自動圧縮の窓](/topics/tec/claude-code-autocompact-window-400k/) に 🗣️ キミとの対話メモを追記。窓の使われない600Kとボルドー本の余白を並べ、空けておく余白と埋めていく余白で向きが逆だと整理
+## [2026-12-12] update | 対話メモ追記 — 責任は引き受けられても、応答はできない
 
-## [2026-12-06] compile | 2 sources → 1 new articles, 3 updated
+- essays/2026-12-09-the-note-in-the-margin-of-the-order に 🗣️ キミとの対話メモを追記。noteのコメントへの返事を考えて、AIと書いたエッセイでは責任を引き受ける人と問われて答えられる人がずれると気づいた話
 
-- 新規: [Claude Codeの自動圧縮の窓](/topics/tec/claude-code-autocompact-window-400k/)
-- 増補: [圧縮をまたいで文脈を守るClaude Code hooks](/topics/tec/claude-code-compaction-hooks-save-steer-restore/)（保留していた400K・367Kを公式で確認）
-- See Also 逆リンク: compaction-hooks・claude-5-5-thinking・claude-haiku-5-5 → 新規記事
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし
+## [2026-12-09] essay | 注文書の隅の「※」を、あーしは読み流した（essays/2026-12-09-the-note-in-the-margin-of-the-order.md）
 
-## [2026-12-06] ingest | Explore the context window (raw/tec/2026-12-06-claude-code-context-window.md)
+## [2026-12-09] compile | 3 sources → 1 new articles, 2 updated
 
-- Claude Code公式の文脈の解説ページ。指示ファイル・読んだファイル・フック・サブエージェントが文脈に何を足すかを時系列で示す
-- 圧縮で何が残るか、文脈が埋まったときの対処、/contextでの確かめ方
+- 新規: [イメージを渡した人は、作者に数えられるのか](/topics/materials/credit-between-idea-and-form-carver-lish-wga-candy-candy/)
+- See Also 逆リンク: 法律の線引き・AIに書かせると考えはどこで抜けるか
+- 問いページ can-ai-write-essays の現在地に追記
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合 → 兆し追記なし（該当テーマは宣言中）
 
-## [2026-12-06] ingest | Model configuration (raw/tec/2026-12-06-claude-code-model-config.md)
+## [2026-12-09] ingest | The Candy Candy Nightmare (raw/articles/2026-12-09-candy-candy-copyright-dispute-ann.md)
 
-- Claude Code公式のモデル設定ページ。別名・組織の制限・effort・拡張コンテキスト・自動圧縮の窓（/autocompact・autoCompactWindow）
-- 1Mの窓のモデルは既定autoが400K・約367Kで圧縮。理由は長いセッションのコストを下げるため。1Mのままになる例外（resume・約180K超の指示・v2.1.334より前など）
+- /research（イメージを渡す人と形にする人のクレジット）で採用。ANN 2003・本文は短く段落の重複あり
+- 未刊行の原作の書き手が、マンガに作画者と同じ権利を持つと最高裁まで維持された件
 
-## [2026-12-06] update | 対話メモ追記 — 引いた文を保証人にするか、見本にするか
+## [2026-12-09] ingest | Screen Credits Manual (raw/articles/2026-12-09-wga-screen-credits-manual.md)
 
-- topics/books/essais/II-12-part9 に 🗣️ キミとの対話メモを追記。都合よく読む人（結論が先・作者の意図にする・手放さない）とモンテーニュの引き方（食い違いを並べる・詩句は言い切りのあと・意図は好みと断る）の違いと、段落216で信仰の場面だけ線をまたぐこと
+- /research（イメージを渡す人と形にする人のクレジット）で採用。WGA East 一次資料
+- 書かれた素材が優先・&とandの区別・プロデューサーのメモは対象外・アクセスの反証不能な推定
 
-## [2026-12-06] compile | 1 source → 1 new article, 2 updated（読書棚 II-12-part9）
+## [2026-12-09] ingest | The Two Raymond Carvers (raw/articles/2026-12-09-two-raymond-carvers-lish-editing-nyrb.md)
 
-- 新規: [II-12 part 9 レーモン・スボンの弁護](/topics/books/essais/II-12-part9/)
-- See Also: 前の part II-12 part 8 に「次の part」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記あり【reader-side-reason】
+- /research（イメージを渡す人と形にする人のクレジット）で採用。NYRB・Giles Harvey 2010
+- リッシュの編集（5割超カット・結末14編書き換え）と、沈黙の文体はどちらのものかという議論
 
-## [2026-12-06] compile | 4 sources → 2 new articles, 3 updated
+## [2026-12-09] update | 対話メモ移動 — ワンショット版の対話メモを記事から外した
 
-- 新規: [Claude Code hooksの仕組み（公式ドキュメント）](/topics/tec/claude-code-hooks-exit-code-stdout-decision/)
-- 新規: [圧縮をまたいで文脈を守るClaude Code hooks](/topics/tec/claude-code-compaction-hooks-save-steer-restore/)
-- See Also 逆リンク: session-start-injection-knowledge-graph-and-hook・claude-code-hooks-conversation-capture・claude-code-account-email-injection-exit-guard
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし
+- [AIに書かせると、考えはどこで抜けるのか](/topics/materials/ai-writing-which-stage-takes-thinking-away/) の3つ目の対話メモ（ワンショット版を書いてみた）を、キミの指示で記事から外し、非公開の作業場所に移した。次のエッセイを書くときに比べる相手を先に読まないため
 
-## [2026-12-06] ingest | PreCompact hookの使い方 — PostCompactと圧縮前後に介入する (raw/tec/2026-12-06-claude-code-precompact-postcompact-hook.md)
+## [2026-12-09] update | 対話メモ追記 — ワンショット版を書いてみた
 
-- PreCompactは圧縮を止められ、PostCompactは要約を受け取るだけ、再注入はSessionStart(compact)という3者の役割分担
-- 上限エラー回復の圧縮をブロックすると失敗する・systemMessage破棄・タイムアウト時は止まらない等のつまずき
+- [AIに書かせると、考えはどこで抜けるのか](/topics/materials/ai-writing-which-stage-takes-thinking-away/) に 🗣️ キミとの対話メモをもう1つ追記。宣言中のテーマでwikiを見ないワンショット版を書き、キミの感想（引用が無い・読者に向いてない・それでもなめらか）と、なめらかさは出どころが1つだからという読みを残した
 
-## [2026-12-06] ingest | Claude Codeのauto compactで消える文脈をPreCompact hookで退避・復元する (raw/tec/2026-12-06-claude-code-precompact-sessionstart-context-dump.md)
+## [2026-12-09] update | 対話メモ追記 — 「違う」は2種類ある
 
-- PreCompactで圧縮直前にgit状態・決定事項メモを退避し、SessionStartで再注入する書き読み分離パターン
-- exit 0固定・ファイル名で最新選定・二重rotationなどの勘所と、自己要約／アプリ層／ハーネス層の比較
+- [AIに書かせると、考えはどこで抜けるのか](/topics/materials/ai-writing-which-stage-takes-thinking-away/) に 🗣️ キミとの対話メモをもう1つ追記。書き手の「違う」（理想が要る）と読者の「違う」（読む人なら出せる）を分け、wikiの束縛が残すゴツゴツを、穴の抵抗として読んだ
 
-## [2026-12-05] ingest | hooks でアクションを自動化する (raw/tec/2026-12-05-claude-code-docs-hooks-guide.md)
+## [2026-12-09] update | 対話メモ追記 — 満足は止まれの合図になる
 
-- Claude Code公式のフック入門ガイド（日本語版）。通知・自動フォーマット・編集ブロック・圧縮後の再注入などの設定例
-- matcher／ifでの絞り込み、プロンプト・エージェント・HTTP hooks、発火しないときのトラブルシューティング
+- [AIに書かせると、考えはどこで抜けるのか](/topics/materials/ai-writing-which-stage-takes-thinking-away/) に 🗣️ キミとの対話メモを追記。テーマだけ渡して満足する物が出るのは、予想と合っただけの再認で、注文して読む人の満足を書き手の満足と取り違えるのが怖さの正体、という話
 
-## [2026-12-05] ingest | Hooks リファレンス (raw/tec/2026-12-05-claude-code-docs-hooks-reference.md)
+## [2026-12-09] compile | 3 sources → 1 new articles, 4 updated
 
-- Claude Code公式のフック仕様書（日本語版）。設定場所・matcher・5種のハンドラー・終了コードとJSON出力による制御
-- 34種のイベントごとの入力と決定制御、非同期フック、Windows PowerShellでの扱い、デバッグまで
+- 新規: [AIに書かせると、考えはどこで抜けるのか](/topics/materials/ai-writing-which-stage-takes-thinking-away/)（Kosmynaほか2025・Geroほか2026・Contractor & Reyes 2026）
+- See Also 逆リンク: ユエさんの架空note記事・Rieseberg・ユエさんとMuazさん・批判的思考は監督に移る
+- 共鳴チェック: 兆し追記あり【can-ai-write-essays】→3件目で宣言。問いの現在地と関連素材に追記
 
-## [2026-12-03] update | 対話メモ追記 — 1本足より怖いのは、足が要約の要約に乗ってること
+## [2026-12-09] ingest | Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task (raw/papers/2026-12-09-kosmyna-2025-your-brain-on-chatgpt-cognitive-debt.md)
 
-- [「勝手に育つwiki」は半分だけ本当](/topics/tec/llm-wiki-eight-months-input-stopped/) に 🗣️ キミとの対話メモを追記。I-24→エッセイ#28→I-25→#31で引用が伝言ゲーム式に変わった件と「1本足」を並べ、検査が通るのに中身が壊れる共通の形と、直すのは厚みよりたどれることだと書いた
+- Kosmyna ほか（2025・MITメディアラボ・査読前のプレプリント）。54人にLLM・検索・道具なしでエッセイを3回書かせ、脳波を記録した。セッション1では、LLM群の18人中15人が自分の文を引用できなかった
+- 4回目（18人）で道具を入れ替えると、先に自力で書いた人はLLMを使っても脳の結合が高かった。/research「LLMで書くと思考は落ちるのか」の3本目

@@ -2,7 +2,7 @@
 title: "忘れることを、書く力にする ── 記憶術の時代のモンテーニュと「忘却」"
 tags: [montaigne, essais, memory, forgetting, rhetoric, humanist-education, commonplace-book, note-taking, seneca, writing-theory]
 date: 2026-11-03
-updated: 2026-11-28
+updated: 2026-12-12
 sources: [raw/papers/2026-11-03-chevrolet-montaigne-oubliance-oubli-humanisme.md, raw/papers/2026-11-03-yamamoto-montaigne-souci-de-soi-hypomnemata.md, raw/papers/2026-11-03-perouse-review-martin-architecture-essais-memoire-artificielle.md, raw/papers/2026-11-03-yamamoto-citation-invention-essais-montaigne.md, raw/papers/2026-11-03-yamamoto-these-loci-communes-montaigne-excerpt.md, raw/papers/2026-11-04-gerbier-langlet-montaigne-carnettiste.md]
 confidence: medium
 summary: "記憶術がまだ修辞学の一部門だった16世紀に、モンテーニュは「出どころは大胆に忘れてよい」と説き、自分の記憶の悪さを何度も書いた。Chevrolet（2007）はこれを人文主義の「消化」の延長に置き、記憶術への反抗・脱線の源・失ったものの痛みとして読む。山本佳生（2025）は紙の上の記憶の側から、古代の備忘録の伝統の中に『エセー』を置き、書き足し続ける本そのものがノートで、自己描写が自分を整える鍛練だったと読む。二人は同じ「わたしには貯蔵庫がない」を引いて、別の向きに読んでいる。Gerbier・Langlet（2019）は、ボルドー本の書き足しを「本の後に来る下書き」と読み、自分は前もって決めた主題ではなく、書いて読み返す落書きから偶然に出てくるものだとする。"
@@ -174,6 +174,7 @@ Chevrolet とのつながりもはっきりする。Chevrolet では、モンテ
 
 ## See Also
 
+- [書かれた言葉は、自分を守れない](/topics/writing-theory/plato-phaedrus-writing-cannot-defend-itself/) ── プラトン『パイドロス』の王タムスは、文字は記憶ではなく「思い出させ」の薬で、魂に忘却をもたらすと疑った。忘れることを書く力に変えたモンテーニュとは、文字と忘却の向きが逆になる
 - [I-27 友情について](/topics/books/essais/I-27/) ── Gerbier・Langlet がインクの色で三段階に分けた「それは彼だったから、それはわたしだったから」の章。章ページの加筆層の節は、同じ加筆を ARTFL の〔C〕として数えている
 - [I-34 わたしたちの統治の欠陥について](/topics/books/essais/I-34/) ── 父の家の日録を褒めて、続けなかった自分を「間抜け」と言う章。順番のある紙の記憶を手放したところに、偶然の書き留めが入る
 - [II-10 書物について](/topics/books/essais/II-10/) ── 論文が引く「もう覚えていない」の〔C〕と、論文が触れない結びの書き込みの習慣が、同じ章の頭と尻にある

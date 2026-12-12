@@ -2,7 +2,7 @@
 title: "メールの口調は、なぜ伝わったつもりになるのか ── 送り手の過信、受け手の悪い補完、読み手側の6つの対処"
 tags: [email, chat, sarcasm, tone, misreading, egocentrism, overconfidence, nonverbal-communication, written-language, communication, justin-kruger, nicholas-epley, albert-mehrabian, writing-theory]
 date: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-12
 sources:
   - raw/articles/2026-11-03-text-tone-design-slack-email.md
   - raw/articles/2026-11-03-allabout-email-misreading-feelings.md
@@ -82,6 +82,7 @@ noteの記事の処方は「気をつける」ではなく、文面に手がか�
 - [自分の癖は、自分にだけ見えない ── 録音した声、歩き方、文体で見抜かれたローリング](/topics/materials/own-habits-others-recognize-voice-gait-style/) — 自分の声を本人だけが知らないのと、自分の文の口調を本人だけが過大に聞いているのは、同じ「内側から見る」ことの表と裏
 - [「エグい！」は、サッカー場では通じる（エッセイ#29）](/essays/2026-09-28-egui-works-at-the-pitch/) — 場面のない書き言葉で口調をどう運ぶか、という問いの出どころ
 - [「大丈夫です」がすれ違うのは、文脈の何段目か](/essays/2026-10-01-daijoubu-which-rung-of-context/) — 句点ひとつで冷たく読まれる、受け手側の悪い補完の実例
+- [書かれた言葉は、自分を守れない](/topics/writing-theory/plato-phaedrus-writing-cannot-defend-itself/) — プラトン『パイドロス』のソクラテスは、書かれた言葉はひどく扱われても「父の助け」なしには身を守れないと言った。書き手がその場にいないと何が起きるかを、この記事は送り手の過信と受け手の補完として測っている
 
 ## Sources
 

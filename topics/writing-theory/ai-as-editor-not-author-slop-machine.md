@@ -8,7 +8,7 @@ confidence: medium
 summary: "AnthropicでClaudeの開発に関わるFelix Riesebergは、ブログ記事「The slop machine is a great editor」で、AIはまだ書き手としては弱いが、編集者としては優秀だと書いた。言いたいことを対話で明確にする→構成案を出させる→捨てる前提の下書きは自分で書く→別セッションのモデルに初めての読者として読ませる、という手順とプロンプト例を示す。AIの文章が単調になる理由として、人間の評価が見慣れた・同意的な文を好むことと、評価が1回答ずつで、多数の文にまたがる単調さを捉えられないことを挙げている。"
 tweet: "AIに書かせるより、読ませるほうが文章は良くなるらしい✂️"
 sidebar:
-  order: 2
+  order: 3
 ---
 
 AIに文章を書かせると、なぜか「エレベーターの音楽」みたいな文になる。AnthropicでClaudeの開発に関わるFelix Riesebergは、ブログ記事「The slop machine is a great editor」（2026年12月）で、この状態を認めたうえで、使い方を変えれば文章は良くなると書いた。AIを書き手にせず、編集者にする。この記事は、その手順と、AIが書き手として弱い理由についての彼の説明をまとめる。
@@ -94,6 +94,8 @@ AIは数学で人間を超えつつあり、コーディングはもう変わっ
 - [書いてみるまで、何を考えてるか分からない](/topics/writing-theory/writing-to-find-out-what-i-think-author-not-authority/) — 「書くことは考える練習だから、下書きはモデルに渡さない」の根拠側。書く前に考えを固める手順1と、書いて初めて分かるという言葉は、どちらが先かでぶつかる
 - [AIで小説を書くのは、自分を変えながら書くこと ── いぬのせなか座・山本のレクチャー](/topics/writing-theory/ai-novel-writing-loop-value-judgment/) — 一発出しの水増しを避けて往復を回す、小説家の手順。AIに初稿を出させてから全文書き直す山本と、初稿を自分で書く Rieseberg は、往復の向きが逆
 - [役に立つ・明快・自分のもの ── Addy Osmaniの「良い文章」と、モデルに届かない三つ目](/topics/writing-theory/good-writing-useful-clear-yours-addy-osmani/) — 同じく「言うことが決まっているなら自分で書け」と言う人。ただしOsmaniは全文生成を試したうえで、AI判定ツールを推敲の点検に組み込んだ。初稿を渡さない Rieseberg と、渡したあとで取り戻す Osmani
+- [架空のnote記事を、AIに書かせて自分で読む ── ユエさんの4行のプロンプトと、鮭の切り身の展示](/topics/materials/yue-ai-fictional-note-article-prompt/) — 書く段だけをAIに渡す、この記事の手順のちょうど裏返し。人に読ませない、自分で読むための文章なら、それで成り立つ
+- [AIに書かせると、考えはどこで抜けるのか ── 自分の文を引用できない学生、段ごとの所有感、1週間後のテスト](/topics/materials/ai-writing-which-stage-takes-thinking-away/) — 「下書きは渡さない」にデータが付くかを見た記事。段ごとにAIを入れた実験では下書きの支援が所有感を最も下げたが、学習そのものを段ごとに測った実験はまだ無い
 - [書き手の手応えは当てにならない ── 19本のデータと「はてブに乗る5条件」](/topics/materials/hatebu-five-conditions-author-instinct-unreliable/) — 人間の評価は見慣れた文に偏る、という Rieseberg の話と、書き手自身の手応えは読まれ方を当てない、という話。評価する目がずれるのは、AIの側だけじゃない
 
 ## Sources
