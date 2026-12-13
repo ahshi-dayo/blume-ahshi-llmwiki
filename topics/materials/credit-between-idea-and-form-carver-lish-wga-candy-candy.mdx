@@ -2,13 +2,13 @@
 title: "イメージを渡した人は、作者に数えられるのか ── リッシュが削ったカーヴァー、脚本家組合のクレジット規則、『キャンディ・キャンディ』裁判"
 tags: [authorship, writing-credit, collaboration, editing, raymond-carver, gordon-lish, minimalism, screenwriting, writers-guild-of-america, film, candy-candy, mizuki-kyoko, igarashi-yumiko, manga, copyright, materials]
 date: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-12
 sources: [raw/articles/2026-12-09-two-raymond-carvers-lish-editing-nyrb.md, raw/articles/2026-12-09-wga-screen-credits-manual.md, raw/articles/2026-12-09-candy-candy-copyright-dispute-ann.md]
 confidence: medium
 summary: "イメージや方向を渡す人と、それを形にする人が分かれている創作で、作者はどう数えられてきたかを3つの場面で見る。編集者リッシュはカーヴァーの短編集を半分以下に削り、無口な文体はリッシュが作ったとも読まれる。米国の脚本家組合は、最終台本に残った書かれた素材だけで作者を決め、プロデューサーのメモは数えない。『キャンディ・キャンディ』では、出版されていない原作の書き手が、マンガに作画者と同じ権利を持つと最高裁まで維持された。"
 tweet: "削った編集者の文体が、書いた作家の名前で残った話から ✂️"
 sidebar:
-  order: 1
+  hidden: true
 ---
 
 ## この記事は何か
@@ -95,6 +95,7 @@ Harvey は、言葉に詰まる人物を描く名手というカーヴァー像�
 - [法律は「生成し直して選ぶ」をどう見たか](/topics/materials/ai-output-authorship-where-law-draws-line/) — 人間どうしの数え方（ここ）を、人間とAIの間に持ち込んだときの線引き
 - [AIに書かせると、考えはどこで抜けるのか](/topics/materials/ai-writing-which-stage-takes-thinking-away/) — カーヴァーの「怖い」から「わくわく」への反転と同じく、所有の感じは誰が書いたかを正しく指さない
 - [AIで小説を書くのは、自分を変えながら書くこと](/topics/writing-theory/ai-novel-writing-loop-value-judgment/) — 「違う」と言い続ける側は、リッシュの位置にいるのか、カーヴァーの位置にいるのか
+- [指示書だけを書いた人は、どこまで作者でいられるのか ── ルウィットのウォール・ドローイングと、ブレクトのイベント・スコア](/topics/materials/instruction-art-lewitt-brecht-author-and-executor/) — 形にする人を「協働者」と呼びながら作品を自分の名前で残し、指示どおりの出来も描き直させた美術家。描き手の名前は記録に残る点で、ここの脚本家組合と似ている
 - [下書きを隠せる時間](/topics/writing-theory/history-of-drafting-revision/) — 推敲する人と推敲される人が別人になったとき、推敲は誰の行為か
 
 ## Sources

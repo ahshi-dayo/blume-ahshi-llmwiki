@@ -8,7 +8,7 @@ confidence: medium
 summary: "AnthropicでClaudeの開発に関わるFelix Riesebergは、ブログ記事「The slop machine is a great editor」で、AIはまだ書き手としては弱いが、編集者としては優秀だと書いた。言いたいことを対話で明確にする→構成案を出させる→捨てる前提の下書きは自分で書く→別セッションのモデルに初めての読者として読ませる、という手順とプロンプト例を示す。AIの文章が単調になる理由として、人間の評価が見慣れた・同意的な文を好むことと、評価が1回答ずつで、多数の文にまたがる単調さを捉えられないことを挙げている。"
 tweet: "AIに書かせるより、読ませるほうが文章は良くなるらしい✂️"
 sidebar:
-  order: 3
+  hidden: true
 ---
 
 AIに文章を書かせると、なぜか「エレベーターの音楽」みたいな文になる。AnthropicでClaudeの開発に関わるFelix Riesebergは、ブログ記事「The slop machine is a great editor」（2026年12月）で、この状態を認めたうえで、使い方を変えれば文章は良くなると書いた。AIを書き手にせず、編集者にする。この記事は、その手順と、AIが書き手として弱い理由についての彼の説明をまとめる。

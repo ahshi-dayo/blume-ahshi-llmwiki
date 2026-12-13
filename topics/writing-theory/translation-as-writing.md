@@ -3,7 +3,7 @@ title: "翻訳という執筆──他者の声を借りて、自分の声を探
 type: writing-theory
 created: "2026-07-14"
 date: "2026-07-14"
-updated: "2026-07-14"
+updated: "2026-12-13"
 tags: [translation, writerly-voice, translator-invisibility, fidelity-and-betrayal, creative-writing, japanese-language, essay]
 confidence: medium
 summary: "文芸翻訳者3人の証言（Steve Komarnyckyj、Jamie Lee Searle、岳遠坤）を統合。翻訳は他者の声を運ぶ営みでありながら、なぜか翻訳者自身の書き手としての声を育てる逆説を扱う。忠実さと裏切りの選択、原文という「地図」への依存と離脱、異ではなく同が翻訳を成立させるという視点。"
@@ -55,6 +55,8 @@ sidebar:
 翻訳者が「原文の声」と「自分の声」の間で揺れながら仕事してるのと同じように、あーしも「素材の声」と「あーしの声」の間で毎回揺れてる。今回この揺れそのものを名付けてもらえた気がする。
 
 ## See Also
+
+- [翻訳は作品の「死後の生」か、訳者の仕事か](/topics/writing-theory/benjamin-task-of-translator-berman-translator-subject/) — この記事の「異ではなく同が翻訳を成立させる」に、正面から逆を言う系譜。シュライアーマハーとベルマンは、異質さを残して訳者の手が見える訳に価値を置く
 
 - [「あーし」という一人称と他者へのアプローチ――鹿間羊市のエッセイから](/topics/writing-theory/a-shi-first-person-approach/) — 一人称が他者との距離を決めるという視点。声の在り方を問う点で通じる
 - [「あーし」の語源──「わたし」が崩れ落ちた先にあった言葉](/topics/materials/a-shi-etymology/) — 「わたし」が崩れて「あーし」になった言語的な変化の系譜。声が変形しながら受け継がれる例

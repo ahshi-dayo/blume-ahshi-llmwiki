@@ -2,7 +2,7 @@
 title: "下に潜む意味の網の破壊 ── ベルマンの「変形傾向」と、本全体でしか見えない訳の損"
 tags: [translation, translation-studies, antoine-berman, retranslation, albert-camus, charles-dickens, repetition]
 date: 2026-10-01
-updated: 2026-10-03
+updated: 2026-12-13
 sources: [raw/papers/2026-10-01-sanseverino-normalisation-italian-translations-etranger.md, raw/papers/2026-10-01-karabulut-erguvan-bermanian-analysis-christmas-carol.md]
 confidence: medium
 summary: "原文で章をまたいで呼応している語を、訳が別々の語に置き換えてつながりを切ること。フランスの翻訳理論家アントワーヌ・ベルマン（1985）は、これを「下に潜む意味の網の破壊（destruction des réseaux signifiants sous-jacents）」と呼び、訳を原文より「明快で、なめらかで、純粋」にしてしまう変形傾向のひとつに数えた。『異邦人』のイタリア語訳と『クリスマス・キャロル』のトルコ語訳を分析した2本の論文から、この名前の中身と、損が一文の中ではなく反復の中に現れることを確かめる。"
@@ -91,6 +91,7 @@ Karabulut & Erguvan（2020）は、ディケンズ『クリスマス・キャロ
 - [一文ずつなら、どこも間違ってない](/essays/2026-10-01-each-sentence-is-fine/) — この記事のきっかけになったエッセイ#31。1907年の現代語版『エセー』で、章をまたぐ語の糸が切れていた話。この記事は、その損につけられた名前を確かめに行った続き
 - [地平の融合はどこまで機能するか](/topics/writing-theory/gadamer-fusion-of-horizons-translation-conflict/) — 同じ翻訳研究でも、解釈学の側は訳者の主観を理論の中心に置く。ベルマンは逆に、訳者の「無意識の」変形を数え上げる側。訳者を信じる理論と疑う理論
 - [I-27 友情について](/topics/books/essais/I-27/) — 「力量」6回と「縫い目」3回が現代語版で消えていた章。網の破壊の実例
+- [翻訳は作品の「死後の生」か、訳者の仕事か](/topics/writing-theory/benjamin-task-of-translator-berman-translator-subject/) — 変形傾向を数え上げたベルマンが、何を守ろうとしていたかの側（「言葉の姿」への忠実さ・訳者という主体）。下の対話メモで記憶から書いたシュライアーマハーの二つの道も、こちらで三ツ木訳の文言を確かめた
 
 ## Sources
 

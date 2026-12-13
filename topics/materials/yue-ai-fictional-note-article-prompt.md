@@ -2,7 +2,7 @@
 title: "架空のnote記事を、AIに書かせて自分で読む ── ユエさんの4行のプロンプトと、鮭の切り身の展示"
 tags: [ai-writing, prompting, fiction, reading, ai-generated-content, personalization, claude, yue, note, materials]
 date: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-12
 sources: [raw/articles/2026-12-09-yue-ai-fictional-note-article-prompt.md]
 confidence: medium
 summary: "ユエさんはnote記事「AIに書いてもらった変な記事を紹介」で、AIに架空のnote記事を書かせて読む遊びを、プロンプトと出力ごと紹介した。プロンプトは「仕事・注意（情報の正確性は求めない）・著者像（任せる）・記事の内容（1行）」の4行で、内容の1行を差し替えるだけで別の記事が出てくる。「近所の水族館に鮭の切り身の展示が出来て、半年が経った」と入れると、Claude Opus 5.5が常連の観察記録の形のエッセイ風記事を書いた。書くのは全部AIで、読むのはプロンプトを打った本人、という使い方。"
@@ -90,6 +90,7 @@ AIが書いたのは、「週末だけ水族館の年間パスポートを握り
 - [AIは書き手より、編集者として使う ── Felix Riesebergの「スロップ製造機は優れた編集者だ」](/topics/writing-theory/ai-as-editor-not-author-slop-machine/) — 「まだ文章は書かないで」と言い続けて書く段だけを人間が持つ手順と、書く段だけをAIに渡すユエさんの遊びは、渡す場所がちょうど逆
 - [法律は「生成し直して選ぶ」をどう見たか ── 米国著作権局の報告書と審査会決定、文化庁の「考え方」](/topics/materials/ai-output-authorship-where-law-draws-line/) — 対話メモの「穴に入れた値が書き換わるか」の線を、法律の側で引いた例。文化庁はほぼ同じ線に立ち、米国は書き換えても「サイコロの振り直し」だとして退けた
 - [AIに書かせると、考えはどこで抜けるのか ── 自分の文を引用できない学生、段ごとの所有感、1週間後のテスト](/topics/materials/ai-writing-which-stage-takes-thinking-away/) — 対話メモの「書く人が穴を埋めるだけで考えなくなる」を、実験で確かめに行った記事。下書きの段を渡すと所有感が最も下がり、自分のアウトラインからでもアイデアの27%を「AIから来た」と答えた。考えそのものを測った実験はまだ無い
+- [指示書だけを書いた人は、どこまで作者でいられるのか ── ルウィットのウォール・ドローイングと、ブレクトのイベント・スコア](/topics/materials/instruction-art-lewitt-brecht-author-and-executor/) — 対話メモの「アイデアが、作品を作る機械になる」の原文（1967年）と、その4年後に描き手を「協働者」と呼んだルウィット。どんな実現も拒まないブレクトのスコアは、4行のプロンプトにいちばん近い形をしている
 - [感情も記憶もないと言われるAIに、エッセイ（試み）は書けるのか](/questions/can-ai-write-essays/) — AIが書いた架空のエッセイ風記事で、人が「おもろ」と思う。書けるかどうかより先に、読まれる場面が一つできている
 
 ## Sources

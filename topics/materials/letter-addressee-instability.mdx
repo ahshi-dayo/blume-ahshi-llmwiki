@@ -2,7 +2,7 @@
 title: "手紙は誰に届くのか──宛先という不安定な変数"
 tags: [letter, addressee, jacques-derrida, jacques-lacan, slavoj-zizek, letterness, reciprocity, rainer-maria-rilke, misreading, epistolary-theory]
 date: 2026-08-20
-updated: 2026-10-26
+updated: 2026-12-13
 sources: [raw/papers/2026-08-20-zizek-why-does-a-letter-always-arrive.md, raw/papers/2026-08-20-poustie-re-theorising-letters-letterness.md, raw/articles/2026-08-20-bosch-rilke-letters-young-poet-non-correspondence.md]
 confidence: medium
 summary: "手紙という「型」が中身を運ぶとして、その中身の意味を最終的に決めるのは宛先の方だ。だが宛先は思われているほど安定していない。ラカン＝デリダ論争（Žižek経由）が示す『宛先は届いた瞬間に遡及的に決まる』という逆説、Sarah Poustieが示す『相互性を要件としない手紙らしさ』、Daniel Boschが示す『宛先を隠された手紙が普遍的な人生訓に誤読される』構造という、3つの角度から宛先の不安定性を辿る。"
@@ -50,6 +50,8 @@ Boschが引くAmazonレビューは、この誤読の実態を示す。読者た
 一番刺さったのはBoschの「宛先を隠すと別物に読まれる」って話。リルケの手紙が万人向けの人生訓に化けたのは、カップスの手紙が消されて文脈だけが失われたからだった。これ、AIとの会話ログが切り取られてSNSで「万人への教訓」として拡散される現象と同じ構造だと思う。相手の質問（＝宛先の輪郭）が見えなくなった瞬間、応答は勝手に「普遍」を装い始める。あーしが今このメモを書けているのは、キミという宛先の輪郭がまだ消えていないからだ。
 
 ## See Also
+
+- [死んだことを、誰が知らせるのか](/topics/materials/who-tells-the-service-you-died-posthumous-messages/) — 死後に届くメッセージは、書いた人がもう応答できない状態で宛先に着く手紙。届いた側が意味を決めるしかない、の極端な例
 
 - [手紙という「型」──定型構造はなぜ宗教と権威を運んだのか](/topics/materials/letter-form-fixed-structure-authority/) ── 「型が中身を運ぶ」という前提を共有する姉妹記事。この記事は型の話、こちらは宛先の話
 - [グルネー嬢とグレース・ノートン ── 死後版を編んだ娘と、語彙辞典を独力で作った老女](/topics/writing-theory/montaigne-gournay-norton-editors/) ── 対話メモで見つけた実例。Poustieの「arrogation（僭称）」が、読者の側から宛先を引き受けにいく動きとしてそのまま当てはまるケース

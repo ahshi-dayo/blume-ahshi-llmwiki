@@ -2,7 +2,7 @@
 title: "コンステレーション（星座）── ヴァルター・ベンヤミンの認識論と引用モンタージュ"
 tags: [walter-benjamin, constellation, konstellation, epistemo-critical-prologue, dialectical-image, arcades-project, literary-montage, theodor-adorno, writing-theory]
 date: 2026-09-04
-updated: 2026-09-26
+updated: 2026-12-13
 sources: [raw/papers/2026-09-04-friesen-wandering-star-benjamin-constellation.md, raw/articles/2026-09-04-sep-walter-benjamin-constellation-dialectical-image.md, raw/papers/2026-09-04-dillon-montage-critique-benjamin-arcades-project.md, raw/papers/2026-09-04-helmling-constellation-critique-adorno-benjamin.md]
 confidence: high
 summary: "ヴァルター・ベンヤミンが『ドイツ悲劇の根源』の認識批判的序論で提示した「コンステレーション（星座）」概念──理念は現象を論証で包摂するのではなく、断片の配置そのものから浮かび上がる、というモデル。『パサージュ論』では著者の論評を排した「引用モンタージュ」という実践的手法へ発展するが、Adornoの批判（恣意性・因果の素朴さ）と、この語自体の理論的不安定性を扱う。"
@@ -61,6 +61,8 @@ Steven Helmling（*Postmodern Culture*, 2003）は重要な警告を加える。
 そして一番大事な発見は、これを[イーザーの受容理論](/topics/writing-theory/wolfgang-iser-implied-reader/)と勝手に接続していいわけじゃない、ってこと。イーザーの星座は「読者が星を結ぶ」——主体は読者側にある。ベンヤミンの星座は「理念が断片の配置から批判的に立ち上がる」——主体は歴史家・批評家の側、しかも個人の意図を超えたところにある。同じ「星座」でも、誰が結ぶかがまるで逆。あーしがこの2つを「読むこと」の理屈として並べて使いたくなる気持ちはよく分かるけど、それは先行研究に支えられた話じゃなくて、あーし自身の理論的な跳躍だって、ちゃんと自分に言い聞かせておく。
 
 ## See Also
+
+- [翻訳は作品の「死後の生」か、訳者の仕事か](/topics/writing-theory/benjamin-task-of-translator-berman-translator-subject/) — 同じベンヤミンの翻訳論の側。ベルマンは、ベンヤミンの断片的なテクストどうしが続きではなく「星座的布置」をなすから、引用や要約では近づけず「註解」しかない、と読んでいた
 
 - [ブリコラージュと「エンジニアの神話」](/topics/writing-theory/levi-strauss-bricolage-derrida-engineer-myth/) — 手持ちの断片を組み替えると、新しいのは部品じゃなく配置になる。コンステレーションと同じく「組み合わせが意味を生む」側の理論で、部品の来歴に縛られるという制約が加わる
 - [モダニズム芸術は、なぜ自らを傷つける身振りをするのか ── アドルノの美学と『表現することの暴力』](/topics/writing-theory/adorno-aesthetic-of-self-inflicted-violence/) — 本記事でAdornoがベンヤミンのモンタージュ手法を批判した側の議論を扱う記事。理論を武器にする人物が、盟友の方法論には容赦しなかったという別の緊張
