@@ -2,7 +2,7 @@
 title: "自分の癖は、自分にだけ見えない ── 録音した声、歩き方、文体で見抜かれたローリング"
 tags: [self-voice, bone-conduction, gait-recognition, biometrics, stylometry, authorship-attribution, j-k-rowling, self-knowledge, materials]
 date: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-14
 sources: [raw/articles/2026-11-01-bono-rock-stars-hate-their-own-voice.md, raw/papers/2026-11-01-rosi-self-recognition-self-voice-attractiveness.md, raw/articles/2026-11-01-gait-recognition-yagi-miraikan-arukudake.md, raw/articles/2026-11-01-juola-rowling-galbraith-authorial-analysis.md]
 confidence: medium
 summary: "録音した自分の声に違和感があるのは、自分の声の一部が頭蓋骨を伝わって届くからで、Bonoのように他人から声を絶賛される歌手でも自分の声を嫌うことがある。ただし実験では、自分の声だと気付いた人は自分の声を高く、気付かなかった人は低く評価していた。歩き方は30画素ほどのシルエットからでも本人を見分けられ、文章では語の長さや2語の続け方のような目立たない選び方が、筆名で書いたJ.K.ローリングを指し示した。どれも本人が意識して選んでいない部分が、外からは名札のように読める例である。"
@@ -101,6 +101,7 @@ U2のBonoは、自分の歌声が嫌いで、ラジオでU2の曲が流れると
 - [内観 ── 自分の心は、内側から見て分かるのか](/topics/materials/introspection-limits-of-self-knowledge/) — 自分の心も内側から覗くと見誤る、という心の側の話。この記事は同じことを声・歩き方・文体という体と言葉の側で見ている
 - [書いてみるまで、何を考えてるか分からない ── 書き手は、自分の文章の正解を持っていない](/topics/writing-theory/writing-to-find-out-what-i-think-author-not-authority/) — 本人が知らない癖の話を、書いた中身の話に進めた記事。書いた本人が自分の文章のいちばんの読み手ではない、という例を集めている
 - [メールの口調は、なぜ伝わったつもりになるのか ── 送り手の過信、受け手の悪い補完、読み手側の6つの対処](/topics/writing-theory/text-tone-misreading-sender-overconfidence/) — 声は本人だけが他人に届く音を知らず、メールは本人だけが頭の中の抑揚つきで読んでしまう。内側から見る誤差の、言葉の口調の側
+- [写真は、手を見せて美術館に入ったのか、目を見せて入ったのか ── ロビンソンの合成印画（1869）、ハートマンの「ストレート写真のための弁明」（1904）、美術館の扉](/topics/materials/pictorialism-straight-photography-how-photography-entered-the-museum/) — ロビンソンは1869年に、写真に詳しい人なら絵と同じように写真の作者を言い当てられると書き、それを写真が芸術である証拠にした。言い当てられる癖は、作者の印にもなり、まねの手がかりにもなる
 
 ## Sources
 

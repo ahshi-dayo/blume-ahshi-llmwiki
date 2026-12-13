@@ -2,7 +2,7 @@
 title: "法律は「生成し直して選ぶ」をどう見たか ── 米国著作権局の報告書と審査会決定、文化庁の「考え方」"
 tags: [copyright, ai-generated-content, authorship, prompting, us-copyright-office, agency-for-cultural-affairs, midjourney, jason-allen, materials]
 date: 2026-12-09
-updated: 2026-12-12
+updated: 2026-12-13
 sources: [raw/articles/2026-12-09-us-copyright-office-2025-copyrightability-report-part2.md, raw/articles/2026-12-09-bunkacho-2024-ai-to-chosakuken-kangaekata.md, raw/articles/2026-12-09-theatre-dopera-spatial-review-board-2023.md]
 confidence: high
 summary: "AI生成物の著作権について、米国著作権局の報告書（2025）と日本の文化庁の「AIと著作権に関する考え方について」（2024）は、どちらも、プロンプトがアイデアにとどまるなら著作物にならず、創作的な加筆修正を加えた部分は保護されうるとする。分かれるのは、生成し直して選ぶ過程の扱いだ。米国は、プロンプトを何度直しても『サイコロの振り直し』で、出てきた物はAIの解釈を受け入れただけだとし、624回プロンプトを直したJason Allenの絵の登録も拒んだ。文化庁は、試行回数そのものは影響しないとしつつ、生成物を確認して指示を直しながら試行を繰り返す場合には著作物性が認められうるとする。"
@@ -128,6 +128,9 @@ Photoshopの手直しについては、著作権局は1回目の再審査で、�
 - [思いついたのか、思い出したのか ── クリプトムネジア（隠れた記憶）と、ヘレン・ケラーの「霜の王様」](/topics/materials/cryptomnesia-keller-frost-king-independent-creation/) — 著作権法のもう1つの線。あちらは「自分で作ったか（写していないか）」、こちらは「人間が作ったか」。どちらも、作ったと言える条件を法律が決めている
 - [イメージを渡した人は、作者に数えられるのか](/topics/materials/credit-between-idea-and-form-carver-lish-wga-candy-candy/) — 人間どうしの前例。米国の脚本家組合は指示やメモを作者に数えず、日本の『キャンディ・キャンディ』判決は形になる前の原作にも同じ権利を認めた。AIの線引きの手前に、人間どうしでも数え方が割れている
 - [指示書だけを書いた人は、どこまで作者でいられるのか](/topics/materials/instruction-art-lewitt-brecht-author-and-executor/) — 法律は「指示はアイデアにとどまる」としてプロンプトだけの人を作者に数えないが、美術では指示書だけを書いた人が作者であり続けてきた。ルウィットは、描き手の寄与を予見できないと認めたうえで、計画が破られない限り作品は自分のものだとした
+- [シャッターを押した人は、作者なのか ── ボードレールの写真批判（1859）と、オスカー・ワイルドの肖像写真の判決（1884）](/topics/materials/photography-as-art-baudelaire-sarony-who-pressed-the-shutter/) — 局がAIを拒むときに引いた1884年の判決の原文。最高裁は通常の写真について「何も決めない」と言っていた。その後の判例はとっさに撮った写真まで保護していて、Kaiserほかは、緩んだのは写真の側でAIの判断はむしろ手本だと読む
+- [選んだだけの人は、作者なのか ── デュシャンの『泉』と、消して書く詩人たちが自分に禁じたこと](/topics/materials/readymade-erasure-poetry-choosing-and-what-you-refuse/) — 局はプロンプトの入れ直しを「サイコロの振り直し」と呼んだ。トム・フィリップスは、都合よく動かすことを「ずる」と呼び、3ペンスで最初に見つけた本を取り替えなかった。引き直しをどう数えるかを、作り手の側の規則から見た例
+- [名前を負える人が、作者なのか ── バルト「作者の死」、フーコーの作者機能、AIは答えられるか](/topics/materials/author-function-barthes-foucault-who-answers-for-the-name/) — この記事の「作者は人間に限る」の下にある議論。Moruzzi は、人間に限る規則を種の制限ではなく「意図・制御・表現」の能力の代わりの目印だと読み直した
 - [感情も記憶もないと言われるAIに、エッセイ（試み）は書けるのか](/questions/can-ai-write-essays/) — 法律はAIを作者に数えない。書けるかどうかとは別に、書いた物が誰の物になるかの答えが、ここでは先に出ている
 
 ## Sources

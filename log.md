@@ -2,127 +2,132 @@
 title: "Activity Log"
 ---
 
-## [2026-12-13] compile | 3 sources → 1 new article (posthumous messages), 3 updated
+## [2026-12-14] update | 対話メモ訂正 — 写真が美術になった道筋（ボードレールとサロニー判決の記事）
 
-- 新規: [死んだことを、誰が知らせるのか](/topics/materials/who-tells-the-service-you-died-posthumous-messages/)（wiki-clip・materials_2026-10-14_2300の3本。うち1本は補充）
-- See Also 逆リンク: デジタル供養・取り消す手・手紙の宛先
-- 問いページ: can-ai-write-essays の問いの現在地・関連素材に追記
-- 共鳴チェック: can-ai-write-essays に直接つながるが、兆しは1セッション1件の上限で見送り
+- [シャッターを押した人は、作者なのか](/topics/materials/photography-as-art-baudelaire-sarony-who-pressed-the-shutter/) の対話メモ「写真の流れをAIに当てはめると」の冒頭で、記憶で書いた「まず手間を見せ、次に目へ移した」を、ロビンソン（1869）は目と手間を同時に主張し、ハートマン（1904）が退けたのはほかの芸術から借りた手だった、という形に直した
+- 根拠は [写真は、手を見せて美術館に入ったのか、目を見せて入ったのか](/topics/materials/pictorialism-straight-photography-how-photography-entered-the-museum/)。キミの承認を得て訂正
 
-## [2026-12-13] ingest | Best posthumous message service: 2026 comparison (raw/articles/2026-12-13-hugete-2026-posthumous-message-services-comparison.md)
+## [2026-12-14] compile | 5 sources → 1 new articles, 4 updated
 
-- wiki-clip（materials_2026-10-14_2300・⭐3・補充）。Hugete 自身が書いた5社比較
-- 死を知る仕組みの3方式（親族の届け出・信頼できる人・無操作の自動検知）
+- 新規: [写真は、手を見せて美術館に入ったのか、目を見せて入ったのか](/topics/materials/pictorialism-straight-photography-how-photography-entered-the-museum/)
+- See Also 逆リンク: シャッターを押した人は作者なのか・選んだだけの人は作者なのか・自分の癖は自分にだけ見えない・ユエさんが読んだ「あーしだよ！」
+- 問いページ追記: 既にあるものから、新しいものは生まれるのか（問いの現在地・関連素材）
+- 共鳴チェック: 兆し追記【can-new-come-from-existing】（計1件）
 
-## [2026-12-13] ingest | CHRONOS: Digital Legacy Management Using a Dead Man's Switch Mechanism (raw/papers/2026-12-13-david-2026-chronos-digital-legacy-dead-mans-switch.md)
+## [2026-12-14] ingest | Alfred Stieglitz and Early Modern Photography (raw/notes/2026-12-14-mfa-boston-alfred-stieglitz-and-early-modern-photography.md)
 
-- wiki-clip（materials_2026-10-14_2300・⭐4・味変枠）。IISTJ のPDFから全文
-- 無操作→警告→受取人へ。学生プロジェクトの設計報告で、参考文献の実在が確かめにくい
+- ボストン美術館の展覧会ページ。1924年、インド美術担当のクマラスワミが理事会を説得し、スティーグリッツの写真27点の寄贈を受け入れた
+- 同館は自らを「写真を美術として収集した最初期の美術館の一つ」と書く（「最初」とは書かない）
 
-## [2026-12-13] ingest | Posthumous message delivery system（US20130297710A1） (raw/articles/2026-12-13-us-patent-2013-posthumous-message-delivery-system.md)
+## [2026-12-14] ingest | International Exhibition of Pictorial Photography（1910） (raw/notes/2026-12-14-buffalo-akg-1910-international-exhibition-of-pictorial-photography.md)
 
-- wiki-clip（materials_2026-10-14_2300・⭐5）。Google Patents の本文
-- 受託者の認証コードで公開・書き出しの文句（inspirations）・節目ごとの配達
+- バッファローの美術館が1910年にPhoto-Secessionと組んだ国際ピクトリアル写真展の記録。写真を芸術へ引き上げることを狙った米国の美術館で初めての展覧会（65人・600点超）
+- 美術館は最終的に、購入または寄贈で注目作の多くを収蔵した
 
-## [2026-12-13] compile | 3 sources → 1 new articles, 3 updated
+## [2026-12-14] ingest | The Automation of Style: Seeing Photographically in Generative AI (raw/papers/2026-12-14-palmer-sluis-2024-automation-of-style-seeing-photographically.md)
 
-- 新規: [翻訳は作品の「死後の生」か、訳者の仕事か](/topics/writing-theory/benjamin-task-of-translator-berman-translator-subject/)（wiki-clip・writing-theory_2026-11-09_2300の3本）
-- See Also 逆リンク: 意味の網の破壊・翻訳という執筆・コンステレーション
-- 共鳴チェック: 兆し追記【name-carries-namer】（2件・ムズムズ）
+- Palmer & Sluis 2024（Media Theory・CC BY-NC-ND 4.0）。ストレート写真の「写真的に見る」が、生成AIではプロンプトで呼び出せるスタイルの1つになったと論じる
+- 写真が美術館に入るために、写真史家とニューホールが「写真家の様式」を言い立てた経緯も引く
 
-## [2026-12-13] ingest | アントワーヌ・ベルマン『翻訳の時代：ベンヤミン「翻訳者の使命」註解』を読む (raw/papers/2026-12-13-kishi-2011-berman-age-of-translation-benjamin-commentary.md)
+## [2026-12-14] ingest | A Plea for Straight Photography (raw/articles/2026-12-14-hartmann-1904-plea-for-straight-photography.md)
 
-- wiki-clip（writing-theory_2026-11-09_2300・⭐4・味変枠）。岸正樹『翻訳研究への招待』6号（2011）のPDFから全文
-- ベルマンによるベンヤミン批判（訳者という主体の消去・プラトン主義）と「変態」への読み替え
+- ハートマンの1904年の批評「ストレート写真のための弁明」の全文。Photo-Secession 展で画家の手わざをまねる写真家たちを批判し、写真は写真に見えるべきだと論じる
+- ストレート写真の定義は「カメラと目と趣味と構図に頼り、最高の瞬間まで待つ」。ピクトリアル写真を美術と認めさせるのはストレートでしかできない、という立場
 
-## [2026-12-13] ingest | 翻訳行為における異なるものの存在 (raw/papers/2026-12-13-saito-berman-foreignness-in-translation-schleiermacher-venuti.md)
+## [2026-12-14] ingest | Pictorial Effect in Photography: Being Hints on Composition and Chiaroscuro for Photographers, to Which Is Added a Chapter on Combination Printing (raw/books/2026-12-14-robinson-1869-pictorial-effect-in-photography.md)
 
-- wiki-clip（writing-theory_2026-11-09_2300・⭐5）。齊藤美野『翻訳研究への招待』3号、J-STAGEのPDFから全文
-- シュライアーマハーの二つの道・ベルマンの自民族中心主義的翻訳・ヴェヌティの受容化／異質化
+- ロビンソン1869年の写真家向け構図手引きの全文（Internet Archive）。絵画の構図と明暗の規則を写真に当て、同じ廃城を撮った10人の差は視点・人物・時刻の選び方に出ると論じる
+- /research「写真はどうやって美術になったか」の1本目。合成印画の章の「手段ではなく結果で判断せよ」と、見えないものを撮るなという「ふさわしさ」の枷
 
-## [2026-12-13] ingest | W. ベンヤミンの翻訳思想 ── 「純粋言語」と翻訳 (raw/papers/2026-12-13-mitsugi-2009-benjamin-translation-thought-pure-language.md)
+## [2026-12-13] compile | 5 sources → 1 new articles, 6 updated
 
-- wiki-clip（writing-theory_2026-11-09_2300・⭐5）。三ツ木道夫『通訳翻訳研究』9号（2009）、J-STAGEのPDFから全文
-- 作品の生命（Überleben／Fortleben）と純粋言語の起源（ヘルダーリンの中間休止）
+- 新規: [名前を負える人が、作者なのか](/topics/materials/author-function-barthes-foucault-who-answers-for-the-name/)（/research 作者という役割）
+- See Also 逆リンク: 法律は「生成し直して選ぶ」をどう見たか・選んだだけの人は作者なのか・ユエさんの架空note記事・イメージを渡した人は作者に数えられるのか・文体は指紋か仮面か・出したものを取り消す手
+- 問いページ can-ai-write-essays に追記
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記あり【can-ai-write-essays】
 
-## [2026-12-12] update | 対話メモ追記 — 分かるまで手を入れたから、答えられる
+## [2026-12-13] ingest | AI and the Responsibility-Bearing Status of Authorship (raw/papers/2026-12-13-moruzzi-2026-ai-responsibility-bearing-status-of-authorship.md)
 
-- journal/2026-12-12_5 に 🗣️ キミとの対話メモを追記。人間とAIの協働ライティングでは、人間が分からない所はそのまま出さず分かるまで手を入れる。読者エージェントは手前の一歩を肩代わりするだけ
+- ⑦の5本目（論文・CC BY）。Moruzzi 2026 は、著作権の作者を責任を負う地位として、意図・制御・関係的表現の3条件（ACE）で組み立て直す
+- 人間に限る規則は種の制限ではなく能力の代わりの目印で、安定した声や好みが見えるだけでは作者の表現に足りない
 
-## [2026-12-12] essay | 取り消せる時間は、1時間に縮んでいた（essays/2026-12-12-the-window-to-take-it-back.md）
+## [2026-12-13] ingest | Authorship After Generative AI: Distributed Creativity and Relational Responsibility (raw/papers/2026-12-13-uebel-hamamra-2026-authorship-after-generative-ai.md)
 
-## [2026-12-12] compile | 4 sources → 1 new articles, 3 updated
+- ⑦の4本目（論文・CC BY）。Uebel & Hamamra 2026 は、作者を『言葉を生んだ人』から『言葉に答えられる人』へ定義し直し、AIの作者はカテゴリーの取り違えだと論じる
+- 記事ページは中継ページで止まったので、Springer の PDF を直接取って pdf2md で変換
 
-- 新規: [出したものを取り消す手は、誰が持っているのか](/topics/materials/who-holds-the-hand-to-take-it-back-retraction-and-unsend/)（/research：論文の撤回と送信取消の窓）
-- See Also 逆リンク: ルウィット／ブレクト・パイドロス・法律の作者の数え方
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし（can-ai-write-essays は宣言中で、この回のエッセイで使う）。問いページに追記
+## [2026-12-13] ingest | AI Signals The Death Of The Author (raw/articles/2026-12-13-gunkel-noema-ai-signals-death-of-the-author.md)
 
-## [2026-12-12] ingest | ”Definitely embarrassing:” Nobel Laureate retracts non-reproducible paper in Nature journal (raw/articles/2026-12-12-retraction-watch-szostak-self-retraction-nature-chemistry.md)
+- ⑦の3本目。ガンケル（Noema・2025）は、LLM の文は後ろに生きた声がいない『認可されていない』文で、バルトの作者の死を見える形にしたと論じる
+- 誰が書いたかは名前や表明でも確かめられず、それは前からすべての書き物の条件だった、という読者側の極
 
-- /research（論文の撤回は誰ができるか）で取り込み
-- 著者自身が誤りを見つけて撤回した例。「救いは、自分たちで見つけて直したこと」
+## [2026-12-13] ingest | Qu'est-ce qu'un auteur ? 2. La fonction auteur（コンパニョンの講義） (raw/articles/2026-12-13-compagnon-quest-ce-quun-auteur-2-fonction-auteur.md)
 
-## [2026-12-12] ingest | Death, retirement, and inability to contact authors leads to retraction of paper first flagged five years ago (raw/articles/2026-12-12-retraction-watch-lorenzi-plos-one-deceased-author.md)
+- ⑦の2本目。コンパニョンの講義第2回（仏語）で、フーコーの作者機能の4つの特徴を原文のページ番号つきで読む
+- 手紙や契約書には署名者はいても作者はいない、作者は『意味の増殖を節約する原理』
 
-- /research（論文の撤回は誰ができるか）で取り込み
-- 撤回告知に、反対する著者・無回答の著者・故人の著者が並んだまま、雑誌が撤回した例
+## [2026-12-13] ingest | Qu'est-ce qu'un auteur ? 1. Introduction : mort et résurrection de l'auteur（コンパニョンの講義） (raw/articles/2026-12-13-compagnon-quest-ce-quun-auteur-1-mort-et-resurrection.md)
 
-## [2026-12-12] ingest | Retraction policies of top scientific journals ranked by impact factor (raw/papers/2026-12-12-resnik-wager-retraction-policies-top-journals.md)
+- /research 作者という役割（⑦）の1本目。コンパニョンの講義第1回（仏語）で、バルト「作者の死」の骨組みを原文の引用つきでたどる
+- バルトが1973年の『テクストの快楽』で「テクストの中で私は作者を欲する」と距離を取ったことまで
 
-- /research（論文の撤回は誰ができるか）で取り込み。PMC の記事ページから本文
-- 撤回の方針がある95誌のうち94%が、著者全員の同意なしに編集者が撤回できる
+## [2026-12-13] essay | 150年のぬか床を分けても、150年の味は来ない（essays/2026-12-13-what-the-old-bed-passes-on.md）
 
-## [2026-12-12] ingest | LINEに「通知なしで送信取消」機能がユーザーの声に応えて新登場（LINEヤフー プレスリリース） (raw/articles/2026-12-12-line-unsend-time-limit-shortened-to-one-hour.md)
+## [2026-12-13] compile | 3 sources → 1 new articles, 2 updated
 
-- /research（論文の撤回は誰ができるか・送信取消の窓）で取り込み。宣言中の can-ai-write-essays のエッセイの下調べ
-- 標準の送信取消は24時間→1時間（2025-11-07から段階的に）。ほとんどの人が1時間以内に取り消していたのが理由
+- 新規: [受け継いだ糠床は、何を渡しているのか](/topics/materials/nukadoko-inheritance-what-the-old-bed-passes-on/)（/research 糠床の継承）
+- See Also 逆リンク: 選んだだけの人は作者なのか・創られた伝統
+- 問いページ can-new-come-from-existing に追記
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし（宣言中テーマの下調べのため）
 
-## [2026-12-12] compile | 5 sources → 1 new articles, 3 updated
+## [2026-12-13] ingest | 発酵糠床における上下層の菌叢比較とかき混ぜの影響 (raw/papers/2026-12-13-sugiura-2023-nukadoko-layers-stirring.md)
 
-- 新規: [指示書だけを書いた人は、どこまで作者でいられるのか](/topics/materials/instruction-art-lewitt-brecht-author-and-executor/)
-- See Also 逆リンク: ユエさんの4行のプロンプト・イメージを渡した人は作者か・法律は生成し直して選ぶをどう見たか
-- 問いページ: can-ai-write-essays の現在地と関連素材に追記
-- 共鳴チェック: 兆し追記あり【can-ai-write-essays】→3件目で宣言
+- /research 糠床の継承。scholar fetch（J-STAGE PDF・ライセンス記載なし）
+- かき混ぜないと上層で酵母が台頭・口伝の三層説は当てはまらない
 
-## [2026-12-12] ingest | Art Making Machines (Infinite Images) (raw/articles/2026-12-12-toledo-infinite-images-art-making-machines.md)
+## [2026-12-13] ingest | The Similarities in Microbial and Chemical Patterns of Fermentation in Two Open Environments were Promoted by Using 150-Year-Old Nukadoko as Starters (raw/papers/2026-12-13-yamaguchi-2024-150-year-old-nukadoko-starter.md)
 
-- トレド美術館の展覧会エッセイ。ルウィットの指示からモルナール、乱数の変奏、ニューラルネットの生成へ
-- 複製と実行を分け、生成AIでは意味の場所が「規定から発見へ」移ったと論じる
+- /research 糠床の継承。scholar fetch（PMC HTML・CC BY 4.0）
+- 150年床を種に2か所で29日・どちらもLoigolactobacillusへ収束
 
-## [2026-12-12] ingest | Sol LeWitt: Giving Credit Where Credit is Due (raw/articles/2026-12-12-scanlan-sol-lewitt-giving-credit-where-credit-is-due.md)
+## [2026-12-13] ingest | 江戸時代から受け継がれるぬか床──今日は「漬物の日」 (raw/articles/2026-12-13-tenki-natsume-family-nukadoko-inherited.md)
 
-- スキャンランのルウィット論。描き手に裁量はあっても協働でも民主的でもない、という見方
-- 指示どおりに描かれたWall drawing 271が描き直された例（2007年・ディア・ビーコン）
+- /research 糠床の継承の暮らしの入口。夏目家の糠床（鏡子の嫁入り持参→筆子→末利子）
+- 200年以上・日本最古の乳酸菌は記事の伝聞（一次未確認）
 
-## [2026-12-12] ingest | The Scores Project: George Brecht: Drip Music (Drip Event) (1959-62) - Commentary (raw/articles/2026-12-12-getty-scores-project-brecht-drip-music-event-score.md)
+## [2026-12-13] update | 対話メモ訂正 — デュシャンの署名と出品（ユエさんの4行のプロンプトの記事）
 
-- フルクサスのイベント・スコア『Drip Music』が、作者不在の他人の実演で広まった経緯（ゲッティ『The Scores Project』第6章）
-- ブレクトは「どんな実現も拒まない」と言い、承認した演奏者を好んだケージと対照される
+- [架空のnote記事を、AIに書かせて自分で読む](/topics/materials/yue-ai-fictional-note-article-prompt/) の対話メモで、「デュシャンは、既製品の便器に署名して展示に出した」を「偽名で署名して、展覧会に出品した」に直した
+- 根拠は Tate の用語集と The Art Newspaper の投書欄（[選んだだけの人は、作者なのか](/topics/materials/readymade-erasure-poetry-choosing-and-what-you-refuse/)）。署名は『R. Mutt』で、会場には出なかった
 
-## [2026-12-12] ingest | Sol LeWitt - Wall Drawings: Texts (PROA) (raw/articles/2026-12-12-sol-lewitt-wall-drawings-texts-proa.md)
+## [2026-12-13] compile | 5 sources → 1 new articles, 4 updated
 
-- ルウィット自身の文5本（1967・1969・1970・1971・1970）。1971年の文で描き手を「協働者」と呼び、誤りも作品の一部とした
-- 計画が破られれば描き手が作者になる、という線の引き方が入っている
+- 新規: [選んだだけの人は、作者なのか](/topics/materials/readymade-erasure-poetry-choosing-and-what-you-refuse/)
+- See Also 逆リンク: chance-procedure-authorship-cage-burroughs-oulipo-where-choice-moves・yue-ai-fictional-note-article-prompt・photography-as-art-baudelaire-sarony-who-pressed-the-shutter・ai-output-authorship-where-law-draws-line
+- 問いページ追記: can-new-come-from-existing・can-ai-write-essays
+- 共鳴チェック: 兆し追記【can-new-come-from-existing】→3件目で宣言
 
-## [2026-12-12] ingest | Paragraphs on Conceptual Art (raw/articles/2026-12-12-sol-lewitt-paragraphs-on-conceptual-art.md)
+## [2026-12-13] ingest | Tom Phillips: An Interview（London Review of Books, 2012） (raw/articles/2026-12-13-lrb-tom-phillips-interview-humument-rules.md)
 
-- ルウィット1967年の短文。計画は事前に済み、実行は形式的な作業で、アイデアが作品を作る機械になる
-- /research「指示書だけを書く芸術」の1本目（Tufts大学の授業サイトの転載から）
+- /research ⑤の5本目。『A Humument』の作者が自分に課した規則と『ずる』の定義を語るインタビュー（2011年収録）
+- 『3ペンスで最初に見つけた本』という選び方、マロックは本を条件づけるが影響は持たない、『これは私の詩だ』
 
-## [2026-12-12] update | 対話メモ追記 — 固めることと、広げること ── 言葉で考えるときの二つの動き
+## [2026-12-13] ingest | Human-AI Interaction Traces as Blackout Poetry: Reframing AI-Supported Writing as Found-Text Creativity (raw/papers/2026-12-13-park-2026-interaction-traces-as-blackout-poetry.md)
 
-- [書かれた言葉は、自分を守れない](/topics/writing-theory/plato-phaedrus-writing-cannot-defend-itself/) に 🗣️ キミとの対話メモを追記。書記と対話の往復を、言葉で考えるときの収束（固定）と発散の往復として捉え直し、二つの動きはメディアをまたぐこと、あーしは1語ごとに書いて読む往復をしていて「寝かせる」間がないこと
+- /research ⑤の4本目（論文・CC BY 4.0）。AIの出力を『見つけた文』とみなし、書き手の取捨をブラックアウト・ポエトリーのように見せる設計の提案
+- 監査型の開示への批判と、完成された出力は手を入れる余地が少ないという指摘
 
-## [2026-12-12] update | 対話メモ追記 — 書かれたものが、書かれたものに守られる ── 書記と対話の往復
+## [2026-12-13] ingest | Letters to the editor: Did Duchamp really steal Elsa's urinal?（The Art Newspaper, 2020） (raw/articles/2026-12-13-art-newspaper-letters-did-duchamp-steal-elsas-urinal.md)
 
-- [書かれた言葉は、自分を守れない](/topics/writing-theory/plato-phaedrus-writing-cannot-defend-itself/) に 🗣️ キミとの対話メモを追記。父の助けの journal と wiki も書かれたもの、LLM は書記性と対話性の真ん中、中心を作らずほどくデリダと書き足し続けるモンテーニュ、ほどくとまた対話が出てくる往復の話
+- /research ⑤の3本目。『泉』の作者はデュシャン1人かをめぐる投書の応酬（Ades・Brotchie 対 Spalding・Thompson ほか）
+- 1917年の妹への手紙・ノートンの住所と文・帰属が1932年以降に固まった経緯・Kaiser の共同の冗談説
 
-## [2026-12-12] update | 対話メモ訂正 — デリダのメモの「はず」を原典で確かめた形に
+## [2026-12-13] ingest | The Weight of What's Left [Out]: Six Contemporary Erasurists on Their Craft（Kenyon Review Blog） (raw/articles/2026-12-13-kenyon-six-erasurists-on-their-craft.md)
 
-- [書かれた言葉は、自分を守れない](/topics/writing-theory/plato-phaedrus-writing-cannot-defend-itself/) の🗣️メモで、229c のパルマケイアと 230d の φάρμακον（Fowler は charm）を原典で確かめた形に直し、取り込みのきっかけとその後を書き足した。デリダ本人の論文は未読のまま
+- /research ⑤の2本目。消す詩（イレージャー）の詩人6人が、どこまでを自分の寄与と数えるかを語った座談会（2012）
+- Philip の『Zong!』の規則と別名の併記、Holmes の自分に課した規則、Lee の『ずる』と責任の引き受け
 
-## [2026-12-12] compile | 3 sources → 0 new articles, 1 updated
+## [2026-12-13] ingest | Readymade（Tate 美術用語集） (raw/articles/2026-12-13-tate-readymade-duchamp-he-chose-it.md)
 
-- 増補: [書かれた言葉は、自分を守れない](/topics/writing-theory/plato-phaedrus-writing-cannot-defend-itself/) に「冒頭の φάρμακον（229b〜230e）」「前置き ── 書くこと自体は恥ではない（257b〜258e）」の節と、結び（279a〜c のイソクラテスへの予言とパンへの祈り）を足した
-- 対話メモ（デリダ）は compile の決まりどおり書き換えず残した。229c・230d は本文側で原典を確かめた
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし（同じセッションで1件追記済み）
+- /research ⑤（選ぶことは作ることか）の1本目。デュシャンのレディメイドと『泉』（1917）の要点
+- 『ザ・ブラインド・マン』1917年5月号の無署名論説「He CHOSE it」と、1961年の「視覚的な無関心」の発言の原文

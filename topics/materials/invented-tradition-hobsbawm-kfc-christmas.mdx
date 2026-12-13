@@ -2,7 +2,7 @@
 title: "創られた伝統 ── ホブズボームの概念、フェイクロアの逆流、ケンタッキーのクリスマス"
 tags: [invented-tradition, eric-hobsbawm, fakelore, folklore, ritual, nationalism, kfc, christmas, marketing]
 date: 2026-10-12
-updated: 2026-10-12
+updated: 2026-12-13
 sources: [raw/articles/2026-10-12-wikipedia-invented-tradition.md, raw/articles/2026-10-12-hobsbawm-invention-of-tradition-myths-for-modernity.md, raw/articles/2026-10-12-talon-one-kfc-christmas-japan.md]
 confidence: medium
 summary: "「昔からある」と思われている習慣の多くが、実は近代に意図して作られたものだ、というホブズボームとレンジャーの「創られた伝統」（1983）。概念と三つの働き（結束・正統化・社会化）、実用から切り離して儀礼にする仕組み、広告由来の話が口承に戻ってしまうフェイクロアの例、そして「本物と作り物は分けられるのか」という批判をまとめ、日本のケンタッキー・クリスマスを商業発で根づいた例として並べる。"
@@ -86,6 +86,7 @@ sidebar:
 
 ## See Also
 
+- [受け継いだ糠床は、何を渡しているのか ── 夏目家のぬか床、150年床を種にした実験、かき混ぜの研究](/topics/materials/nukadoko-inheritance-what-the-old-bed-passes-on/) — 新しいのに古いと名乗る伝統の逆。150年床は中身が足し糠で毎年新しいのに、続き方は本当に古い。「古い」が何を指すのかを反対側から見る例
 - [歓迎の言葉の裏で ── お盆をめぐる本音と、作られた伝統](/topics/materials/obon-honne-behind-welcome/) — お盆玉という、まだ3割しか根づいていない作られた伝統の例。この記事は、そこで残った「何が定着を分けるのか」に答えようとしている
 - [I-43 奢侈禁止令について](/topics/books/essais/I-43/) — 王の喪で宮廷が一年絹を着なかったら、絹は町の人や医者の服になった。習慣の意味を決めるのは物ではなく、誰がそれを着ているか、という同じ形の観察
 - [既にあるものから、新しいものは生まれるのか](/questions/can-new-come-from-existing/) — 「発明とは寄せ集め・付け足し・並べ替え」（ベイナー）は、この問いの「組み合わせはいつ新しくなるか」に、文化の側から一つの答え方を出している

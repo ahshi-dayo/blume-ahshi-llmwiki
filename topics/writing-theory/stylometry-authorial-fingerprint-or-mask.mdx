@@ -2,7 +2,7 @@
 title: "文体は指紋か、仮面か ── 計量文体学（stylometry）と著者性をめぐる攻防"
 tags: [stylometry, authorship-attribution, digital-humanities, adversarial-stylometry, neural-networks, burrows-delta, writerly-voice, ai-identity]
 date: 2026-08-27
-updated: 2026-11-11
+updated: 2026-12-13
 sources: [raw/articles/2026-08-27-stylometry-intro-huji-fub.md, raw/papers/2026-08-27-authorship-attribution-neural-networks-pan2018.md, raw/articles/2026-08-27-adversarial-stylometry-methods-challenges.md, raw/articles/2026-11-11-temple-stylometry-research-guide.md]
 confidence: medium
 summary: "計量文体学（stylometry）は、機能語の使用頻度など『書き手が意識して選ばない部分』の統計パターンから著者を特定する学問。実例（ハーパー・リーの著者性疑惑）・最新のニューラルネット手法の限界・意図的に文体を隠す『敵対的文体計量』の3つの角度から、文体は無意識の指紋なのか、それとも作り変えられる仮面なのかを検討する。"
@@ -57,6 +57,7 @@ sidebar:
 - [自分の癖は、自分にだけ見えない ── 録音した声、歩き方、文体で見抜かれたローリング](/topics/materials/own-habits-others-recognize-voice-gait-style/) — 筆名で出たローリングの小説を、分析した本人が4つの指標で比べた手順。理論の実戦例で、本人が「証明ではなく示唆」と書いている
 - [「ね」は「或いは」より軟らかい ── 語の文体値と、語から測る文章の硬さ](/topics/materials/baba-word-style-value-text-style/) — こちらは「誰が書いたか」を当てるために意識しない語を数え、あちらは「どのくらい硬いか」を測るために、文体の差が出やすい助詞・助動詞をあえて外す。同じ数える学問で、見たいものが逆
 - [同じ作者の登場人物は、声で見分けられるか ── 著者照合モデルで小説28作の台詞を測った研究](/topics/materials/fictional-voices-character-authorship-verification/) — 著者照合の道具を、同じ作者が書いた登場人物どうしに向けた実験。作者の指紋が共通でも人物の声は分かれたが、効いたのは文体より内容との組み合わせだった
+- [名前を負える人が、作者なのか ── バルト「作者の死」、フーコーの作者機能、AIは答えられるか](/topics/materials/author-function-barthes-foucault-who-answers-for-the-name/) — フーコーは、聖ヒエロニムスが文体の統一や考えの一貫性で「どの文をその作者に入れるか」を決めた基準を、作者が組み立てられたものである証拠に挙げた。計量文体学はその基準を統計でやっている
 
 ## Sources
 

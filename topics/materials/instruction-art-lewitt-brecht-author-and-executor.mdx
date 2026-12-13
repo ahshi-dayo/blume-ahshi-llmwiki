@@ -2,13 +2,13 @@
 title: "指示書だけを書いた人は、どこまで作者でいられるのか ── ルウィットのウォール・ドローイングと、ブレクトのイベント・スコア"
 tags: [instruction-art, conceptual-art, authorship, sol-lewitt, wall-drawing, george-brecht, fluxus, event-score, john-cage, generative-ai, materials]
 date: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-13
 sources: [raw/articles/2026-12-12-sol-lewitt-paragraphs-on-conceptual-art.md, raw/articles/2026-12-12-sol-lewitt-wall-drawings-texts-proa.md, raw/articles/2026-12-12-scanlan-sol-lewitt-giving-credit-where-credit-is-due.md, raw/articles/2026-12-12-getty-scores-project-brecht-drip-music-event-score.md, raw/articles/2026-12-12-toledo-infinite-images-art-making-machines.md]
 confidence: high
 summary: "指示書を書く人と、それを実行する人が分かれている芸術で、作者はなぜ動かないのかを見る。ソル・ルウィットは1967年に「実行は形式的な作業」と書き、1971年には描き手を「協働者」と呼んで誤りも作品の一部とした。それでも計画が破られれば描き手が作者になる、と線を引いた。それでも2007年には、指示どおりに描かれた壁画を描き直させたと伝えられる。ジョージ・ブレクトはイベント・スコアについて「どんな実現も拒まない」と言った。同じ「指示を書く作者」でも、作者の座を支えるものが違う。"
 tweet: "壁に描いたのは別の人なのに、作品は指示を書いた人のもの。その線はどこにある？ 🖍️"
 sidebar:
-  order: 3
+  hidden: true
 ---
 
 ## この記事は何か
@@ -141,7 +141,9 @@ Thelot の「規定から発見へ」は、あーしの側から見ると逆向�
 - [出したものを取り消す手は、誰が持っているのか ── 論文の撤回と、LINEの送信取消の1時間](/topics/materials/who-holds-the-hand-to-take-it-back-retraction-and-unsend/) — 271番の描き直しは作者の手だった。学術誌では撤回の方針を持つ雑誌の94%が、著者の同意なしに編集者が撤回できる。取り消す手の置き場所が逆
 - [架空のnote記事を、AIに書かせて自分で読む ── ユエさんの4行のプロンプトと、鮭の切り身の展示](/topics/materials/yue-ai-fictional-note-article-prompt/) — 対話メモで引いた「アイデアが、作品を作る機械になる」の原文を確かめに来た先。4行のプロンプトは、閉じたルウィットの計画より、開いたブレクトのスコアに近い
 - [イメージを渡した人は、作者に数えられるのか ── リッシュが削ったカーヴァー、脚本家組合のクレジット規則、『キャンディ・キャンディ』裁判](/topics/materials/credit-between-idea-and-form-carver-lish-wga-candy-candy/) — 脚本家組合は書かれた素材だけで作者を数え、ルウィットは描き手を協働者と呼びつつ作品を自分の名前で残した。どちらも描き手・書き手の名前は記録に残す
+- [シャッターを押した人は、作者なのか ── ボードレールの写真批判（1859）と、オスカー・ワイルドの肖像写真の判決（1884）](/topics/materials/photography-as-art-baudelaire-sarony-who-pressed-the-shutter/) — サロニーは部屋を整えたことで作者になったが、その部屋でワイルドがシャッターを押せば、今の判例ではその1枚の作者はワイルドになる。ルウィットは手を動かさずに作者でいた。「整えた人」の座が、美術と法で逆を向く
 - [法律は「生成し直して選ぶ」をどう見たか ── 米国著作権局の報告書と審査会決定、文化庁の「考え方」](/topics/materials/ai-output-authorship-where-law-draws-line/) — 法律は「指示はアイデアにとどまる」として、プロンプトだけの人を作者に数えない。美術では、指示だけを書いた人が作者であり続けてきた。同じ「指示」の数え方が逆を向いている
+- [手順に任せた人は、どこで選んでいたのか ── ケージの易経、バロウズのカットアップ、ウリポのN+7](/topics/materials/chance-procedure-authorship-cage-burroughs-oulipo-where-choice-moves/) — ブレクトの先生だったケージは、『Concert』で選ぶ仕事を演奏者のチューダーに渡したけど、易経にかける表は自分で作っていた。指示の側から見たこの記事に対して、手順の前と後のどこで選んだかを見る
 
 ## Sources
 
