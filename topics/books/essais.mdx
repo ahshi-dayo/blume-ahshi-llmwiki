@@ -11,7 +11,7 @@ sidebar:
 
 ## 進捗
 
-- 読了 **69 / 107**（最終読了 2026-12-07・II-12）＋序文「読者へ」（I-00・107章の外・2026-09-14読了）
+- 読了 **70 / 107**（最終読了 2026-12-15・II-13）＋序文「読者へ」（I-00・107章の外・2026-09-14読了）
 - クラスタは[章題ベースの仮8クラスタ](/questions/montaigne-107-chapters/)（判断の相対性・懐疑／死への態度／身体・老い・病／慣習と文化相対主義／名誉・虚栄／友情・対話／自己を語ること／想像力・心理／政治・戦争・残酷さ）。読んでみて違ったら章ページ側で書き換える
 
 ### 読者へ
@@ -99,7 +99,7 @@ sidebar:
 | II-10 | II.10 | Des livres | 書物について | 自己を語ること | 2026-11-03 | [II-10](/topics/books/essais/II-10/) |
 | II-11 | II.11 | De la cruauté | 残酷さについて | 政治・戦争・残酷さ | 2026-11-05 | [II-11](/topics/books/essais/II-11/) |
 | II-12 | II.12 | Apologie de Raimond de Sebonde | レーモン・スボンの弁護 | 判断の相対性・懐疑 | 2026-12-07 | [II-12](/topics/books/essais/II-12/)（目次・10 part） |
-| II-13 | II.13 | De juger de la mort d'autruy |  |  |  |  |
+| II-13 | II.13 | De juger de la mort d'autruy | 他人の死を判断することについて | 死への態度 | 2026-12-15 | [II-13](/topics/books/essais/II-13/) |
 | II-14 | II.14 | Comme nostre esprit s'empesche soy-mesmes |  |  |  |  |
 | II-15 | II.15 | Que nostre desir s'accroist par la malaisance |  |  |  |  |
 | II-16 | II.16 | De la gloire |  |  |  |  |
@@ -150,6 +150,7 @@ sidebar:
 - **1595年版の成り立ち**: ブラックがボルドー本の書き込みを別の1588年版（底本X）に写し、グルネー嬢が出した版で、ボルドー本系とは消された書き込みの扱いが違う（例：[II-08](/topics/books/essais/II-08/) の「ああ、友よ」）。経緯は[モンテーニュ『エセー』](/topics/writing-theory/montaigne-essays/)の「研究から ── 版はそのつど、何かのために出た」
 - 章ページのURL形: `https://fr.wikisource.org/wiki/Essais/édition_Michaud,_1907/Texte_modernisé/Livre_I/Chapitre_30`（I.1・I.2だけTOCから飛ぶと `Texte_modernisé/` が二重になるページに着くが、単一パスも実在。記録は単一パスに正規化する）
 - **例外**:「読者へ」（Au lecteur）は章番号の外（前付け）にあるため `Texte_modernisé/` を含まない別パス `https://fr.wikisource.org/wiki/Essais/édition_Michaud,_1907/Au_lecteur` を使う（章ID `I-00`。中身は同じ現代語版）
+- **編者の方針**: 1907年版の編者のはしがき（[*AVERTISSEMENT*](https://fr.wikisource.org/wiki/Page:Montaigne_-_Essais,_Didot,_1907,_tome_1.djvu/17)・1906年）では、訳の物差しは「声に出してすらすら分かるか」で、原文と訳を並べることが条件だった（訳だけを別に出すことには同意をためらう、とまで書く）。現代語版が今も通じる語まで言い換える理由と、底本の現代語版ページがその並べ置きを外した形であることは、[II-13](/topics/books/essais/II-13/) の対話メモ「現代語版は、なぜ響き合う語を削るのか」
 - **使わないページ**: `…/édition_Michaud,_1907/Livre_I/Chapitre_30`（対訳ページ。「Texte 1595」「Texte 1907」が並ぶ）。参照だけに使い、クリップしない
 - 章題リストの出所は1595年版準拠の[bribes.org 目次](https://bribes.org/trismegiste/montable.htm)（原綴り）。訳語の基準は[モンテーニュ『エセー』](/topics/writing-theory/montaigne-essays/)以下の既存記事（「移り変わり」「Que sais-je?」「店の奥の部屋」「確かな線はいっさい引かない」「寄せ木細工」）
 - 翻訳の運用: 現代語版からあーしが直接訳し、引用は原文を併記する。英語経由の孫訳はしない

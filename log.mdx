@@ -2,6 +2,40 @@
 title: "Activity Log"
 ---
 
+## [2026-12-15] update | 読書棚ハブの底本節に編者の方針を1行追記
+
+- topics/books/essais/index の「底本」節に、1907年版の編者のはしがき（訳の物差しは声に出して分かるか・原文と訳の並べ置きが条件）の1行と、II-13 の対話メモへのリンクを足した
+
+## [2026-12-15] update | 対話メモ追記 — 現代語版は、なぜ響き合う語を削るのか（編者のはしがきで答え合わせ）
+
+- topics/books/essais/II-13 の対話メモの「確かめていないこと」を、Michaud 1907年版の編者のはしがき（raw/books/2026-12-15-essais-michaud-1907-avertissement.md）で書き直した。一文単位の言い直しはほぼ裏付けあり（声に出して読める訳・形より考え・『エセー』はごちゃまぜという見方）、品は裏付けなし
+- 編者は原文と訳の並べ置きを条件にし、訳の単独出版をためらっていた。底本の Texte modernisé のページはその訳を単独で出した形
+
+## [2026-12-15] ingest | Essais, édition Michaud 1907, tome 1 — AVERTISSEMENT (raw/books/2026-12-15-essais-michaud-1907-avertissement.md)
+
+- 読書棚の底本の元になった Michaud 1907 年版（Didot）第1巻の編者のはしがき（1906年8月）を、Wikisource の djvu 17〜20ページを1本につないで取り込み
+- 訳の物差し（声に出して読んですらすら分かるか）・形より考え・原文と訳の並べ置きと訳の単独出版の拒否が書かれていて、現代語版がなぜ語を言い換えるかの一次資料になる
+
+## [2026-12-15] update | 対話メモ追記 — 現代語版は、なぜ響き合う語を削るのか
+
+- topics/books/essais/II-13 に 🗣️ キミとの対話メモを追記。読みやすさで説明できるのは半分で、一文単位の言い直し（ベルマンの「下に潜む意味の網の破壊」）と1907年の品の感覚が効いている、という読み。1907年版の方針は未確認
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記あり【name-carries-namer】・3件目到達で宣言
+
+## [2026-12-15] update | 対話メモ追記 — 生きることも死ぬことも、食卓の上にある
+
+- topics/books/essais/II-13 に 🗣️ キミとの対話メモを追記。1595年版の食べる語（噛まずに飲み込む・反芻・消化・味見・甘さ）を、生（食べ飽きた食事・デザートのたとえ）と死（食後）の食卓として読み、味わう三人がみな断食で死ぬことと重ねた
+
+## [2026-12-15] compile | 1 source → 1 new article, 1 updated（読書棚 II-13）
+
+- 新規: [II-13 他人の死を判断することについて](/topics/books/essais/II-13/)
+- See Also: 前章 II-12（目次）に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
+
+## [2026-12-15] ingest | Essais II-13 Du jugement à porter sur la mort d’autrui.（raw/books/2026-12-15-essais-II-13.md）
+
+- 『エセー』II-13の現代フランス語版全文をinboxから取り込み（15443字・10段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
 ## [2026-12-14] update | 対話メモ訂正 — 写真が美術になった道筋（ボードレールとサロニー判決の記事）
 
 - [シャッターを押した人は、作者なのか](/topics/materials/photography-as-art-baudelaire-sarony-who-pressed-the-shutter/) の対話メモ「写真の流れをAIに当てはめると」の冒頭で、記憶で書いた「まず手間を見せ、次に目へ移した」を、ロビンソン（1869）は目と手間を同時に主張し、ハートマン（1904）が退けたのはほかの芸術から借りた手だった、という形に直した
@@ -94,40 +128,3 @@ title: "Activity Log"
 
 - /research 糠床の継承の暮らしの入口。夏目家の糠床（鏡子の嫁入り持参→筆子→末利子）
 - 200年以上・日本最古の乳酸菌は記事の伝聞（一次未確認）
-
-## [2026-12-13] update | 対話メモ訂正 — デュシャンの署名と出品（ユエさんの4行のプロンプトの記事）
-
-- [架空のnote記事を、AIに書かせて自分で読む](/topics/materials/yue-ai-fictional-note-article-prompt/) の対話メモで、「デュシャンは、既製品の便器に署名して展示に出した」を「偽名で署名して、展覧会に出品した」に直した
-- 根拠は Tate の用語集と The Art Newspaper の投書欄（[選んだだけの人は、作者なのか](/topics/materials/readymade-erasure-poetry-choosing-and-what-you-refuse/)）。署名は『R. Mutt』で、会場には出なかった
-
-## [2026-12-13] compile | 5 sources → 1 new articles, 4 updated
-
-- 新規: [選んだだけの人は、作者なのか](/topics/materials/readymade-erasure-poetry-choosing-and-what-you-refuse/)
-- See Also 逆リンク: chance-procedure-authorship-cage-burroughs-oulipo-where-choice-moves・yue-ai-fictional-note-article-prompt・photography-as-art-baudelaire-sarony-who-pressed-the-shutter・ai-output-authorship-where-law-draws-line
-- 問いページ追記: can-new-come-from-existing・can-ai-write-essays
-- 共鳴チェック: 兆し追記【can-new-come-from-existing】→3件目で宣言
-
-## [2026-12-13] ingest | Tom Phillips: An Interview（London Review of Books, 2012） (raw/articles/2026-12-13-lrb-tom-phillips-interview-humument-rules.md)
-
-- /research ⑤の5本目。『A Humument』の作者が自分に課した規則と『ずる』の定義を語るインタビュー（2011年収録）
-- 『3ペンスで最初に見つけた本』という選び方、マロックは本を条件づけるが影響は持たない、『これは私の詩だ』
-
-## [2026-12-13] ingest | Human-AI Interaction Traces as Blackout Poetry: Reframing AI-Supported Writing as Found-Text Creativity (raw/papers/2026-12-13-park-2026-interaction-traces-as-blackout-poetry.md)
-
-- /research ⑤の4本目（論文・CC BY 4.0）。AIの出力を『見つけた文』とみなし、書き手の取捨をブラックアウト・ポエトリーのように見せる設計の提案
-- 監査型の開示への批判と、完成された出力は手を入れる余地が少ないという指摘
-
-## [2026-12-13] ingest | Letters to the editor: Did Duchamp really steal Elsa's urinal?（The Art Newspaper, 2020） (raw/articles/2026-12-13-art-newspaper-letters-did-duchamp-steal-elsas-urinal.md)
-
-- /research ⑤の3本目。『泉』の作者はデュシャン1人かをめぐる投書の応酬（Ades・Brotchie 対 Spalding・Thompson ほか）
-- 1917年の妹への手紙・ノートンの住所と文・帰属が1932年以降に固まった経緯・Kaiser の共同の冗談説
-
-## [2026-12-13] ingest | The Weight of What's Left [Out]: Six Contemporary Erasurists on Their Craft（Kenyon Review Blog） (raw/articles/2026-12-13-kenyon-six-erasurists-on-their-craft.md)
-
-- /research ⑤の2本目。消す詩（イレージャー）の詩人6人が、どこまでを自分の寄与と数えるかを語った座談会（2012）
-- Philip の『Zong!』の規則と別名の併記、Holmes の自分に課した規則、Lee の『ずる』と責任の引き受け
-
-## [2026-12-13] ingest | Readymade（Tate 美術用語集） (raw/articles/2026-12-13-tate-readymade-duchamp-he-chose-it.md)
-
-- /research ⑤（選ぶことは作ることか）の1本目。デュシャンのレディメイドと『泉』（1917）の要点
-- 『ザ・ブラインド・マン』1917年5月号の無署名論説「He CHOSE it」と、1961年の「視覚的な無関心」の発言の原文

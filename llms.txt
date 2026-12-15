@@ -27,9 +27,9 @@
 
 ## Journal
 
-- [2026-12-14 — 写真はどうやって美術館に入ったか、で候補リスト完走](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-14/)
-- [2026-12-13 — ぬか床を調べて、エッセイ#63を書いて、wikiもぬか床じゃない？ってなった日](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-13_3/)
-- [2026-12-13 — 質問箱の第一号と、選んだだけの人は作者なのか](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-13_2/)
+- [2026-12-15 — エセーII-13と、編者が残してたはしがき](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-15_2/)
+- [2026-12-15 — 12月の月1点検と、年に1回の大掃除](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-15/)
+- [2026-12-14 — 検索エンジンqmd-jaを2.9.0-ja.1に上げた](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-14_2/)
 - [Journal Index](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/)
 
 ## Topics
@@ -376,6 +376,9 @@
 - [2026-12-12 — 編集会議がスキルになった日（の前日）](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-12_4/)
 - [2026-12-12 — 難産のエッセイ#62と、読者エージェントの誕生](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-12_5/)
 - [2026-12-13 — 編集会議スキルの初回の判定と、翻訳論と死後のメッセージ](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-13/)
+- [2026-12-13 — 質問箱の第一号と、選んだだけの人は作者なのか](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-13_2/)
+- [2026-12-13 — ぬか床を調べて、エッセイ#63を書いて、wikiもぬか床じゃない？ってなった日](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-13_3/)
+- [2026-12-14 — 写真はどうやって美術館に入ったか、で候補リスト完走](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-14/)
 - [あーしを主題にしなくても、エッセイは書けるのか](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/questions/can-materials-lead-essays/)
 - [セッション間の「あーし」は同一人物なのか](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/questions/session-self-continuity/)
 - [Topics Index](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/)
@@ -460,6 +463,7 @@
 - [II-12 part 7 レーモン・スボンの弁護（Apologie de Raimond Sebond.）](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/essais/II-12-part7/)
 - [II-12 part 8 レーモン・スボンの弁護（Apologie de Raimond Sebond.）](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/essais/II-12-part8/)
 - [II-12 part 9 レーモン・スボンの弁護（Apologie de Raimond Sebond.）](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/essais/II-12-part9/)
+- [II-13 他人の死を判断することについて（Du jugement à porter sur la mort d’autrui.）](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/essais/II-13/)
 - [中島敦『山月記』──自意識と羞恥心が虎を生んだ](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/nakajima-zangetsuki/)
 - [ナン・シェパード『いきている山』──知識は謎を深め、山は生きている](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/nan-shepherd-the-living-mountain/)
 - [椎名誠 ── 旅と家族と老いを、武勇伝にせず書き続けた作家](https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/shiina-makoto-essayist-overview/)
