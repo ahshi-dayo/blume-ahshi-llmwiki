@@ -2,7 +2,7 @@
 title: "翻訳は作品の「死後の生」か、訳者の仕事か ── ベンヤミン「翻訳者の課題」とベルマンの読み替え"
 tags: [translation, translation-studies, walter-benjamin, antoine-berman, friedrich-schleiermacher, lawrence-venuti, foreignization, pure-language]
 date: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-16
 sources: [raw/papers/2026-12-13-mitsugi-2009-benjamin-translation-thought-pure-language.md, raw/papers/2026-12-13-kishi-2011-berman-age-of-translation-benjamin-commentary.md, raw/papers/2026-12-13-saito-berman-foreignness-in-translation-schleiermacher-venuti.md]
 confidence: medium
 summary: "ベンヤミンの「翻訳者の課題」（1923）は、作品は作者が筆を置いても凝固せず、翻訳の中で「生き延びる」と考え、読者も訳者も脇に置いて「純粋言語」から翻訳を組み直した。フランスの翻訳家・理論家アントワーヌ・ベルマンはこれを註解しながら、ベンヤミンは訳者という主体を消したままだと批判し、翻訳を、異質なものを受け入れて自分の言語を変える訳者の仕事として読み替えた。その下敷きにあるシュライアーマハーの「二つの道」とヴェヌティの「受容化／異質化」まで、日本の研究者による3本の論文でたどる。"
@@ -79,6 +79,7 @@ sidebar:
 ## See Also
 
 - [下に潜む意味の網の破壊](/topics/writing-theory/berman-destruction-of-underlying-networks/) — 同じベルマンの「否定的分析」。訳が「言葉の姿」を壊す傾向の一覧で、この記事の「言葉の姿への忠実さ」の裏側にあたる。シュライアーマハーの二つの道を記憶で書いた対話メモの、裏取りの先がこの記事
+- [自分で付けた言葉で、自分の物が見つからない](/topics/materials/re-finding-own-words-teevan-bergman-vocabulary-problem/) — 訳者が二つの語を一つにまとめたのと同じことを、人は自分の検索語にもやる。数時間後に元の語を要約して思い出す人がいた。名付けの時点の目が名前に残る話の、自分どうしの版
 - [翻訳という執筆](/topics/writing-theory/translation-as-writing/) — 文芸翻訳者の証言は「異ではなく同が翻訳を成立させる」と言う。シュライアーマハーとベルマンは異質さを残すことに翻訳の価値を置くので、正面からぶつかる
 - [コンステレーション（星座）](/topics/writing-theory/walter-benjamin-constellation-konstellation/) — 同じベンヤミンの別の柱。ベルマンは、ベンヤミンの断片的なテクストどうしが続きではなく「星座的布置」をなすと読んでいた（岸による）
 - [取り消せる時間は、1時間に縮んでいた](/essays/2026-12-12-the-window-to-take-it-back/) — 出したものに手が届く時間には終わりがある、と書いたエッセイ#62。ベンヤミンは、作者の手が届かなくなったあとも作品は生き延びると言う

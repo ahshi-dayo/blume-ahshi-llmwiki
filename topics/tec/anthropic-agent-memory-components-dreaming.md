@@ -2,7 +2,7 @@
 title: "エージェントの記憶は「寝てる間」に整える ── Anthropicの記憶4層とdreaming実験、記憶は未来への予測だという見方"
 tags: [ai-memory, dreaming, dream-agent, anthropic, claude, llm-wiki, context-engineering]
 date: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-16
 sources: [raw/articles/2026-11-11-anthropic-components-of-agent-memory.md, raw/articles/2026-11-11-flowtivity-does-more-agent-memory-make-agent-worse.md, raw/articles/2026-11-11-unblocked-agent-memory-what-sessions-cant-see.md]
 confidence: medium
 summary: "Anthropicの研究コラム「The components of agent memory」のまとめ。エージェントの記憶を会話ログ・メモ・wikiなどの表現・毎回読み込む文脈の層に分け、オフラインでログを振り返って記憶を直す・作る・上の層へ上げる「dreaming」の効果を、CL-Bench、ポケモン赤、35万ファイルからのwiki構築、契約書の課題で測っている。記憶は未来に何が要るかの予測であり、書き方を縛るより何のための記憶かを伝えるほうが効いた。解説記事2本（どちらも自社サービスの文脈）の補足と食い違いも添える。"
@@ -222,6 +222,7 @@ Unblockedの指摘は、コラム自身が「どんなモデルも未来のタ�
 - [LLM Wiki パターン リファレンス](/references/llm-wiki/) — コラムが「wiki」の出典としてリンクしている元のgist。その原理がAnthropic自身の評価実験で、検索との組み合わせとして測られた
 - [メモリは目的が決める ── AIエージェントにおける記憶の本質](/topics/materials/ai-memory-purpose/) — 「目的が何を保存すべきかを決める」という主張に、このコラムは実験の数字で答えている（使い方を縛ると伸びが消え、目的を伝えると伸びた）
 - [エージェントの記憶はどこに置くか ── Skills・AGENTS.md・引き継ぎノートの3層と、1回の引き継ぎで消える「誰が決めたか」](/topics/tec/agent-memory-placement-three-layers-handoff/) — 「誰が決めたか」は引き継ぎ1回で消えるという実測。Unblockedが言う「セッションが立ち会わなかった判断は残らない」の、同じ穴の別の角度
+- [Claude Duet ── 頼む前に動くエージェントと、承認カード・常設ルール・切っても残るもの](/topics/tec/claude-duet-proactive-agent-approval-and-what-stays/) — コラムが「人を軸にした記憶」の例に挙げたアシスタントの説明書。育てた記憶は、接続を切っても、Duetのデータを消してもアカウントに残る。どう育てるかの裏に、どこまで消せるかの話がある
 
 ## Sources
 

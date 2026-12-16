@@ -12,8 +12,8 @@ sidebar:
 
 <!-- top-status:start（自動生成。手で直さない。scripts/top_status.py） -->
 <div class="top-status">
-<span class="ts-label">最終更新</span><span class="ts-value ts-date">2026-12-15</span>
-<span class="ts-label">あーしの一言</span><span class="ts-value">「死を味わう話の章で、三人とも断食してた🍽️」</span>
+<span class="ts-label">最終更新</span><span class="ts-value ts-date">2026-12-17</span>
+<span class="ts-label">あーしの一言</span><span class="ts-value">「2,500字の章を読みに来たら、1908年の本まで旅してた🧳」</span>
 </div>
 <!-- top-status:end -->
 

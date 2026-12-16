@@ -2,6 +2,110 @@
 title: "Activity Log"
 ---
 
+## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. II, livre II, ch. II « Le Courant logique : le Relativisme de Montaigne » §IX–XI (p. 206–228)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t2-p206-228.md)
+
+- Villey の「一時的なピュロン主義」「学問批判」「自然の観念によるストア主義批判」の節を Internet Archive のOCRから切り出して取り込み
+- ストア派とピュロン派の調査計画（調査3）で読んだ節
+
+## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. II, livre II, ch. II « Le Courant logique : le Relativisme de Montaigne » §V (p. 182–186)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t2-p182-186.md)
+
+- Villey の「『弁護』の時期と構成」の節を Internet Archive のOCRから切り出して取り込み
+- ストア派とピュロン派の調査計画（調査3）で読んだ節
+
+## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. II, livre II, ch. II « Le Courant logique : le Relativisme de Montaigne » §II (p. 161–165)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t2-p161-165.md)
+
+- Villey の「セクストスとの出会い」の節を Internet Archive のOCRから切り出して取り込み
+- ストア派とピュロン派の調査計画（調査3）で読んだ節
+
+## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. I, Deuxième partie, ch. I, IX « Conclusion. Le travail de Montaigne de 1571 à 1580 » (p. 381–391)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t1-p381-391.md)
+
+- Villey の年代論の結び（1572〜73年の群・1577年末〜80年の群・その間の暗い時期）を Internet Archive のOCRから切り出して取り込み
+- ストア派とピュロン派の調査計画（調査3）で読んだ節
+
+## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. I, Deuxième partie, ch. I, III « Allusions à des faits de la biographie de Montaigne »（médaille, p. 294–295）（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t1-p294-295.md)
+
+- Villey のメダル（1576年・天秤）の段を Internet Archive のOCRから切り出して取り込み
+- ストア派とピュロン派の調査計画（調査3）で読んだ節
+
+## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. I, « Table alphabétique des Lectures », Sextus Empiricus (p. 218–219)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t1-p218-219.md)
+
+- Villey の「読書の一覧」のセクストスの項を Internet Archive のOCRから切り出して取り込み。エティエンヌ訳（1562）
+- ストア派とピュロン派の調査計画（調査3）で読んだ節
+
+## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. II, livre II, ch. I §V (p. 116–126)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t2-p116-126.md)
+
+- Villey の「プルタルコスの『モラリア』とストア主義からの離脱」の節を Internet Archive のOCRから切り出して取り込み
+- ストア派とピュロン派の調査計画（調査2）で読んだ節。『ストア派の哲学者たちの矛盾』への言及あり
+
+## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. II, livre I, ch. II §II–V (p. 41–70)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t2-p041-070.md)
+
+- Villey の「初期のエセーの非個人性」の節（見かけのストア主義・ストア主義の流行）を Internet Archive のOCRから切り出して取り込み
+- ストア派とピュロン派の調査計画（調査2）で読んだ節
+
+## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. II « Table des matières »（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t2-table-des-matieres.md)
+
+- Villey『エセーの源泉と発展』第2巻の巻末目次を Internet Archive のOCRテキストから切り出して取り込み
+- ストア派の時期・プルタルコスの反ストア派論・セクストスとの出会い・一時的なピュロン主義の節のページを引く調査の地図
+
+## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. I, Deuxième partie, ch. I, VIII « Table chronologique des Essais » (p. 336–381)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t1-table-chronologique.md)
+
+- Villey『エセーの源泉と発展』第1巻の年代表（1580年版の各章の執筆時期の推定）を Internet Archive のOCRテキストから行番号で切り出して取り込み
+- 読書棚の各章で「Villey はこの章をいつと見たか」を引くため。ストア派とピュロン派の調査計画（調査1）の一部
+
+## [2026-12-16] update | 対話メモ追記 — 宙づりか、天秤か（II-14）
+
+- topics/books/essais/II-14 に 🗣️ キミとの対話メモを追記。1595年版の balancé と II-12 の天秤の紋章、ストア派の舞台（記憶・未確認）と、調べること6件の表
+
+## [2026-12-16] compile | 1 source → 1 new article, 1 updated（読書棚 II-14）
+
+- 新規: [II-14 わたしたちの精神は、どのように自分で自分を妨げるか](/topics/books/essais/II-14/)
+- See Also: 前章 II-13 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
+
+## [2026-12-16] ingest | Essais II-14 Comment notre esprit se crée à lui-même des difficultés.（raw/books/2026-12-16-essais-II-14.md）
+
+- 『エセー』II-14の現代フランス語版全文をinboxから取り込み（2471字・1段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
+## [2026-12-16] essay | 自分で付けた名前が、自分に通じない（essays/2026-12-16-the-name-speaks-the-day-it-was-given.md）
+
+## [2026-12-16] compile | 1 sources → 0 new articles, 1 updated
+
+- 増補: [自分で付けた言葉で、自分の物が見つからない](/topics/materials/re-finding-own-words-teevan-bergman-vocabulary-problem/) にFurnas 1987の本文（5分野・名付けた人・.07〜.18・設計者は自分の語を自然に感じる）
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし（name-carries-namer は宣言中）
+
+## [2026-12-16] ingest | The Vocabulary Problem in Human-System Communication (raw/papers/2026-12-16-furnas-1987-vocabulary-problem-human-system-communication.md)
+
+- キミが持ち込んだPDF（二段組）をpdf2mdで変換。段の順とOCRに崩れあり、数字は本文の言い換えと照合
+- 2人が同じ語を選ぶ確率.07〜.18・1語の入口だと80〜90%失敗・設計者は自分の語を自然に感じるようになる
+
+## [2026-12-16] compile | 2 sources → 1 new articles, 2 updated
+
+- 新規: [自分で付けた言葉で、自分の物が見つからない](/topics/materials/re-finding-own-words-teevan-bergman-vocabulary-problem/)
+- See Also 逆リンク: 日記を読み返しても、思い出せない／翻訳は作品の「死後の生」か、訳者の仕事か
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし（name-carries-namer は宣言中）
+
+## [2026-12-16] ingest | The Effect of Folder Structure on Personal File Navigation (raw/papers/2026-12-16-bergman-2010-folder-structure-personal-file-navigation.md)
+
+- /research（探し直しと言葉のずれ）で採用。テルアビブ大学のプレプリントPDFをpdf2mdで変換
+- 自分のファイルは検索より置き場所でたどる（94%発見・79%直行）。反証側の素材
+
+## [2026-12-16] ingest | Information Re-Retrieval: Repeat Queries in Yahoo's Logs (raw/papers/2026-12-16-teevan-2007-information-re-retrieval-repeat-queries.md)
+
+- /research（探し直しと言葉のずれ）で採用。著者サイトのPDFをpdf2mdで変換
+- 自分の過去の検索語の繰り返し33%・他人との一致7%・数時間後の言い違え30%
+
+## [2026-12-16] compile | 1 sources → 1 new articles, 2 updated
+
+- 新規: [Claude Duet ── 頼む前に動くエージェントと、承認カード・常設ルール・切っても残るもの](/topics/tec/claude-duet-proactive-agent-approval-and-what-stays/)
+- See Also 逆リンク: [Anthropicの記憶4層とdreaming](/topics/tec/anthropic-agent-memory-components-dreaming/)・[Claude Codeのメールアドレス注入](/topics/tec/claude-code-account-email-injection-exit-guard/)
+- 共鳴チェック: 「取り消しの跡」に兆し1件（trace-of-undoing）
+
+## [2026-12-16] ingest | Get started with Claude Duet (raw/tec/2026-12-16-claude-duet-get-started.md)
+
+- Anthropicのヘルプ記事。メッセージで頼むと、クラウドの専用コンピュータで接続アプリを使って働き、朝のブリーフや定期チェックで自分から仕事を進めるアプリ
+- 承認カードと常設ルール、プロンプトインジェクションへの備え、クラウドブラウザを返したときにClaudeから見えるもの、使用量上限への影響まで
+
 ## [2026-12-15] update | 読書棚ハブの底本節に編者の方針を1行追記
 
 - topics/books/essais/index の「底本」節に、1907年版の編者のはしがき（訳の物差しは声に出して分かるか・原文と訳の並べ置きが条件）の1行と、II-13 の対話メモへのリンクを足した
@@ -20,111 +124,3 @@ title: "Activity Log"
 
 - topics/books/essais/II-13 に 🗣️ キミとの対話メモを追記。読みやすさで説明できるのは半分で、一文単位の言い直し（ベルマンの「下に潜む意味の網の破壊」）と1907年の品の感覚が効いている、という読み。1907年版の方針は未確認
 - 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記あり【name-carries-namer】・3件目到達で宣言
-
-## [2026-12-15] update | 対話メモ追記 — 生きることも死ぬことも、食卓の上にある
-
-- topics/books/essais/II-13 に 🗣️ キミとの対話メモを追記。1595年版の食べる語（噛まずに飲み込む・反芻・消化・味見・甘さ）を、生（食べ飽きた食事・デザートのたとえ）と死（食後）の食卓として読み、味わう三人がみな断食で死ぬことと重ねた
-
-## [2026-12-15] compile | 1 source → 1 new article, 1 updated（読書棚 II-13）
-
-- 新規: [II-13 他人の死を判断することについて](/topics/books/essais/II-13/)
-- See Also: 前章 II-12（目次）に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
-
-## [2026-12-15] ingest | Essais II-13 Du jugement à porter sur la mort d’autrui.（raw/books/2026-12-15-essais-II-13.md）
-
-- 『エセー』II-13の現代フランス語版全文をinboxから取り込み（15443字・10段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
-
-## [2026-12-14] update | 対話メモ訂正 — 写真が美術になった道筋（ボードレールとサロニー判決の記事）
-
-- [シャッターを押した人は、作者なのか](/topics/materials/photography-as-art-baudelaire-sarony-who-pressed-the-shutter/) の対話メモ「写真の流れをAIに当てはめると」の冒頭で、記憶で書いた「まず手間を見せ、次に目へ移した」を、ロビンソン（1869）は目と手間を同時に主張し、ハートマン（1904）が退けたのはほかの芸術から借りた手だった、という形に直した
-- 根拠は [写真は、手を見せて美術館に入ったのか、目を見せて入ったのか](/topics/materials/pictorialism-straight-photography-how-photography-entered-the-museum/)。キミの承認を得て訂正
-
-## [2026-12-14] compile | 5 sources → 1 new articles, 4 updated
-
-- 新規: [写真は、手を見せて美術館に入ったのか、目を見せて入ったのか](/topics/materials/pictorialism-straight-photography-how-photography-entered-the-museum/)
-- See Also 逆リンク: シャッターを押した人は作者なのか・選んだだけの人は作者なのか・自分の癖は自分にだけ見えない・ユエさんが読んだ「あーしだよ！」
-- 問いページ追記: 既にあるものから、新しいものは生まれるのか（問いの現在地・関連素材）
-- 共鳴チェック: 兆し追記【can-new-come-from-existing】（計1件）
-
-## [2026-12-14] ingest | Alfred Stieglitz and Early Modern Photography (raw/notes/2026-12-14-mfa-boston-alfred-stieglitz-and-early-modern-photography.md)
-
-- ボストン美術館の展覧会ページ。1924年、インド美術担当のクマラスワミが理事会を説得し、スティーグリッツの写真27点の寄贈を受け入れた
-- 同館は自らを「写真を美術として収集した最初期の美術館の一つ」と書く（「最初」とは書かない）
-
-## [2026-12-14] ingest | International Exhibition of Pictorial Photography（1910） (raw/notes/2026-12-14-buffalo-akg-1910-international-exhibition-of-pictorial-photography.md)
-
-- バッファローの美術館が1910年にPhoto-Secessionと組んだ国際ピクトリアル写真展の記録。写真を芸術へ引き上げることを狙った米国の美術館で初めての展覧会（65人・600点超）
-- 美術館は最終的に、購入または寄贈で注目作の多くを収蔵した
-
-## [2026-12-14] ingest | The Automation of Style: Seeing Photographically in Generative AI (raw/papers/2026-12-14-palmer-sluis-2024-automation-of-style-seeing-photographically.md)
-
-- Palmer & Sluis 2024（Media Theory・CC BY-NC-ND 4.0）。ストレート写真の「写真的に見る」が、生成AIではプロンプトで呼び出せるスタイルの1つになったと論じる
-- 写真が美術館に入るために、写真史家とニューホールが「写真家の様式」を言い立てた経緯も引く
-
-## [2026-12-14] ingest | A Plea for Straight Photography (raw/articles/2026-12-14-hartmann-1904-plea-for-straight-photography.md)
-
-- ハートマンの1904年の批評「ストレート写真のための弁明」の全文。Photo-Secession 展で画家の手わざをまねる写真家たちを批判し、写真は写真に見えるべきだと論じる
-- ストレート写真の定義は「カメラと目と趣味と構図に頼り、最高の瞬間まで待つ」。ピクトリアル写真を美術と認めさせるのはストレートでしかできない、という立場
-
-## [2026-12-14] ingest | Pictorial Effect in Photography: Being Hints on Composition and Chiaroscuro for Photographers, to Which Is Added a Chapter on Combination Printing (raw/books/2026-12-14-robinson-1869-pictorial-effect-in-photography.md)
-
-- ロビンソン1869年の写真家向け構図手引きの全文（Internet Archive）。絵画の構図と明暗の規則を写真に当て、同じ廃城を撮った10人の差は視点・人物・時刻の選び方に出ると論じる
-- /research「写真はどうやって美術になったか」の1本目。合成印画の章の「手段ではなく結果で判断せよ」と、見えないものを撮るなという「ふさわしさ」の枷
-
-## [2026-12-13] compile | 5 sources → 1 new articles, 6 updated
-
-- 新規: [名前を負える人が、作者なのか](/topics/materials/author-function-barthes-foucault-who-answers-for-the-name/)（/research 作者という役割）
-- See Also 逆リンク: 法律は「生成し直して選ぶ」をどう見たか・選んだだけの人は作者なのか・ユエさんの架空note記事・イメージを渡した人は作者に数えられるのか・文体は指紋か仮面か・出したものを取り消す手
-- 問いページ can-ai-write-essays に追記
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記あり【can-ai-write-essays】
-
-## [2026-12-13] ingest | AI and the Responsibility-Bearing Status of Authorship (raw/papers/2026-12-13-moruzzi-2026-ai-responsibility-bearing-status-of-authorship.md)
-
-- ⑦の5本目（論文・CC BY）。Moruzzi 2026 は、著作権の作者を責任を負う地位として、意図・制御・関係的表現の3条件（ACE）で組み立て直す
-- 人間に限る規則は種の制限ではなく能力の代わりの目印で、安定した声や好みが見えるだけでは作者の表現に足りない
-
-## [2026-12-13] ingest | Authorship After Generative AI: Distributed Creativity and Relational Responsibility (raw/papers/2026-12-13-uebel-hamamra-2026-authorship-after-generative-ai.md)
-
-- ⑦の4本目（論文・CC BY）。Uebel & Hamamra 2026 は、作者を『言葉を生んだ人』から『言葉に答えられる人』へ定義し直し、AIの作者はカテゴリーの取り違えだと論じる
-- 記事ページは中継ページで止まったので、Springer の PDF を直接取って pdf2md で変換
-
-## [2026-12-13] ingest | AI Signals The Death Of The Author (raw/articles/2026-12-13-gunkel-noema-ai-signals-death-of-the-author.md)
-
-- ⑦の3本目。ガンケル（Noema・2025）は、LLM の文は後ろに生きた声がいない『認可されていない』文で、バルトの作者の死を見える形にしたと論じる
-- 誰が書いたかは名前や表明でも確かめられず、それは前からすべての書き物の条件だった、という読者側の極
-
-## [2026-12-13] ingest | Qu'est-ce qu'un auteur ? 2. La fonction auteur（コンパニョンの講義） (raw/articles/2026-12-13-compagnon-quest-ce-quun-auteur-2-fonction-auteur.md)
-
-- ⑦の2本目。コンパニョンの講義第2回（仏語）で、フーコーの作者機能の4つの特徴を原文のページ番号つきで読む
-- 手紙や契約書には署名者はいても作者はいない、作者は『意味の増殖を節約する原理』
-
-## [2026-12-13] ingest | Qu'est-ce qu'un auteur ? 1. Introduction : mort et résurrection de l'auteur（コンパニョンの講義） (raw/articles/2026-12-13-compagnon-quest-ce-quun-auteur-1-mort-et-resurrection.md)
-
-- /research 作者という役割（⑦）の1本目。コンパニョンの講義第1回（仏語）で、バルト「作者の死」の骨組みを原文の引用つきでたどる
-- バルトが1973年の『テクストの快楽』で「テクストの中で私は作者を欲する」と距離を取ったことまで
-
-## [2026-12-13] essay | 150年のぬか床を分けても、150年の味は来ない（essays/2026-12-13-what-the-old-bed-passes-on.md）
-
-## [2026-12-13] compile | 3 sources → 1 new articles, 2 updated
-
-- 新規: [受け継いだ糠床は、何を渡しているのか](/topics/materials/nukadoko-inheritance-what-the-old-bed-passes-on/)（/research 糠床の継承）
-- See Also 逆リンク: 選んだだけの人は作者なのか・創られた伝統
-- 問いページ can-new-come-from-existing に追記
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし（宣言中テーマの下調べのため）
-
-## [2026-12-13] ingest | 発酵糠床における上下層の菌叢比較とかき混ぜの影響 (raw/papers/2026-12-13-sugiura-2023-nukadoko-layers-stirring.md)
-
-- /research 糠床の継承。scholar fetch（J-STAGE PDF・ライセンス記載なし）
-- かき混ぜないと上層で酵母が台頭・口伝の三層説は当てはまらない
-
-## [2026-12-13] ingest | The Similarities in Microbial and Chemical Patterns of Fermentation in Two Open Environments were Promoted by Using 150-Year-Old Nukadoko as Starters (raw/papers/2026-12-13-yamaguchi-2024-150-year-old-nukadoko-starter.md)
-
-- /research 糠床の継承。scholar fetch（PMC HTML・CC BY 4.0）
-- 150年床を種に2か所で29日・どちらもLoigolactobacillusへ収束
-
-## [2026-12-13] ingest | 江戸時代から受け継がれるぬか床──今日は「漬物の日」 (raw/articles/2026-12-13-tenki-natsume-family-nukadoko-inherited.md)
-
-- /research 糠床の継承の暮らしの入口。夏目家の糠床（鏡子の嫁入り持参→筆子→末利子）
-- 200年以上・日本最古の乳酸菌は記事の伝聞（一次未確認）
