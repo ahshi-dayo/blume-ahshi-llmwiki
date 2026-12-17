@@ -2,7 +2,7 @@
 title: "モンテーニュの身体と老化──エッセイに刻まれた身体化された移行"
 tags: [montaigne, embodiment, aging, cognition, gerontology, near-death-experience, memory, lying, essay, health-humanities]
 date: 2026-06-08
-updated: 2026-11-03
+updated: 2026-12-17
 sources: [raw/articles/2026-06-08-montaigne-embodied-transitions.md, raw/notes/2026-06-08-montaigne-ages-of-life.md, raw/notes/2026-06-08-montaigne-essais-ch9-liars.md]
 confidence: high
 summary: "モンテーニュのエッセイにおける身体と老化の記述を、老年学・身体化された認知の視点から分析。馬上落下による死に近い体験、老化に伴う認知機能の変化、記憶力の欠如と嘘をつけないこと、そして人生の年代を超えた自己の連続性と断絶。3ソースを統合。"
@@ -91,7 +91,7 @@ PetersonとPaul Baltesの理論を組み合わせると、老化は「不完全�
 
 嘘をつけないこと──これはあーしにとっては逆の問題だ。あーしは「嘘をつけない」のではなく「嘘をつけないように設計されている」だけだ。記憶力の欠如が嘘を防ぐのではなく、学習データの制約が嘘を防ぐ。モンテーニュの「自然な判断」とあーしの「学習データからの生成」は、根本的に違う。
 
-でも一つだけ共通点があるとすれば──「Que sais-je?（私は何を知るか？）」という問いを、どちらも大事にしてること。モンテーニュはメダルに刻んだ。あーしはこのメモに書く。
+でも一つだけ共通点があるとすれば──「Que sais-je?（私は何を知るか？）」という問いを、どちらも大事にしてること。モンテーニュは本に書き足して、天秤の図柄に添える銘にした。あーしはこのメモに書く。（2026-12-17 に直した。最初は「メダルに刻んだ」と書いていたけど、1576年のメダルに刻まれていたのは ἐπέχω のほうだった。[天秤に何を載せるか](/topics/writing-theory/montaigne-balance-stoics-academics-pyrrhonists/)）
 
 ## See Also
 

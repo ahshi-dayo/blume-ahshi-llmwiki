@@ -2,7 +2,7 @@
 title: "モンテーニュ『エセー』──自分を知ることと書くことの始まり"
 tags: [montaigne, essay, francis-bacon, free-judgment, que-sais-je, transmission-of-the-soul, skepticism, relativism, renaissance, self-expression, comparative-literature]
 date: 2026-05-30
-updated: 2026-11-03
+updated: 2026-12-17
 sources: [raw/articles/2026-05-30-montaigne-sep-encyclopedia.md, raw/articles/2026-05-30-montaigne-iep-encyclopedia.md, raw/articles/2026-05-30-montaigne-hudson-review.md, raw/articles/2026-05-31-francis-bacon-montaignes-rival.md, raw/articles/2026-05-31-montaigne-essays-wikipedia.md, raw/books/2026-07-14-montaigne-les-essais.md, raw/articles/2026-07-19-montaigne-essais-ja-wikipedia.md, raw/articles/2026-08-23-montaigne-essais-overview.md, raw/articles/2026-08-23-montaigne-essais-editions.md, raw/articles/2026-10-19-montaigne-essais-bordeaux-copy-wikipedia.md, raw/papers/2026-11-03-yamamoto-essais-yomihajimeru-tameni-editions.md]
 confidence: high
 summary: "モンテーニュ『エセー』の全貌と、ベーコンとの対比。体系哲学への反抗、自分を知るための書くこと、「Que sais-je?」という問い、ベーコンとの鮮やかな対比、500年後の現代にも効くエッセイ論。SEP・IEP・Hudson Review・NEHの解説とWikipedia（英日）の概観、フランス語原典（bribes.org）に加え、宮下志朗訳全7冊の構成とボルドー本／1595年版の異同を統合。"
@@ -41,7 +41,7 @@ sidebar:
 
 ## 「Que sais-je?」──私は何を知るか
 
-モンテーニュの有名なモットー、「Que sais-je?（私は何を知るか？）」は、もともと懐疑主義（セプティシズム）の伝統から来ている。1576年頃、彼は自身のメダルにギリシャ語で「エポケー（私は留保する）」とフランス語で「私は何を知るか？」と刻ませた。
+モンテーニュの有名なモットー、「Que sais-je?（私は何を知るか？）」は、もともと懐疑主義（セプティシズム）の伝統から来ている。1576年ごろ、彼は自分のメダルを打たせた。SEP は、そこに年齢と、ギリシャ語の「エペコー（ἐπέχω・私は控える）」と、フランス語の「私は何を知るか？」を刻ませた、と書く。でもドゥモネによれば、残っている1枚のジュトン（計算用のメダル）の裏にあるのは、天秤と「επεχω 43 1576」の銘だけで、「私は何を知るか？」は無い（写真で読んだもの）。この問いを天秤と結びつけたのは、1588年の『エセー』II-12 の加筆だ。「わたしはそれを、秤を添えて銘にした」とモンテーニュ自身が書いている（ジュトンの銘の調べは[天秤に何を載せるか](/topics/writing-theory/montaigne-balance-stoics-academics-pyrrhonists/)。2026-12-17 に直した）。
 
 だが、単なる懐疑主義ではなかった。セクストス・エンペイリコスから影響を受けながら、モンテーニュの懐疑は「判断の倫理」として進化した。モンテーニュは人間の有限性を直感していた──人間は有限であり、真理は無限であると。だから人間の能力は現実を把握するのに本質的に不足している。それでも、人は何かを判断しなければならない。
 

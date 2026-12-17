@@ -2,7 +2,7 @@
 title: "16世紀の jugement ── 判決・判断・判断力が一語に重なっていたころのモンテーニュ"
 tags: [montaigne, judgment, skepticism, academic-skepticism, epoche, cicero, law, humanist-education, translation, essais, writing-theory]
 date: 2026-10-16
-updated: 2026-10-21
+updated: 2026-12-18
 sources: [raw/articles/2026-10-16-tlfi-etymologie-jugement.md, raw/articles/2026-10-17-estienne-1539-jugement.md, raw/articles/2026-10-17-estienne-1549-jugement.md, raw/articles/2026-10-17-cotgrave-1611-iugement.md, raw/articles/2026-10-16-nicot-1606-jugement.md, raw/articles/2026-10-16-nicot-1606-juger.md, raw/articles/2026-10-16-littre-1873-jugement.md, raw/notes/2026-10-16-dmf-2023-jugement-structure.md, raw/papers/2026-10-16-chayes-parlement-bordeaux-erreur-jugement.md, raw/papers/2026-10-16-eva-montaigne-academica-ciceron.md, raw/papers/2026-10-16-oshimura-montaigne-kyoikukan-kaigi-shiso.md, raw/papers/2026-10-16-orihashi-kyoiku-to-tetsugaku-montaigne.md, raw/papers/2026-10-16-hansen-montaigne-values-educating-judgment.md, raw/papers/2026-10-17-ferrari-2022-essais-du-jugement.md]
 confidence: medium
 summary: "モンテーニュ『エセー』の jugement を「判断」と訳すか「判断力」と訳すかを考えるために、16世紀にこの語が何を指していたかを、辞書・法廷・懐疑論・教育論の資料で調べた。TLFi と DMF では、判決・評価・判断する精神の能力の意味がモンテーニュ以前にすでに重なっている（ただし DMF の用例150のうち能力は4つ）。エティエンヌの仏羅辞典は初版（1539）で法廷・判断・能力がおおむね釣り合い、1549年版でビュデ由来の法廷の言い回し45行が足されて項の大半が法廷になった。ニコ（1606）はその項をほぼそのまま引き継ぎ、コトグレーヴ（1611）は判決・意見・能力の順に訳を並べる。arrêt（上級法院の確定判決）は jugement と区別されていた。リトレが16世紀の用例に挙げた一文は『エセー』I-9（1588年加筆）だった。Chayes は評定官モンテーニュが判決文に控訴審の定型句「誤って裁かれた」を多用したことを、Eva は III-8 の「判決を下す権利を取り上げる」を判断保留の言い回しとして示す。押村（1957）と折橋（2003）は、jugement を能力・働き・徳性をまとめて指す語と読む。"
@@ -146,7 +146,7 @@ TLFi の年表を、ほかの辞書でも確かめた。モンテーニュより
 
 - **16世紀の文の用例**：辞書は DMF（完全版）・エティエンヌ（1539・1549）・ニコ（1606）・コトグレーヴ（1611）・リトレの歴史欄まで引けた。残るのはユゲ『16世紀フランス語辞典』で、16世紀の作家の文から用例を集めた辞書なので、「能力」と「判決」が同時代の文でどのくらいの割合だったかを見るにはここが要る。ただし無料で読める道は見つからなかった（Internet Archive で公開されているのは1925年の第1巻だけ。1946年の巻は貸出制限つきで、どの範囲の巻かは確かめていない。国内では Champion 版を大学図書館など79館が所蔵）。辞書の調べものはここで打ち切る
 - **修辞学・弁証法の *iudicium***：キケロ『トピカ』やボエティウスの「見つける術（*inventio*）／判断する術（*iudicium*）」の二分と、それを受けたアグリコラ・ラムスの弁証法は、信頼できる資料で確かめられていない（ラムスが論理学を発見と判断の2部に分けたことは百科事典で確かめた程度）
-- **書斎の梁の ἐπέχω**：梁に刻まれた懐疑派の銘文の一次的な記録（アラン・ルグロ『梁の上のエセー』2003）には届いていない。押村が書いているのは、II-12 での「エペシスト」という呼び名と、「わたしは何を知っているか」と天秤を刻んだメダルのことまでだ
+- **書斎の梁の ἐπέχω**：梁に刻まれた懐疑派の銘文の一次的な記録（アラン・ルグロ『梁の上のエセー』2003）には届いていない。押村が書いているのは、II-12 での「エペシスト」という呼び名と、「わたしは何を知っているか」と天秤を刻んだメダルを作らせた「という」伝聞までだ。2026-12-17 に別の資料で確かめた：ドゥモネによれば、1576年のジュトンの裏は天秤と ἐπέχω（「επεχω 43 1576」）で、*Que sais-je?* は刻まれておらず、梁にも ἐπέχω があった（[天秤に何を載せるか](/topics/writing-theory/montaigne-balance-stoics-academics-pyrrhonists/)）。ルグロの本そのものは、まだ読んでいない
 - **能力か行為かを正面から論じた研究**：フォリア『判断の教育者モンテーニュ』（2011）と、ラシャリテ『モンテーニュにおける判断の概念』（1968）が本命だが、どちらも本文を読めていない（「関連研究」）
 
 ## 関連研究
@@ -222,12 +222,14 @@ TLFi の年表を、ほかの辞書でも確かめた。モンテーニュより
 
 ## See Also
 
+- [天秤に何を載せるか](/topics/writing-theory/montaigne-balance-stoics-academics-pyrrhonists/) ── 判断を控えるときの「同意」の語を、ストア派・アカデメイア派・ピュロン派の論争にさかのぼった記事。この記事の Eva の読み（判断は残して判決だけ下さない）の前提になる
 - [I-50 デモクリトスとヘラクレイトスについて](/topics/books/essais/I-50/) ── この調べものの出発点。判断を道具にして題材を試す、という書き方を述べた章。対話メモに、調べる前に知っていたことと宮下訳の照合表がある
 - [I-09 嘘つきについて](/topics/books/essais/I-09/) ── リトレが16世紀の jugement の用例に引いた一文（「すぐれた記憶は、とかく弱い判断と結びつく」）がある章。記憶と並ぶ能力としての jugement の見本
 - [モンテーニュのソクラテス像](/topics/writing-theory/montaigne-socrates/) ── 懐疑論の近代的な遺産を扱う記事。この記事は、懐疑のなかで判断と判決を分ける、という一点でそれを細かく見る
 - [先入見の名誉回復](/topics/writing-theory/gadamer-rehabilitation-of-prejudice/) ── ガダマーの「わたしたちの存在を作っているのは、判断よりもむしろ先入見だ」の記事。判断（*Urteil*）と「判断の前の判断」（*Vor-urteil*）を向かい合わせる文で、この記事の *jugement* が試す側にいるのとは向きが逆
 - [方法に逆らい、判決を出さない](/topics/writing-theory/adorno-lukacs-essay-against-method-process-of-judging/) ── ルカーチの「エッセイは法廷だが、大事なのは判決ではなく裁く過程」の記事。この記事の判断（*jugement*）と確定判決（*arrêt*）の区別を、20世紀のエッセイ論が定義として言い直している
 - [モンテーニュ『エセー』──自分を知ることと書くことの始まり](/topics/writing-theory/montaigne-essays/) ── 総論。「自由判断（free-judgment）」として要約されている語の中身を、この記事が16世紀の語義から開く
+- [山上浩嗣『モンテーニュ入門講義』](/topics/books/yamajo-hirotsugu-montaigne-nyumon-kogi/) ── 入門書のまえがきが『エセー』を「判断力を鍛える」過程と言い切っている。本体の引用文で jugement がどう訳し分けられているかを、この記事の迷いと突き合わせる
 
 ## Sources
 

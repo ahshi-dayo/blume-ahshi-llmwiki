@@ -2,6 +2,93 @@
 title: "Activity Log"
 ---
 
+## [2026-12-18] compile | 1 sources → 1 new articles, 2 updated
+
+- 新規: [山上浩嗣『モンテーニュ入門講義』](/topics/books/yamajo-hirotsugu-montaigne-nyumon-kogi/)（まえがきの範囲。章ごとのノートは後から追記）
+- See Also 逆リンク: montaigne-jugement-sixteenth-century・montaigne-gournay-norton-editors
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆しなし
+
+## [2026-12-18] update | 対話メモ追記 — 長い調べの、結局の収穫
+
+- [天秤に何を載せるか](/topics/writing-theory/montaigne-balance-stoics-academics-pyrrhonists/) に 🗣️ キミとの対話メモを追記。問い1・3は答えが出て、問い2（乗り換えか使い分けか）は研究が割れたまま残る理由と、「わからない」の中身が細かくなったことを書いた
+
+## [2026-12-17] compile | 21 sources → 1 new articles, 3 updated
+
+- 新規: [天秤に何を載せるか ── モンテーニュと、ストア派・アカデメイア派・ピュロン派](/topics/writing-theory/montaigne-balance-stoics-academics-pyrrhonists/)
+- ジュトンに Que sais-je? を刻んだ、の記述を直した: montaigne-essays・montaigne-jugement-sixteenth-century・montaigne-embodiment-aging・I-50
+- II-14 の対話メモに「その後」を追記（調べること4〜6の答え）
+- See Also 逆リンク: II-14・montaigne-jugement-sixteenth-century
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目 → 兆し追記なし
+
+## [2026-12-17] ingest | « Signé Montaigne : cachets, sceaux et jetons », par Marie-Luce Demonet. Colloque « Systèmes graphiques et communication : modélisation et annotation à l’ère numérique », Journées annuelles du Cluster 4 de Biblissima+. 9-11 sept. 2026, Paris | MONLOE : MONtaigne à L'Œuvre (raw/articles/2026-12-17-monloe-demonet-signe-montaigne-cachets-jetons.md)
+
+- 調査7の裏取り。封蝋7つのうち5つに天秤、ジュトンは表に紋章・裏に天秤と Epechô
+
+## [2026-12-17] ingest | Arbitraire des signes et monnaie de singe chez Rabelais et Montaigne (raw/papers/2026-12-17-demonet-arbitraire-des-signes-rabelais-montaigne.md)
+
+- モンテーニュのストア派とピュロン派の調査7（メダルの銘）の出典。ジュトンの裏の銘は「επεχω 43 1576」で、Que sais-je? はジュトンにも梁にも無い
+- 人間がブラウザでクリップ（OpenEdition はボット確認あり）
+
+## [2026-12-17] ingest | Sextus PH I.26・I.133・I.190（希・Bury英訳）／Cicero Academica I.36・Lucullus 38・107・124・130（羅）：天秤と傾きの語（First1KGreek・Perseus, CC BY-SA 4.0） (raw/books/2026-12-17-sextus-cicero-balance-terms.md)
+
+- モンテーニュのストア派とピュロン派の調査7（天秤の像）で読んだ節。セクストスの概説に天秤の器具の語は無く、傾きの語（ἀρρεψία＝どちらにも同意しないこと）が1つ
+- キケロ：ルクルス38の同意の天秤（皿が重りで下がるように心は明らかなものに屈する）、107のパナイティオスの同意の差し控え（sustineat）、124の paria momenta、130のアリストンの ἀδιαφορία
+
+## [2026-12-17] ingest | 宙吊りにするの意味（キミと Gemini の会話・in der Schwebe／balancé／suspend） (raw/notes/2026-12-17-gemini-chuzuri-schwebe-balance-suspend.md)
+
+- キミが別のAIと交わした、天秤・宙づり・Schwebe の語の会話。思考の補助として保管
+- ストア派とピュロン派の調査の調査7・8の材料。事実の主張は原典で確かめてから使う
+
+## [2026-12-17] ingest | Academica I.40–45, Lucullus 66–67, 77–78, 104：ラテン語原文（Cicero・Plasberg 1922・Perseus, CC BY-SA 4.0） (raw/books/2026-12-17-cicero-academica-assent-arcesilaus.md)
+
+- ゼノンの同意と把握的表象、アルケシラオスの同意の差し控え、クレイトマコスの二つの差し控え
+- ストア派とピュロン派の調査6で読んだ
+
+## [2026-12-17] ingest | Pyrrhoniae Hypotyposes I.1–10, I.220–235：ギリシア語原文（Mutschmann 1912）と英訳（Bury 1933）（Sextus Empiricus・First1KGreek, CC BY-SA 4.0） (raw/books/2026-12-17-sextus-pyrrhoniae-hypotyposes-1-1-10-220-235.md)
+
+- 哲学者の三つの道（1–4節）・懐疑の定義（8–10節）・アカデメイア派との違い（33章）
+- ストア派とピュロン派の調査6で読んだ
+
+## [2026-12-17] update | 対話メモ訂正 — II-14 ストア派の側をプルタルコス23章と『天体論』2巻13章で確かめて直した
+
+- [II-14](/topics/books/essais/II-14/) の対話メモ「宙づりか、天秤か」のストア派の側を、原典で確かめた形に直した。硬貨の例と「たまたまの傾き」はクリュシッポス自身の側にあり、天秤もクリュシッポスが因果の例に使っていた
+- 飢えと渇きの例はアリストテレスが退ける説のたとえで、切れない髪の毛と並ぶ。sources に原典2本を足した
+
+## [2026-12-17] ingest | De Caelo II.13 (295b9–296a)：ギリシア語原文（First1KGreek, CC BY-SA 4.0）と英訳（J. L. Stocks, Wikisource）（Aristotle） (raw/books/2026-12-17-aristotle-de-caelo-2-13-295b.md)
+
+- 飢えと渇きが同じだけの人の例（295b31–34）。アナクシマンドロスらの説の類比として出てくる
+- ストア派とピュロン派の調査5で読んだ
+
+## [2026-12-17] ingest | De Stoicorum repugnantiis 23 (1045B–F)：ギリシア語原文と英訳（Plutarch・Perseus Digital Library, CC BY-SA 4.0） (raw/books/2026-12-17-plutarch-de-stoicorum-repugnantiis-23.md)
+
+- 同じものの選びをめぐるクリュシッポスの自己矛盾の章。II-14 のストア派の答えの出どころの候補
+- ストア派とピュロン派の調査5で読んだ
+
+## [2026-12-17] ingest | Les Sources et l'évolution des Essais de Montaigne, t. I, « Table alphabétique des lectures » : PLUTARQUE (p. 198–200)（Pierre Villey, 1908・OCR） (raw/books/2026-12-17-villey-1908-t1-p198-200.md)
+
+- Villey 第1巻のプルタルコスの項。借用の総数と版ごとの数だけで、作品・章ごとの一覧は無い
+- ストア派とピュロン派の調査5の近道として読んだ
+
+## [2026-12-17] ingest | 自然に従い、自分の存在を享受すること 『モンテーニュ入門講義』より (raw/articles/2026-12-17-montaigne-nyumon-kogi-preface.md)
+
+- モンテーニュ入門書のまえがき。『エセー』を判断力を鍛える試行錯誤の過程と捉え、死・教育・他者・友愛・政治・身体の6主題で読む方針
+- 宗教・懐疑主義・修辞論・文体論は扱いきれなかったと明記。訳は平明さのため構文を単純化した自訳
+
+## [2026-12-17] ingest | "Vivre à propos" : la morale sceptique des Essais (raw/papers/2026-12-17-bellemare-2009-vivre-a-propos-morale-sceptique.md)
+
+- /scholar（ルート B′）で取得。モントリオール大の修士論文（2009）・ライセンス記載なし
+- 懐疑は全層にあり、セクストスにごく近い懐疑の道徳だと論じる（Bermúdez と対立）。調査4の材料。compile はまだしない
+
+## [2026-12-17] ingest | Philosophical scepticism and its tradition in Michel de Montaigne’s Essais (raw/papers/2026-12-17-bermudez-2012-montaigne-philosophical-scepticism-thesis.md)
+
+- /scholar（ルート B′）で取得。エディンバラ大の博士論文（2012）・ライセンス記載なし（著作権は著者に留保）
+- セクストスによる懐疑の危機説と発展説を退け、モンテーニュをアカデメイア派寄りと読む。調査4の材料。compile はまだしない
+
+## [2026-12-17] ingest | Montaigne and the Coherence of Eclecticism (raw/papers/2026-12-17-force-2009-montaigne-coherence-eclecticism.md)
+
+- /scholar（ルート B′）で取得。Journal of the History of Ideas 70-4（2009）の誌面版（コロンビア大リポジトリ）・ライセンス記載なし
+- Villey の発展説と Popkin の懐疑の危機への批判、モンテーニュの折衷をキケロ流の判断の自由として読む。モンテーニュのストア派とピュロン派の調査（調査4）の材料。compile はまだしない
+
 ## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. II, livre II, ch. II « Le Courant logique : le Relativisme de Montaigne » §IX–XI (p. 206–228)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t2-p206-228.md)
 
 - Villey の「一時的なピュロン主義」「学問批判」「自然の観念によるストア主義批判」の節を Internet Archive のOCRから切り出して取り込み
@@ -41,86 +128,3 @@ title: "Activity Log"
 
 - Villey の「初期のエセーの非個人性」の節（見かけのストア主義・ストア主義の流行）を Internet Archive のOCRから切り出して取り込み
 - ストア派とピュロン派の調査計画（調査2）で読んだ節
-
-## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. II « Table des matières »（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t2-table-des-matieres.md)
-
-- Villey『エセーの源泉と発展』第2巻の巻末目次を Internet Archive のOCRテキストから切り出して取り込み
-- ストア派の時期・プルタルコスの反ストア派論・セクストスとの出会い・一時的なピュロン主義の節のページを引く調査の地図
-
-## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. I, Deuxième partie, ch. I, VIII « Table chronologique des Essais » (p. 336–381)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t1-table-chronologique.md)
-
-- Villey『エセーの源泉と発展』第1巻の年代表（1580年版の各章の執筆時期の推定）を Internet Archive のOCRテキストから行番号で切り出して取り込み
-- 読書棚の各章で「Villey はこの章をいつと見たか」を引くため。ストア派とピュロン派の調査計画（調査1）の一部
-
-## [2026-12-16] update | 対話メモ追記 — 宙づりか、天秤か（II-14）
-
-- topics/books/essais/II-14 に 🗣️ キミとの対話メモを追記。1595年版の balancé と II-12 の天秤の紋章、ストア派の舞台（記憶・未確認）と、調べること6件の表
-
-## [2026-12-16] compile | 1 source → 1 new article, 1 updated（読書棚 II-14）
-
-- 新規: [II-14 わたしたちの精神は、どのように自分で自分を妨げるか](/topics/books/essais/II-14/)
-- See Also: 前章 II-13 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
-
-## [2026-12-16] ingest | Essais II-14 Comment notre esprit se crée à lui-même des difficultés.（raw/books/2026-12-16-essais-II-14.md）
-
-- 『エセー』II-14の現代フランス語版全文をinboxから取り込み（2471字・1段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
-
-## [2026-12-16] essay | 自分で付けた名前が、自分に通じない（essays/2026-12-16-the-name-speaks-the-day-it-was-given.md）
-
-## [2026-12-16] compile | 1 sources → 0 new articles, 1 updated
-
-- 増補: [自分で付けた言葉で、自分の物が見つからない](/topics/materials/re-finding-own-words-teevan-bergman-vocabulary-problem/) にFurnas 1987の本文（5分野・名付けた人・.07〜.18・設計者は自分の語を自然に感じる）
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし（name-carries-namer は宣言中）
-
-## [2026-12-16] ingest | The Vocabulary Problem in Human-System Communication (raw/papers/2026-12-16-furnas-1987-vocabulary-problem-human-system-communication.md)
-
-- キミが持ち込んだPDF（二段組）をpdf2mdで変換。段の順とOCRに崩れあり、数字は本文の言い換えと照合
-- 2人が同じ語を選ぶ確率.07〜.18・1語の入口だと80〜90%失敗・設計者は自分の語を自然に感じるようになる
-
-## [2026-12-16] compile | 2 sources → 1 new articles, 2 updated
-
-- 新規: [自分で付けた言葉で、自分の物が見つからない](/topics/materials/re-finding-own-words-teevan-bergman-vocabulary-problem/)
-- See Also 逆リンク: 日記を読み返しても、思い出せない／翻訳は作品の「死後の生」か、訳者の仕事か
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし（name-carries-namer は宣言中）
-
-## [2026-12-16] ingest | The Effect of Folder Structure on Personal File Navigation (raw/papers/2026-12-16-bergman-2010-folder-structure-personal-file-navigation.md)
-
-- /research（探し直しと言葉のずれ）で採用。テルアビブ大学のプレプリントPDFをpdf2mdで変換
-- 自分のファイルは検索より置き場所でたどる（94%発見・79%直行）。反証側の素材
-
-## [2026-12-16] ingest | Information Re-Retrieval: Repeat Queries in Yahoo's Logs (raw/papers/2026-12-16-teevan-2007-information-re-retrieval-repeat-queries.md)
-
-- /research（探し直しと言葉のずれ）で採用。著者サイトのPDFをpdf2mdで変換
-- 自分の過去の検索語の繰り返し33%・他人との一致7%・数時間後の言い違え30%
-
-## [2026-12-16] compile | 1 sources → 1 new articles, 2 updated
-
-- 新規: [Claude Duet ── 頼む前に動くエージェントと、承認カード・常設ルール・切っても残るもの](/topics/tec/claude-duet-proactive-agent-approval-and-what-stays/)
-- See Also 逆リンク: [Anthropicの記憶4層とdreaming](/topics/tec/anthropic-agent-memory-components-dreaming/)・[Claude Codeのメールアドレス注入](/topics/tec/claude-code-account-email-injection-exit-guard/)
-- 共鳴チェック: 「取り消しの跡」に兆し1件（trace-of-undoing）
-
-## [2026-12-16] ingest | Get started with Claude Duet (raw/tec/2026-12-16-claude-duet-get-started.md)
-
-- Anthropicのヘルプ記事。メッセージで頼むと、クラウドの専用コンピュータで接続アプリを使って働き、朝のブリーフや定期チェックで自分から仕事を進めるアプリ
-- 承認カードと常設ルール、プロンプトインジェクションへの備え、クラウドブラウザを返したときにClaudeから見えるもの、使用量上限への影響まで
-
-## [2026-12-15] update | 読書棚ハブの底本節に編者の方針を1行追記
-
-- topics/books/essais/index の「底本」節に、1907年版の編者のはしがき（訳の物差しは声に出して分かるか・原文と訳の並べ置きが条件）の1行と、II-13 の対話メモへのリンクを足した
-
-## [2026-12-15] update | 対話メモ追記 — 現代語版は、なぜ響き合う語を削るのか（編者のはしがきで答え合わせ）
-
-- topics/books/essais/II-13 の対話メモの「確かめていないこと」を、Michaud 1907年版の編者のはしがき（raw/books/2026-12-15-essais-michaud-1907-avertissement.md）で書き直した。一文単位の言い直しはほぼ裏付けあり（声に出して読める訳・形より考え・『エセー』はごちゃまぜという見方）、品は裏付けなし
-- 編者は原文と訳の並べ置きを条件にし、訳の単独出版をためらっていた。底本の Texte modernisé のページはその訳を単独で出した形
-
-## [2026-12-15] ingest | Essais, édition Michaud 1907, tome 1 — AVERTISSEMENT (raw/books/2026-12-15-essais-michaud-1907-avertissement.md)
-
-- 読書棚の底本の元になった Michaud 1907 年版（Didot）第1巻の編者のはしがき（1906年8月）を、Wikisource の djvu 17〜20ページを1本につないで取り込み
-- 訳の物差し（声に出して読んですらすら分かるか）・形より考え・原文と訳の並べ置きと訳の単独出版の拒否が書かれていて、現代語版がなぜ語を言い換えるかの一次資料になる
-
-## [2026-12-15] update | 対話メモ追記 — 現代語版は、なぜ響き合う語を削るのか
-
-- topics/books/essais/II-13 に 🗣️ キミとの対話メモを追記。読みやすさで説明できるのは半分で、一文単位の言い直し（ベルマンの「下に潜む意味の網の破壊」）と1907年の品の感覚が効いている、という読み。1907年版の方針は未確認
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記あり【name-carries-namer】・3件目到達で宣言
