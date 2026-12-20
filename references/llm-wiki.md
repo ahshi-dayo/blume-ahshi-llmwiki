@@ -257,6 +257,7 @@ Web の実態よりもこの Wiki パターンに近い。
 - [senses ── Claude Codeのhooks・skills・定期実行だけで作る個人ナレッジ基盤](/topics/tec/claude-code-senses-personal-llm-wiki/) — このgistを個人開発でそのまま実装した事例。hooks・skills・cronという標準機能だけで3層構造を再現
 - [LLMにタグ単位でWikiページを自動生成する ── 半年運用して分かった「本文は要らない」という逆説](/topics/tec/llm-wiki-tag-pages-structure-over-prose/) — もう1つの個人実装事例。半年運用の末に「LLMの文章より構造化そのものが価値の中心だった」と報告
 - [検索が自分に還ってくるとき ── 自己引用ループが引き起こす『RAG崩壊』](/topics/materials/rag-collapse-self-citation-loop/) — Queryの「良い答えをWikiに保存する」を無条件に回すと起きうるリスク。自分が生成したものを自分で参照し直すと、答えの幅が狭まっていく
+- [LLM Wikiの値打ちは、質問より取り込みにある ── ブログ20本をOpusとHaikuに読ませた実験](/topics/tec/llm-wiki-ingest-finds-contradictions-experiment/) — このページの「矛盾はフラグ付け済み」「維持コストがほぼゼロ」を、実際に試して数えた記録。矛盾を拾えるかはモデルで差が出て、取り込みの費用もゼロではなかった（各条件1回だけの実験）
 - [エージェントに要るのは記憶じゃなく文書 ── RAG型メモリへの批判と、LLM Wikiの4つの軸](/topics/tec/agents-need-documentation-not-memory/) — このパターンから枝分かれした実装や研究を、中身・見つけ方・鮮度・規律の4つの軸に並べた見取り図。いちばん割れているのは「誰が、いつ書くか」
 
 ## Sources

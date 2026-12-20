@@ -101,6 +101,7 @@ AIは分析を足して「動いているように見せる」のをやめ、確
 - [LLM Wiki パターン リファレンス](/references/llm-wiki/) — この運用が下敷きにしているKarpathyの原典パターン。人とAIの分担の一文はここにある
 - [LLMにタグ単位でWikiページを自動生成する ── 半年運用して分かった「本文は要らない」という逆説](/topics/tec/llm-wiki-tag-pages-structure-over-prose/) — 同じく長期運用の振り返り。あっちは「LLMの書いた本文が役に立たなかった」、こっちは「AIは書けたが入口が止まった」。どちらも、wikiの価値はLLMの書く量では決まらないという所に着く
 - [会話から知見を自動で抜くと何が起きるか ── 全段LLM任せの記憶づくりを1か月回して止めた記録](/topics/tec/llm-only-knowledge-extraction-failure/) — 根拠1件だけのノートが387件中202件。こっちの「1本足のページ69%」と同じ病気を、入口に人がいない設計で極端にした例
+- [LLM Wikiの値打ちは、質問より取り込みにある ── ブログ20本をOpusとHaikuに読ませた実験](/topics/tec/llm-wiki-ingest-finds-contradictions-experiment/) — こっちは入口が止まる怖さ、あっちは入口で間違う怖さ。先に読んだ1本の説明を信じて、間違いが「事実」としてwikiに載った実例がある
 
 ## Sources
 

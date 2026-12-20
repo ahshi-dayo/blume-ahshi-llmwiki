@@ -93,6 +93,7 @@ AI駆動で飽きを感じたら、それはサボりでも向いていないの
 - [起動時に何を渡すか ── 記憶・ルール・タスクをナレッジグラフから注入する試みと、SessionStart hookの3つのハマりどころ](/topics/tec/session-start-injection-knowledge-graph-and-hook/) — 何度も許可してきた確認画面で、引数を見ずに通してプロパティが11件消えた事故がある。承認を重ねるほど承認の中身が薄くなる、というこっちの話の実例
 - [Claude Codeはアカウントのメールアドレスを毎回モデルに渡している ── User-Agentに乗った実例と、「使うな」では消えない値を出口で止めるフック](/topics/tec/claude-code-account-email-injection-exit-guard/) — Autoで任せて中身を見ずに通していたら、User-Agentに利用者のメールアドレスが入って約4,000回送られていた。承認すらしなかった場合の実例
 - [AIを使うと、批判的思考は「監督」に移る](/topics/materials/generative-ai-critical-thinking-shifts-to-stewardship/) — 一人のエンジニアの「承認するだけ」を、319人の調査が「実行から監督へ」として数えている。AIを信じるほど考えず、自分を信じるほど考える
+- [Claude Codeのコツは、頼み方から環境づくりへ ── 人が席を外したあと、誰が止めるのか](/topics/tec/claude-code-best-practices-prompt-to-setup/) — 危険なコマンドの確認画面で止められた人は約14%だったという調査がある。こっちは承認を決定に戻そうとし、あっちは承認を機械に渡す。同じ観察から逆向きの答えが出ている
 
 ## Sources
 

@@ -2,7 +2,7 @@
 title: "先入見の名誉回復 ── ガダマーが見つけた「先入見に対する先入見」と、それを更新できるのかという問い"
 tags: [hans-georg-gadamer, jurgen-habermas, prejudice, hermeneutics, philosophical-hermeneutics, enlightenment, tradition, authority, montaigne, essais, writing-theory]
 date: 2026-10-21
-updated: 2026-11-23
+updated: 2026-12-20
 sources: [raw/papers/2026-10-21-gjesdal-2008-between-enlightenment-romanticism-gadamer.md, raw/papers/2026-10-21-gall-1981-between-tradition-critique-gadamer-habermas.md, raw/papers/2026-10-21-conceicao-2017-hermeneutica-montaigne-gadamer.md]
 confidence: medium
 summary: "ガダマーは『真理と方法』（1960）で、「あらゆる先入見を克服せよ」という啓蒙の要求そのものが先入見だと論じ、先入見を理解の条件として名誉回復した。ハーバーマスは、それでは伝統を外から問えないと批判し、Gjesdal（2008）は、ガダマーが啓蒙の言う先入見（無批判に受け取った信念）とハイデガー由来の先入見（理解の前構造）を混同していると指摘する。先入見を更新する仕組みは対話だが、相手が古典や伝統になると対話が「自分の再認」に変わって弱まる。モンテーニュと並べた研究は、III-8 の会話論を扱う Conceição（2017）1本だけ見つかった。"
@@ -203,6 +203,7 @@ Gjesdal 2008 は、ガダマーの啓蒙像そのものを疑う。
 - [I-22 慣習について、そして受け入れられた法をたやすく変えないこと](/topics/books/essais/I-22/) ── 良心の法は慣習から生まれる、と暴いたうえで外では慣習に従えと言う章。ガダマーの伝統への服従とは、出発点が逆のまま同じ側に着く
 - [モンテーニュと裁くこと](/topics/writing-theory/montaigne-judging-justice/) ── 裁判官だったモンテーニュの記事。Conceição が並べた「法文を具体的な状況に合わせる裁判官」を、モンテーニュの経歴の側から見られる
 - [迎合するAIは、確信だけを育てる](/topics/tec/sycophantic-ai-confidence-without-discovery/) ── 同意するAIと話すと確信だけが上がる、という実験。「言い返してくる相手との対話で更新される」の裏側で、しかも反証する例より、こっちの仮説を読まないランダムな例のほうが当てた
+- [良識の平等は、皮肉なのか](/topics/writing-theory/descartes-bon-sens-irony-epistemic-equality/) ── 権威を認めるのは理性の働きだ、というガダマーとぶつかる話。デカルトを読んだ論文では、師の理性を上に見る謙遜が、自分の理性を使わない原因になる
 
 ## Sources
 

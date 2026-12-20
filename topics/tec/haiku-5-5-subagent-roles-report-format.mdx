@@ -102,6 +102,7 @@ Haikuをそのまま当てはめられたのは、結果を決まった形に写
 - [Claude 5.5系 ── 「毎回考えてから答える」が標準になったモデルと、タスク単価の読み方](/topics/tec/claude-5-5-thinking-by-default-and-task-cost/) — Opus・Sonnet 5.5の記事。単価ではなくタスクあたりの費用で読め、という話の実例として、トークンは多いのに費用は10分の1になる調査役の数字がある
 - [起動時に何を渡すか ── 記憶・ルール・タスクをナレッジグラフから注入する試みと、SessionStart hookの3つのハマりどころ](/topics/tec/session-start-injection-knowledge-graph-and-hook/) — 同じ日にまとめた、エージェントの入口側（起動時に何を渡すか）の記事。こっちは出口側（何をどんな形で報告させるか）で、両方そろって1つの受け渡しになる
 - [スキルの書き方（Anthropic公式）── 「Claudeはもう賢い」から始めて、橋の幅で自由度を決める](/topics/tec/agent-skills-authoring-best-practices/) — 公式ガイドは「使う全部のモデルで試す。Opusでちょうどいい指示はHaikuには足りないかもしれない」と1行で言う。この記事はそれを役割ごとにやってみて、足すべきだったのは指示の量ではなく報告の形だったと分かった例
+- [LLM Wikiの値打ちは、質問より取り込みにある ── ブログ20本をOpusとHaikuに読ませた実験](/topics/tec/llm-wiki-ingest-finds-contradictions-experiment/) — こっちの調査役ではHaikuの質は落ちなかった。あっちでは、2本の記事を見比べる問題だけOpusに差をつけられた。任せる線を引くときの、もう1つの目安
 
 ## Sources
 

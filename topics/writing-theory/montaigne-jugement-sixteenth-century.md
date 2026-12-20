@@ -2,7 +2,7 @@
 title: "16世紀の jugement ── 判決・判断・判断力が一語に重なっていたころのモンテーニュ"
 tags: [montaigne, judgment, skepticism, academic-skepticism, epoche, cicero, law, humanist-education, translation, essais, writing-theory]
 date: 2026-10-16
-updated: 2026-12-18
+updated: 2026-12-20
 sources: [raw/articles/2026-10-16-tlfi-etymologie-jugement.md, raw/articles/2026-10-17-estienne-1539-jugement.md, raw/articles/2026-10-17-estienne-1549-jugement.md, raw/articles/2026-10-17-cotgrave-1611-iugement.md, raw/articles/2026-10-16-nicot-1606-jugement.md, raw/articles/2026-10-16-nicot-1606-juger.md, raw/articles/2026-10-16-littre-1873-jugement.md, raw/notes/2026-10-16-dmf-2023-jugement-structure.md, raw/papers/2026-10-16-chayes-parlement-bordeaux-erreur-jugement.md, raw/papers/2026-10-16-eva-montaigne-academica-ciceron.md, raw/papers/2026-10-16-oshimura-montaigne-kyoikukan-kaigi-shiso.md, raw/papers/2026-10-16-orihashi-kyoiku-to-tetsugaku-montaigne.md, raw/papers/2026-10-16-hansen-montaigne-values-educating-judgment.md, raw/papers/2026-10-17-ferrari-2022-essais-du-jugement.md]
 confidence: medium
 summary: "モンテーニュ『エセー』の jugement を「判断」と訳すか「判断力」と訳すかを考えるために、16世紀にこの語が何を指していたかを、辞書・法廷・懐疑論・教育論の資料で調べた。TLFi と DMF では、判決・評価・判断する精神の能力の意味がモンテーニュ以前にすでに重なっている（ただし DMF の用例150のうち能力は4つ）。エティエンヌの仏羅辞典は初版（1539）で法廷・判断・能力がおおむね釣り合い、1549年版でビュデ由来の法廷の言い回し45行が足されて項の大半が法廷になった。ニコ（1606）はその項をほぼそのまま引き継ぎ、コトグレーヴ（1611）は判決・意見・能力の順に訳を並べる。arrêt（上級法院の確定判決）は jugement と区別されていた。リトレが16世紀の用例に挙げた一文は『エセー』I-9（1588年加筆）だった。Chayes は評定官モンテーニュが判決文に控訴審の定型句「誤って裁かれた」を多用したことを、Eva は III-8 の「判決を下す権利を取り上げる」を判断保留の言い回しとして示す。押村（1957）と折橋（2003）は、jugement を能力・働き・徳性をまとめて指す語と読む。"
@@ -230,6 +230,7 @@ TLFi の年表を、ほかの辞書でも確かめた。モンテーニュより
 - [方法に逆らい、判決を出さない](/topics/writing-theory/adorno-lukacs-essay-against-method-process-of-judging/) ── ルカーチの「エッセイは法廷だが、大事なのは判決ではなく裁く過程」の記事。この記事の判断（*jugement*）と確定判決（*arrêt*）の区別を、20世紀のエッセイ論が定義として言い直している
 - [モンテーニュ『エセー』──自分を知ることと書くことの始まり](/topics/writing-theory/montaigne-essays/) ── 総論。「自由判断（free-judgment）」として要約されている語の中身を、この記事が16世紀の語義から開く
 - [山上浩嗣『モンテーニュ入門講義』](/topics/books/yamajo-hirotsugu-montaigne-nyumon-kogi/) ── 入門書のまえがきが『エセー』を「判断力を鍛える」過程と言い切っている。本体の引用文で jugement がどう訳し分けられているかを、この記事の迷いと突き合わせる
+- [良識の平等は、皮肉なのか](/topics/writing-theory/descartes-bon-sens-irony-epistemic-equality/) ── 半世紀後のデカルトが「正しく判断する力は誰にも等しい」と書いた一文の読み方。この記事の「判断する力」が、誰のものかという話になる
 
 ## Sources
 

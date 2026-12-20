@@ -102,6 +102,7 @@ project/
 - [Claude Codeはアカウントのメールアドレスを毎回モデルに渡している ── User-Agentに乗った実例と、「使うな」では消えない値を出口で止めるフック](/topics/tec/claude-code-account-email-injection-exit-guard/) — こっちはCLAUDE.mdで行動を縛る運用。あっちは、CLAUDE.mdやシステムプロンプトに「使うな」と書いても、値がコンテキストに「ある」限り漏れうると言う。CLAUDE.mdで止まらないものの実例
 - [スキルの書き方（Anthropic公式）── 「Claudeはもう賢い」から始めて、橋の幅で自由度を決める](/topics/tec/agent-skills-authoring-best-practices/) — こっちは毎回読み込まれるCLAUDE.mdに何を書くか。あっちは呼ばれたときだけ読まれるスキルに何を書くか。「相手がもう知っていることは書かない」はどちらにも効く
 - [Claude Code hooksの仕組み（公式ドキュメント）── 返事は終了コードとstdoutだけ、止められるイベントと止められないイベント](/topics/tec/claude-code-hooks-exit-code-stdout-decision/) — こっちはCLAUDE.mdに書いて従ってもらう安全。あっちはモデルの判断と関係なく毎回走る安全。CLAUDE.mdに書いても守られないときの、次の手
+- [Claude Codeのコツは、頼み方から環境づくりへ ── 人が席を外したあと、誰が止めるのか](/topics/tec/claude-code-best-practices-prompt-to-setup/) — 7か月後の公式の見解。こっちが勧める「ディレクトリ構成を書く」「制約を言い直す」とは食い違い、あっちはCLAUDE.mdを減らして、止める役を仕組みへ移す
 
 ## Sources
 

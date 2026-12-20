@@ -2,7 +2,7 @@
 title: "方法に逆らい、判決を出さない ── アドルノ「形式としてのエッセー」とルカーチ「エッセイの本質と形式について」"
 tags: [theodor-adorno, gyorgy-lukacs, essay, philosophy-essay, rene-descartes, method, judgment, walter-benjamin, montaigne, writing-theory]
 date: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-20
 sources: [raw/papers/2026-10-21-fujino-2024-adorno-essay-als-form.md, raw/papers/2026-10-21-couto-2024-forme-essai-theorie-critique.md, raw/papers/2026-10-21-feng-2020-adorno-essay-philosophical-writing.md, raw/articles/2026-10-21-jung-continuation-of-something-lukacs-early-writings.md, raw/papers/2026-10-17-ferrari-2022-essais-du-jugement.md]
 confidence: medium
 summary: "アドルノは「形式としてのエッセー」（1958）で、エッセイを全体として、デカルト『方法序説』の4つの規則への異議と「解釈できるかもしれない」と書き、分析・単純から複雑へ・完全な枚挙の規則に一つずつ逆らった（GS11 S.22-25）。ルカーチは「エッセイの本質と形式について」（1910/11）で、エッセイは法廷（Gericht と見られる）だが、大事なのは判決ではなく裁く過程だと書いた。アドルノはルカーチの同じ文章を受けて、エッセイを芸術形式と呼んだのは誤りだと退けた（S.11）。「方法的に非方法的」は独語の事典が S.21 として引くが、採用した論文では確かめられず、ルカーチの一文の独語と川村二郎訳の訳語も未確認のまま残った。"
@@ -145,6 +145,7 @@ Web の角度では、Neil Larsen（2006）が「エッセイは批判の形式�
 - [先入見の名誉回復](/topics/writing-theory/gadamer-rehabilitation-of-prejudice/) ── ガダマーの『真理と方法』。対話メモ「方法とエッセイ」が、この記事の出発点。ガダマーの *Vor-urteil*（判断の前の判断）と、ルカーチの判決（*Urteil*）を退けて過程を取る話は、同じ語の前と後ろを見ている
 - [モダニズム芸術は、なぜ自らを傷つける身振りをするのか](/topics/writing-theory/adorno-aesthetic-of-self-inflicted-violence/) ── アドルノの美学の記事。芸術は仮象でありながら真理を求める、という向こうの話に対して、この記事のアドルノは、エッセイは仮象なしに真理を求めるから芸術ではない、と線を引く
 - [コンステレーション（星座）](/topics/writing-theory/walter-benjamin-constellation-konstellation/) ── 「方法は回り道」の出どころの『ドイツ悲劇の根源』序説を、星座の側から扱う記事
+- [良識の平等は、皮肉なのか](/topics/writing-theory/descartes-bon-sens-irony-epistemic-equality/) ── アドルノが逆らった『方法序説』の、規則より前にある冒頭の話。方法は誰にでも開かれているのか、をめぐる読みの争い
 
 ## Sources
 

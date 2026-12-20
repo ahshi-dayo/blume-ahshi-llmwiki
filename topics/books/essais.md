@@ -11,7 +11,7 @@ sidebar:
 
 ## 進捗
 
-- 読了 **71 / 107**（最終読了 2026-12-16・II-14）＋序文「読者へ」（I-00・107章の外・2026-09-14読了）
+- 読了 **74 / 107**（最終読了 2026-12-20・II-17）＋序文「読者へ」（I-00・107章の外・2026-09-14読了）
 - クラスタは[章題ベースの仮8クラスタ](/questions/montaigne-107-chapters/)（判断の相対性・懐疑／死への態度／身体・老い・病／慣習と文化相対主義／名誉・虚栄／友情・対話／自己を語ること／想像力・心理／政治・戦争・残酷さ）。読んでみて違ったら章ページ側で書き換える
 
 ### 読者へ
@@ -101,9 +101,9 @@ sidebar:
 | II-12 | II.12 | Apologie de Raimond de Sebonde | レーモン・スボンの弁護 | 判断の相対性・懐疑 | 2026-12-07 | [II-12](/topics/books/essais/II-12/)（目次・10 part） |
 | II-13 | II.13 | De juger de la mort d'autruy | 他人の死を判断することについて | 死への態度 | 2026-12-15 | [II-13](/topics/books/essais/II-13/) |
 | II-14 | II.14 | Comme nostre esprit s'empesche soy-mesmes | わたしたちの精神は、どのように自分で自分を妨げるか | 判断の相対性・懐疑 | 2026-12-16 | [II-14](/topics/books/essais/II-14/) |
-| II-15 | II.15 | Que nostre desir s'accroist par la malaisance |  |  |  |  |
-| II-16 | II.16 | De la gloire |  |  |  |  |
-| II-17 | II.17 | De la presumption |  |  |  |  |
+| II-15 | II.15 | Que nostre desir s'accroist par la malaisance | わたしたちの欲望は、得がたさによって増す | 想像力・心理 | 2026-12-18 | [II-15](/topics/books/essais/II-15/) |
+| II-16 | II.16 | De la gloire | 栄光について | 名誉・虚栄 | 2026-12-19 | [II-16](/topics/books/essais/II-16/) |
+| II-17 | II.17 | De la presumption | 思い上がりについて | 自己を語ること | 2026-12-20 | [II-17](/topics/books/essais/II-17/) |
 | II-18 | II.18 | Du desmentir |  |  |  |  |
 | II-19 | II.19 | De la liberté de conscience |  |  |  |  |
 | II-20 | II.20 | Nous ne goustons rien de pur |  |  |  |  |

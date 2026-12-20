@@ -14,6 +14,8 @@ Last updated: 2026-10-05
 
 | File | Summary | Tags | Updated |
 | --- | --- | --- | --- |
+| [LLM Wikiの値打ちは、質問より取り込みにある ── ブログ20本をOpusとHaikuに読ませた実験](/topics/tec/llm-wiki-ingest-finds-contradictions-experiment/) | ブログ記事6本・20本をOpusとHaikuに読ませてLLM Wikiを作らせた実験。いちばん効いたのは質問時の節約より、取り込みで記事の誤りや矛盾が見つかること。安いモデルは2本を見比べる問題を落としやすい。 | llm-wiki, andrej-karpathy, knowledge-management, claude-code, claude-haiku, opus, evaluation, cost, tec | 2026-12-19 |
+| [Claude Codeのコツは、頼み方から環境づくりへ ── 人が席を外したあと、誰が止めるのか](/topics/tec/claude-code-best-practices-prompt-to-setup/) | Claude Codeのコツがプロンプトから環境づくりへ移ったという公式ブログ。指示・承認・検査・起動の引き受け手と、「取り返しがつくか」で仕組みに移すものを決める線引き。 | claude-code, claude-md, permission, hooks, security, human-in-the-loop, workflow, anthropic, tec | 2026-12-19 |
 | [Claude Duet ── 頼む前に動くエージェントと、承認カード・常設ルール・切っても残るもの](/topics/tec/claude-duet-proactive-agent-approval-and-what-stays/) | Claude Duetの入門記事のまとめ。頼む前から動くエージェントの承認カード・常設ルールと、接続を切っても消しても残るもの、返したブラウザで見える未送信の入力。 | claude, anthropic, claude-duet, agent, human-in-the-loop, prompt-injection, safety, tec | 2026-12-16 |
 | [Claude Codeの自動圧縮の窓 ── 1Mのモデルが400Kで圧縮する理由と、窓と上限は別物だということ](/topics/tec/claude-code-autocompact-window-400k/) | 1Mのモデルでも既定の自動圧縮の窓は400K（約367Kで圧縮）。理由は長いセッションのコスト。窓の設定と例外、圧縮で残るもの。 | claude-code, compaction, context-window, cost, prompt-caching, context-engineering, tec | 2026-12-06 |
 | [Claude Code hooksの仕組み（公式ドキュメント）── 返事は終了コードとstdoutだけ、止められるイベントと止められないイベント](/topics/tec/claude-code-hooks-exit-code-stdout-decision/) | Claude Code公式のhooksガイドとリファレンスのまとめ。返事は終了コードとstdoutだけで、stdoutがどこへ届くか・どのイベントが止められるかはイベントで決まる。 | claude-code, hooks, permission, automation, context-engineering, security, debugging, tec | 2026-12-06 |

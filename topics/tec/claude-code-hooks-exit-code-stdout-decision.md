@@ -8,7 +8,7 @@ confidence: high
 summary: "Claude Code公式ドキュメントのhooksガイドとリファレンス（日本語版・2026-12時点）のまとめ。hooksはライフサイクルの決まった点で必ず走るハンドラーで、Claude Codeへの返事は終了コード（0・2・その他）とstdout（プレーンテキストかJSON）だけで伝える。どのイベントのstdoutがコンテキストに入るか、どのイベントが止められるか、allowとdenyが権限ルールとどう重なるか、JSONが黙って無視される原因、タイムアウト・ワークスペースの信頼・Windowsでの書き方を整理する。"
 tweet: "AIの作業に割り込む仕組み、「止めた」つもりで止まってないことがある🪝"
 sidebar:
-  order: 3
+  hidden: true
 ---
 
 Claude Codeのhooksは、セッションの決まった時点で必ず走るハンドラーだ。公式ガイドの言い方では「LLMが実行を選ぶのに頼るのではなく、特定のアクションが常に発生する」。CLAUDE.mdに「〜すること」と書いても、従うかどうかはモデル次第になる。hooksなら、編集のたびのフォーマット、危ないコマンドの拒否、起動時の文脈の注入を、モデルの判断と関係なく毎回起こせる。
@@ -109,6 +109,7 @@ Claude Codeのhooksは、セッションの決まった時点で必ず走るハ�
 - [起動時に何を渡すか ── 記憶・ルール・タスクをナレッジグラフから注入する試みと、SessionStart hookの3つのハマりどころ](/topics/tec/session-start-injection-knowledge-graph-and-hook/) — 「SessionStartはexit 2で止まらない」「`CLAUDE_ENV_FILE` は追記する」を、実際に踏んだ人の記録。この記事はそれを公式の表の側から裏づける
 - [Claude Codeはアカウントのメールアドレスを毎回モデルに渡している ── User-Agentに乗った実例と、「使うな」では消えない値を出口で止めるフック](/topics/tec/claude-code-account-email-injection-exit-guard/) — `PreToolUse` の `deny` が権限モードより先に効く、という性質を関所として使った実例
 - [Claude Code安全運用 — CLAUDE.md 4原則とplugin/skills設計](/topics/tec/claude-code-safety/) — あっちはCLAUDE.mdに書いて従ってもらう側の安全。こっちはモデルの判断と関係なく毎回走る側の安全。「書けば守られる」と「必ず走る」の差が、hooksのある理由になる
+- [Claude Codeのコツは、頼み方から環境づくりへ ── 人が席を外したあと、誰が止めるのか](/topics/tec/claude-code-best-practices-prompt-to-setup/) — この記事の終了コードの規則を、人が見ていない長い作業の関門として使う話。テストの失敗は1を返すので、2に変えないと素通りする
 
 ## Sources
 

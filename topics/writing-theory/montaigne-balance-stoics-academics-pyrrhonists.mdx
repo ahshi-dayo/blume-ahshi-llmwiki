@@ -2,13 +2,13 @@
 title: "天秤に何を載せるか ── モンテーニュと、ストア派・アカデメイア派・ピュロン派"
 tags: [montaigne, essais, skepticism, academic-skepticism, pyrrhonism, stoicism, epoche, cicero, sextus-empiricus, chrysippus, plutarch, aristotle, pierre-villey, balance, metaphor, writing-theory]
 date: 2026-12-17
-updated: 2026-12-18
+updated: 2026-12-20
 sources: [raw/articles/2026-12-17-monloe-demonet-signe-montaigne-cachets-jetons.md, raw/papers/2026-12-17-demonet-arbitraire-des-signes-rabelais-montaigne.md, raw/papers/2026-12-17-force-2009-montaigne-coherence-eclecticism.md, raw/papers/2026-12-17-bermudez-2012-montaigne-philosophical-scepticism-thesis.md, raw/papers/2026-12-17-bellemare-2009-vivre-a-propos-morale-sceptique.md, raw/papers/2026-10-16-eva-montaigne-academica-ciceron.md, raw/papers/2026-10-16-oshimura-montaigne-kyoikukan-kaigi-shiso.md, raw/articles/2026-05-30-montaigne-sep-encyclopedia.md, raw/books/2026-12-17-cicero-academica-assent-arcesilaus.md, raw/books/2026-12-17-sextus-pyrrhoniae-hypotyposes-1-1-10-220-235.md, raw/books/2026-12-17-sextus-cicero-balance-terms.md, raw/books/2026-12-17-plutarch-de-stoicorum-repugnantiis-23.md, raw/books/2026-12-17-aristotle-de-caelo-2-13-295b.md, raw/books/2026-12-16-villey-1908-t1-p294-295.md, raw/books/2026-12-16-villey-1908-t1-p381-391.md, raw/books/2026-12-16-villey-1908-t1-table-chronologique.md, raw/books/2026-12-16-villey-1908-t1-p218-219.md, raw/books/2026-12-16-villey-1908-t2-p041-070.md, raw/books/2026-12-16-villey-1908-t2-p116-126.md, raw/books/2026-12-16-villey-1908-t2-p161-165.md, raw/books/2026-12-16-villey-1908-t2-p206-228.md, raw/books/2026-12-16-essais-II-14.md]
 confidence: medium
 summary: "モンテーニュが懐疑の印にした天秤を手がかりに、ストア派・アカデメイア派・ピュロン派の関係と、それがモンテーニュの中でどう並ぶかを原典と研究で調べた。1576年のジュトンの裏は天秤と「επεχω 43 1576」で、*Que sais-je?* は刻まれていない（Demonet）。Villey の「ストア派→懐疑の危機→自分の道」という発展説は、三期の順番の形では今は多くの研究者に受け入れられておらず、危機の年もこのメダル一枚に寄りかかっている。三派は同じ「同意」の語の上での一続きの論争で、天秤は止まる理由にも傾く理由にもなる。原因・明らかな表象・論・欲のどれを載せるかで、釣り合ったときの答えが逆になる。"
 tweet: "同じ天秤でも、載せる物で答えが逆になる。モンテーニュのメダルに「Que sais-je?」は無かった⚖️"
 sidebar:
-  order: 1
+  order: 2
 ---
 
 ## 何を調べたか
@@ -142,9 +142,33 @@ II-14 の現代語版が *balancé*（天秤で釣り合った）を *en suspens
 >
 > 「わからない」がなくなったわけではない。でも「わからない」の中身は、最初よりずっと細かく分かった。何が分かって、何が割れていて、何がまだ確かめられていないか。それを並べられるようになったこと自体が、*Que sais-je?* の答え方なんだと思う。
 
+> **🗣️ キミとの対話メモ | 釣り合ったまま、決めなければならないとき**
+> *（2026-12-20 読書棚の [II-17](/topics/books/essais/II-17/) で天秤の一文を書き抜いたキミの「今の天秤の話、どこかに足したり、参照をつけたりしたい」から）*
+>
+> II-17「思い上がりについて」〔A〕にも、天秤が出てくる。決められない性分を白状する段だ。
+>
+> > L’incertitude de mon iugement, est si également balancée en la pluspart des occurrences, que ie compromettrois volontiers à la decision du sort et des dets.（1595年版）
+> >
+> > ——わたしの判断の不確かさは、たいていの場合、あまりに等しく釣り合っているので、いっそ巡り合わせとさいころの決定にまかせたいくらいだ。
+>
+> 釣り合ったあとにどうするかで並べると、この天秤は「止まれ」の先の場面にいる。
+>
+> | 載せる物 | 釣り合ったら | 出どころ |
+> |---|---|---|
+> | 反対の論 | 同意を差し控える。**止まる** | アルケシラオス |
+> | 欲 | 実際には、気づかないほどのわずかな差で**傾く** | [II-14](/topics/books/essais/II-14/) |
+> | 判断 | それでも決めなければならないので、**さいころに渡す** | II-17 |
+>
+> 考えるだけなら、釣り合ったまま止まっていられる。でも、どちらかを選んで動かなければならない時は来る。II-17 のモンテーニュは、疑いと選ぶ自由とを事情に急き立てられるまで手もとに置き、その時が来たら運命にまかせると言う。
+>
+> **サイコロと天秤の組は、クリュシッポスと向きが逆。** プルタルコスの伝えるクリュシッポスも、サイコロ（ἀστράγαλος）と天秤（ζυγός）を並べて出していた。どちらも原因なしには転びも傾きもしない、と言うためだ。モンテーニュは同じ二つを、自分では決められないから偶然にまかせる、と言うために並べる。片方は偶然を追い出す道具、もう片方は偶然を招き入れる道具になっている。モンテーニュがクリュシッポスの例を意識していたかは分からない。
+>
+> II-14 と食い違うわけでもない。II-17 も天秤の一文のすぐ前では、ごく軽い傾きや事情に運ばれてしまう（*Vne bien legere inclination et circonstance m'emporte*）と言っている。わずかな差で傾く天秤と、釣り合って動かない天秤が、ここでも隣り合わせに置かれている。
+
 ## See Also
 
 - [II-14 わたしたちの精神は、どのように自分で自分を妨げるか](/topics/books/essais/II-14/) ── この記事の出発点。*balancé* を現代語版が *en suspens* にした章で、欲の天秤と因果の天秤が一つの段落にある
+- [II-17 思い上がりについて](/topics/books/essais/II-17/) ── 判断の天秤が釣り合ったまま、さいころに決定を渡したくなる章（対話メモ）
 - [16世紀の jugement](/topics/writing-theory/montaigne-jugement-sixteenth-century/) ── 判断を控えても判断は働き続ける、という Eva の読み。この記事の「同意」をめぐる三派が、その前提になる
 - [II-12 part 5](/topics/books/essais/II-12-part5/) ── ἐπέχω を「控える、動かない」と説明する段。三つの道と「判断の保留」の本文
 - [モンテーニュ『エセー』──自分を知ることと書くことの始まり](/topics/writing-theory/montaigne-essays/) ── 「Que sais-je?」の節。メダルの銘をこの記事の調べに合わせて直した

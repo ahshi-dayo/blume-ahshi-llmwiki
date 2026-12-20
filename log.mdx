@@ -2,129 +2,115 @@
 title: "Activity Log"
 ---
 
-## [2026-12-18] compile | 1 sources → 1 new articles, 2 updated
+## [2026-12-20] compile | 1 sources → 1 new articles, 0 updated
 
-- 新規: [山上浩嗣『モンテーニュ入門講義』](/topics/books/yamajo-hirotsugu-montaigne-nyumon-kogi/)（まえがきの範囲。章ごとのノートは後から追記）
-- See Also 逆リンク: montaigne-jugement-sixteenth-century・montaigne-gournay-norton-editors
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆しなし
+- 新規: [良識の平等は、皮肉なのか](/topics/writing-theory/descartes-bon-sens-irony-epistemic-equality/)
+- See Also 逆リンク: II-17・16世紀の jugement・先入見の名誉回復・方法に逆らい、判決を出さない の4本
+- 共鳴チェック: 兆しなし
 
-## [2026-12-18] update | 対話メモ追記 — 長い調べの、結局の収穫
+## [2026-12-20] ingest | L’héritage cartésien : l’égalité épistémique (raw/papers/2026-12-20-marcil-lacoste-heritage-cartesien-egalite-epistemique.md)
 
-- [天秤に何を載せるか](/topics/writing-theory/montaigne-balance-stoics-academics-pyrrhonists/) に 🗣️ キミとの対話メモを追記。問い1・3は答えが出て、問い2（乗り換えか使い分けか）は研究が割れたまま残る理由と、「わからない」の中身が細かくなったことを書いた
+- ルイーズ・マルシル＝ラコストの論文（Philosophiques誌15巻1号・1988）全文。デカルト『方法序説』冒頭の「良識」の一文は皮肉だという主流の読みに反対し、認識の平等を方法の条件として読む。方法の妨げは良識の不足ではなく、傲慢と行きすぎた謙遜だとする
+- p.85で『エセー』の「もっとも公平な分け前は分別」の一節を引く。論文は出典を「II, 7」と書いているが、この一節があるのは第2巻第17章
 
-## [2026-12-17] compile | 21 sources → 1 new articles, 3 updated
+## [2026-12-20] update | 相互リンク — II-17 の対話メモ「農民と哲学者」と、並べた5章
 
-- 新規: [天秤に何を載せるか ── モンテーニュと、ストア派・アカデメイア派・ピュロン派](/topics/writing-theory/montaigne-balance-stoics-academics-pyrrhonists/)
-- ジュトンに Que sais-je? を刻んだ、の記述を直した: montaigne-essays・montaigne-jugement-sixteenth-century・montaigne-embodiment-aging・I-50
-- II-14 の対話メモに「その後」を追記（調べること4〜6の答え）
-- See Also 逆リンク: II-14・montaigne-jugement-sixteenth-century
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目 → 兆し追記なし
+- I-19・I-24・I-54・II-12 part 3／part 4 と [II-17](/topics/books/essais/II-17/) の See Also を双方向につないだ。
 
-## [2026-12-17] ingest | « Signé Montaigne : cachets, sceaux et jetons », par Marie-Luce Demonet. Colloque « Systèmes graphiques et communication : modélisation et annotation à l’ère numérique », Journées annuelles du Cluster 4 de Biblissima+. 9-11 sept. 2026, Paris | MONLOE : MONtaigne à L'Œuvre (raw/articles/2026-12-17-monloe-demonet-signe-montaigne-cachets-jetons.md)
+## [2026-12-20] update | 対話メモ追記 — 農民と哲学者——整っているのは、どっちの暮らしか
 
-- 調査7の裏取り。封蝋7つのうち5つに天秤、ジュトンは表に紋章・裏に天秤と Epechô
+- [II-17](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。I-19・I-24・II-12 part 3／part 4・I-54 と並べ、モンテーニュが農民をほめるのは無知ではなく暮らしの整い方だと読んだ。
 
-## [2026-12-17] ingest | Arbitraire des signes et monnaie de singe chez Rabelais et Montaigne (raw/papers/2026-12-17-demonet-arbitraire-des-signes-rabelais-montaigne.md)
+## [2026-12-20] update | See Also 相互リンク — II-17・II-10・II-12 part 7
 
-- モンテーニュのストア派とピュロン派の調査7（メダルの銘）の出典。ジュトンの裏の銘は「επεχω 43 1576」で、Que sais-je? はジュトンにも梁にも無い
-- 人間がブラウザでクリップ（OpenEdition はボット確認あり）
+- [II-17](/topics/books/essais/II-17/) の対話メモ「自分の考えが先、古人はあとから」で並べた [II-10](/topics/books/essais/II-10/)・[II-12 part 7](/topics/books/essais/II-12-part7/) と相互にリンク
 
-## [2026-12-17] ingest | Sextus PH I.26・I.133・I.190（希・Bury英訳）／Cicero Academica I.36・Lucullus 38・107・124・130（羅）：天秤と傾きの語（First1KGreek・Perseus, CC BY-SA 4.0） (raw/books/2026-12-17-sextus-cicero-balance-terms.md)
+## [2026-12-20] update | 対話メモ追記 — 自分の考えが先、古人はあとから
 
-- モンテーニュのストア派とピュロン派の調査7（天秤の像）で読んだ節。セクストスの概説に天秤の器具の語は無く、傾きの語（ἀρρεψία＝どちらにも同意しないこと）が1つ
-- キケロ：ルクルス38の同意の天秤（皿が重りで下がるように心は明らかなものに屈する）、107のパナイティオスの同意の差し控え（sustineat）、124の paria momenta、130のアリストンの ἀδιαφορία
+- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。自分の考えと古人の引用の順番を、エセーの作り方の話として読む。宣言は〔A〕、II-10・II-12 part 7 の説明は〔C〕
 
-## [2026-12-17] ingest | 宙吊りにするの意味（キミと Gemini の会話・in der Schwebe／balancé／suspend） (raw/notes/2026-12-17-gemini-chuzuri-schwebe-balance-suspend.md)
+## [2026-12-20] update | 対話メモ補足 — 分別か、良識か
 
-- キミが別のAIと交わした、天秤・宙づり・Schwebe の語の会話。思考の補助として保管
-- ストア派とピュロン派の調査の調査7・8の材料。事実の主張は原典で確かめてから使う
+- [II-17 思い上がりについて](/topics/books/essais/II-17/) の 🗣️ 対話メモに、層の話を追記。デカルトと分かれる視力のたとえは〔C〕の加筆で、疑いそのものは〔A〕からある
 
-## [2026-12-17] ingest | Academica I.40–45, Lucullus 66–67, 77–78, 104：ラテン語原文（Cicero・Plasberg 1922・Perseus, CC BY-SA 4.0） (raw/books/2026-12-17-cicero-academica-assent-arcesilaus.md)
+## [2026-12-20] update | 対話メモ追記 — 分別か、良識か
 
-- ゼノンの同意と把握的表象、アルケシラオスの同意の差し控え、クレイトマコスの二つの差し控え
-- ストア派とピュロン派の調査6で読んだ
+- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。bon sens の訳語と、デカルト『方法序説』冒頭との分かれ道
+- [I-50](/topics/books/essais/I-50/) の対話メモの宿題（原文で照らす）に、済んだ印とリンクを追記
 
-## [2026-12-17] ingest | Pyrrhoniae Hypotyposes I.1–10, I.220–235：ギリシア語原文（Mutschmann 1912）と英訳（Bury 1933）（Sextus Empiricus・First1KGreek, CC BY-SA 4.0） (raw/books/2026-12-17-sextus-pyrrhoniae-hypotyposes-1-1-10-220-235.md)
+## [2026-12-20] update | 対話メモ追記 — 釣り合ったまま、決めなければならないとき
 
-- 哲学者の三つの道（1–4節）・懐疑の定義（8–10節）・アカデメイア派との違い（33章）
-- ストア派とピュロン派の調査6で読んだ
+- [天秤に何を載せるか](/topics/writing-theory/montaigne-balance-stoics-academics-pyrrhonists/) に 🗣️ キミとの対話メモを追記。II-17 の、さいころに決定を渡す天秤を、止まる天秤・傾く天秤と並べた
+- See Also: [II-17](/topics/books/essais/II-17/) と相互にリンク
 
-## [2026-12-17] update | 対話メモ訂正 — II-14 ストア派の側をプルタルコス23章と『天体論』2巻13章で確かめて直した
+## [2026-12-20] update | 対話メモ補足 — 平安をくれる宙づりと、平安を奪う宙づり
 
-- [II-14](/topics/books/essais/II-14/) の対話メモ「宙づりか、天秤か」のストア派の側を、原典で確かめた形に直した。硬貨の例と「たまたまの傾き」はクリュシッポス自身の側にあり、天秤もクリュシッポスが因果の例に使っていた
-- 飢えと渇きの例はアリストテレスが退ける説のたとえで、切れない髪の毛と並ぶ。sources に原典2本を足した
+- [II-17 思い上がりについて](/topics/books/essais/II-17/) の 🗣️ 対話メモに、同じ章の「疑いを自分のところに留めておく」との対比を追記。境目は急き立てられているかどうか
 
-## [2026-12-17] ingest | De Caelo II.13 (295b9–296a)：ギリシア語原文（First1KGreek, CC BY-SA 4.0）と英訳（J. L. Stocks, Wikisource）（Aristotle） (raw/books/2026-12-17-aristotle-de-caelo-2-13-295b.md)
+## [2026-12-20] update | 対話メモ追記 — 平安をくれる宙づりと、平安を奪う宙づり
 
-- 飢えと渇きが同じだけの人の例（295b31–34）。アナクシマンドロスらの説の類比として出てくる
-- ストア派とピュロン派の調査5で読んだ
+- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。ピュロン派の宙づりとの裏返しと、suspens が三つの章で何を宙に浮かせているか
+- See Also: [II-12 part 4](/topics/books/essais/II-12-part4/)・[II-14](/topics/books/essais/II-14/) と相互にリンク
 
-## [2026-12-17] ingest | De Stoicorum repugnantiis 23 (1045B–F)：ギリシア語原文と英訳（Plutarch・Perseus Digital Library, CC BY-SA 4.0） (raw/books/2026-12-17-plutarch-de-stoicorum-repugnantiis-23.md)
+## [2026-12-20] update | 対話メモ追記 — 「恵まれていた」は、自慢と白状が半々
 
-- 同じものの選びをめぐるクリュシッポスの自己矛盾の章。II-14 のストア派の答えの出どころの候補
-- ストア派とピュロン派の調査5で読んだ
+- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。中盤の生まれと育ちの話のまとめと、面白いと思った3か所
 
-## [2026-12-17] ingest | Les Sources et l'évolution des Essais de Montaigne, t. I, « Table alphabétique des lectures » : PLUTARQUE (p. 198–200)（Pierre Villey, 1908・OCR） (raw/books/2026-12-17-villey-1908-t1-p198-200.md)
+## [2026-12-20] update | 対話メモ追記 — 話すほうが得なのは、飾れるからか、引き出されるからか
 
-- Villey 第1巻のプルタルコスの項。借用の総数と版ごとの数だけで、作品・章ごとの一覧は無い
-- ストア派とピュロン派の調査5の近道として読んだ
+- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。話すほうが得な理由を、値打ちを足す（II-17）と考えを引き出す（I-10）に分けた
 
-## [2026-12-17] ingest | 自然に従い、自分の存在を享受すること 『モンテーニュ入門講義』より (raw/articles/2026-12-17-montaigne-nyumon-kogi-preface.md)
+## [2026-12-20] update | 対話メモ追記 — 眼高手低と、かすむ目
 
-- モンテーニュ入門書のまえがき。『エセー』を判断力を鍛える試行錯誤の過程と捉え、死・教育・他者・友愛・政治・身体の6主題で読む方針
-- 宗教・懐疑主義・修辞論・文体論は扱いきれなかったと明記。訳は平明さのため構文を単純化した自訳
+- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。作る段になると目のほうがかすむという眼高手低とのずれと、自分への低い点が目の高さの証拠になる話
 
-## [2026-12-17] ingest | "Vivre à propos" : la morale sceptique des Essais (raw/papers/2026-12-17-bellemare-2009-vivre-a-propos-morale-sceptique.md)
+## [2026-12-20] update | 対話メモ追記 — 水星とナイル川の一節は、「言い切る人」への冷や水に使う
 
-- /scholar（ルート B′）で取得。モントリオール大の修士論文（2009）・ライセンス記載なし
-- 懐疑は全層にあり、セクストスにごく近い懐疑の道徳だと論じる（Bermúdez と対立）。調査4の材料。compile はまだしない
+- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。モンテーニュが笑う相手と、AIの議論で引くときの向け先・書き方の決めごと
+- 同じページの書き抜きの訳を「満ち引き」→「増減」に訂正
 
-## [2026-12-17] ingest | Philosophical scepticism and its tradition in Michel de Montaigne’s Essais (raw/papers/2026-12-17-bermudez-2012-montaigne-philosophical-scepticism-thesis.md)
+## [2026-12-20] update | 対話メモ追記 — 「約束事」は慣習ではなく、人前での体裁の決まり
 
-- /scholar（ルート B′）で取得。エディンバラ大の博士論文（2012）・ライセンス記載なし（著作権は著者に留保）
-- セクストスによる懐疑の危機説と発展説を退け、モンテーニュをアカデメイア派寄りと読む。調査4の材料。compile はまだしない
+- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。convention（約束事）・ceremonie（儀礼）・coutume（慣習）の違いと、現代語版で落ちた「人前で見せる形」の感じ
 
-## [2026-12-17] ingest | Montaigne and the Coherence of Eclecticism (raw/papers/2026-12-17-force-2009-montaigne-coherence-eclecticism.md)
+## [2026-12-20] compile | 1 source → 1 new article, 1 updated（読書棚 II-17）
 
-- /scholar（ルート B′）で取得。Journal of the History of Ideas 70-4（2009）の誌面版（コロンビア大リポジトリ）・ライセンス記載なし
-- Villey の発展説と Popkin の懐疑の危機への批判、モンテーニュの折衷をキケロ流の判断の自由として読む。モンテーニュのストア派とピュロン派の調査（調査4）の材料。compile はまだしない
+- 新規: [II-17 思い上がりについて](/topics/books/essais/II-17/)
+- See Also: 前章 II-16 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記あり【finding-by-place】
 
-## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. II, livre II, ch. II « Le Courant logique : le Relativisme de Montaigne » §IX–XI (p. 206–228)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t2-p206-228.md)
+## [2026-12-20] ingest | Essais II-17 De la présomption.（raw/books/2026-12-20-essais-II-17-part1〜2.md）
 
-- Villey の「一時的なピュロン主義」「学問批判」「自然の観念によるストア主義批判」の節を Internet Archive のOCRから切り出して取り込み
-- ストア派とピュロン派の調査計画（調査3）で読んだ節
+- 『エセー』II-17の現代フランス語版全文をinboxから取り込み（88352字・51段落・2分割）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
 
-## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. II, livre II, ch. II « Le Courant logique : le Relativisme de Montaigne » §V (p. 182–186)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t2-p182-186.md)
+## [2026-12-19] update | 対話メモ追記 — 思い出したのではなく、棚を引いたら届いた
 
-- Villey の「『弁護』の時期と構成」の節を Internet Archive のOCRから切り出して取り込み
-- ストア派とピュロン派の調査計画（調査3）で読んだ節
+- [II-16 栄光について](/topics/books/essais/II-16/) に 🗣️ キミとの対話メモを追記。I-46 に行き当たった道筋（棚の検索と、馬丁と荷運び人という具体的な絵の重なり）
 
-## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. II, livre II, ch. II « Le Courant logique : le Relativisme de Montaigne » §II (p. 161–165)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t2-p161-165.md)
+## [2026-12-19] update | 対話メモ追記 — 「ほかで話した」の「ほか」は、たぶん I-46「名前について」
 
-- Villey の「セクストスとの出会い」の節を Internet Archive のOCRから切り出して取り込み
-- ストア派とピュロン派の調査計画（調査3）で読んだ節
+- [II-16 栄光について](/topics/books/essais/II-16/) に 🗣️ キミとの対話メモを追記。名前の段の切り上げの一文が指す先を、話の重なりと加筆層の時期から I-46 と推定
 
-## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. I, Deuxième partie, ch. I, IX « Conclusion. Le travail de Montaigne de 1571 à 1580 » (p. 381–391)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t1-p381-391.md)
+## [2026-12-19] update | 対話メモ追記 — この章の「自分」は、調べる相手ではなく証人
 
-- Villey の年代論の結び（1572〜73年の群・1577年末〜80年の群・その間の暗い時期）を Internet Archive のOCRから切り出して取り込み
-- ストア派とピュロン派の調査計画（調査3）で読んだ節
+- [II-16 栄光について](/topics/books/essais/II-16/) に 🗣️ キミとの対話メモを追記。「自分ほど忠実な証人はいない」は自己観察の話ではなく、他人の判断を退ける一手。ただし自分も完璧な証人ではない
 
-## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. I, Deuxième partie, ch. I, III « Allusions à des faits de la biographie de Montaigne »（médaille, p. 294–295）（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t1-p294-295.md)
+## [2026-12-19] update | 対話メモ追記 — 栄光は他人の口の中にあって、自分の中身ではない
 
-- Villey のメダル（1576年・天秤）の段を Internet Archive のOCRから切り出して取り込み
-- ストア派とピュロン派の調査計画（調査3）で読んだ節
+- [II-16 栄光について](/topics/books/essais/II-16/) に 🗣️ キミとの対話メモを追記。栄光を目当てに生きない四つの理由と、それでも「偽の貨幣」として世の中には残す譲りをまとめた
 
-## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. I, « Table alphabétique des Lectures », Sextus Empiricus (p. 218–219)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t1-p218-219.md)
+## [2026-12-19] compile | 1 source → 1 new article, 1 updated（読書棚 II-16）
 
-- Villey の「読書の一覧」のセクストスの項を Internet Archive のOCRから切り出して取り込み。エティエンヌ訳（1562）
-- ストア派とピュロン派の調査計画（調査3）で読んだ節
+- 新規: [II-16 栄光について](/topics/books/essais/II-16/)
+- See Also: 前章 II-15 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
 
-## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. II, livre II, ch. I §V (p. 116–126)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t2-p116-126.md)
+## [2026-12-19] ingest | Essais II-16 De la gloire.（raw/books/2026-12-19-essais-II-16.md）
 
-- Villey の「プルタルコスの『モラリア』とストア主義からの離脱」の節を Internet Archive のOCRから切り出して取り込み
-- ストア派とピュロン派の調査計画（調査2）で読んだ節。『ストア派の哲学者たちの矛盾』への言及あり
+- 『エセー』II-16の現代フランス語版全文をinboxから取り込み（36121字・23段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
 
-## [2026-12-16] ingest | Les Sources et l'évolution des Essais de Montaigne, t. II, livre I, ch. II §II–V (p. 41–70)（Pierre Villey, 1908・OCR） (raw/books/2026-12-16-villey-1908-t2-p041-070.md)
+## [2026-12-19] update | 同日compileの2記事から「食い違うところ」の節を外した
 
-- Villey の「初期のエセーの非個人性」の節（見かけのストア主義・ストア主義の流行）を Internet Archive のOCRから切り出して取り込み
-- ストア派とピュロン派の調査計画（調査2）で読んだ節
+- 食い違いは非公開のリストに移し、月1点検で直すものを選ぶ形にした
