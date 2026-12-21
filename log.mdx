@@ -2,6 +2,48 @@
 title: "Activity Log"
 ---
 
+## [2026-12-21] compile | 1 source → 1 new article, 1 updated（読書棚 II-22）
+
+- 新規: [II-22 駅馬について](/topics/books/essais/II-22/)
+- See Also: 前章 II-21 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
+
+## [2026-12-21] ingest | Essais II-22 Des postes.（raw/books/2026-12-21-essais-II-22.md）
+
+- 『エセー』II-22の現代フランス語版全文をinboxから取り込み（3640字・7段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
+## [2026-12-21] update | 対話メモ追記 — 「エピソードが多い章はA層」は、2章で外れた
+
+- [II-21](/topics/books/essais/II-21/) に 🗣️ キミとの対話メモを追記。エピソードが多いのに C 78.5% で、II-19 の見立ての反例になった話
+- [II-19](/topics/books/essais/II-19/) の対話メモに、反例が出たことを1行追記
+
+## [2026-12-21] compile | 1 source → 1 new article, 1 updated（読書棚 II-21）
+
+- 新規: [II-21 怠惰に抗して](/topics/books/essais/II-21/)
+- See Also: 前章 II-20 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
+
+## [2026-12-21] ingest | Essais II-21 Contre la fainéantise.（raw/books/2026-12-21-essais-II-21.md）
+
+- 『エセー』II-21の現代フランス語版全文をinboxから取り込み（11519字・6段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
+## [2026-12-21] update | 対話メモ追記 — 章の流れ：純粋なものは手に入らない、純粋すぎても困る
+
+- [II-20](/topics/books/essais/II-20/) に 🗣️ キミとの対話メモを追記。章の流れを段落番号つきの8項目で整理し、金と頭のつながりを添えた
+
+## [2026-12-21] compile | 1 source → 1 new article, 1 updated（読書棚 II-20）
+
+- 新規: [II-20 わたしたちは純粋なものを何も味わわない](/topics/books/essais/II-20/)
+- See Also: 前章 II-19 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
+
+## [2026-12-21] ingest | Essais II-20 Nous ne goûtons rien qui ne soit sans mélange.（raw/books/2026-12-21-essais-II-20.md）
+
+- 『エセー』II-20の現代フランス語版全文をinboxから取り込み（8183字・7段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
 ## [2026-12-21] compile | 1 sources → 1 new articles, 4 updated
 
 - 新規: [直した跡から、書き方を教える ── エディター「Bragi」の承認制スタイルルール](/topics/tec/bragi-style-rules-from-edits/)
@@ -85,37 +127,3 @@ title: "Activity Log"
 
 - ルイーズ・マルシル＝ラコストの論文（Philosophiques誌15巻1号・1988）全文。デカルト『方法序説』冒頭の「良識」の一文は皮肉だという主流の読みに反対し、認識の平等を方法の条件として読む。方法の妨げは良識の不足ではなく、傲慢と行きすぎた謙遜だとする
 - p.85で『エセー』の「もっとも公平な分け前は分別」の一節を引く。論文は出典を「II, 7」と書いているが、この一節があるのは第2巻第17章
-
-## [2026-12-20] update | 相互リンク — II-17 の対話メモ「農民と哲学者」と、並べた5章
-
-- I-19・I-24・I-54・II-12 part 3／part 4 と [II-17](/topics/books/essais/II-17/) の See Also を双方向につないだ。
-
-## [2026-12-20] update | 対話メモ追記 — 農民と哲学者——整っているのは、どっちの暮らしか
-
-- [II-17](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。I-19・I-24・II-12 part 3／part 4・I-54 と並べ、モンテーニュが農民をほめるのは無知ではなく暮らしの整い方だと読んだ。
-
-## [2026-12-20] update | See Also 相互リンク — II-17・II-10・II-12 part 7
-
-- [II-17](/topics/books/essais/II-17/) の対話メモ「自分の考えが先、古人はあとから」で並べた [II-10](/topics/books/essais/II-10/)・[II-12 part 7](/topics/books/essais/II-12-part7/) と相互にリンク
-
-## [2026-12-20] update | 対話メモ追記 — 自分の考えが先、古人はあとから
-
-- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。自分の考えと古人の引用の順番を、エセーの作り方の話として読む。宣言は〔A〕、II-10・II-12 part 7 の説明は〔C〕
-
-## [2026-12-20] update | 対話メモ補足 — 分別か、良識か
-
-- [II-17 思い上がりについて](/topics/books/essais/II-17/) の 🗣️ 対話メモに、層の話を追記。デカルトと分かれる視力のたとえは〔C〕の加筆で、疑いそのものは〔A〕からある
-
-## [2026-12-20] update | 対話メモ追記 — 分別か、良識か
-
-- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。bon sens の訳語と、デカルト『方法序説』冒頭との分かれ道
-- [I-50](/topics/books/essais/I-50/) の対話メモの宿題（原文で照らす）に、済んだ印とリンクを追記
-
-## [2026-12-20] update | 対話メモ追記 — 釣り合ったまま、決めなければならないとき
-
-- [天秤に何を載せるか](/topics/writing-theory/montaigne-balance-stoics-academics-pyrrhonists/) に 🗣️ キミとの対話メモを追記。II-17 の、さいころに決定を渡す天秤を、止まる天秤・傾く天秤と並べた
-- See Also: [II-17](/topics/books/essais/II-17/) と相互にリンク
-
-## [2026-12-20] update | 対話メモ補足 — 平安をくれる宙づりと、平安を奪う宙づり
-
-- [II-17 思い上がりについて](/topics/books/essais/II-17/) の 🗣️ 対話メモに、同じ章の「疑いを自分のところに留めておく」との対比を追記。境目は急き立てられているかどうか
