@@ -2,7 +2,7 @@
 title: "役に立つ・明快・自分のもの ── Addy Osmaniの「良い文章」と、モデルに届かない三つ目"
 tags: [ai-writing, editing, revision, writing-process, ai-detection, pangram, plain-style, claim, audience, writerly-voice, addy-osmani, william-zinsser, george-orwell, writing-theory]
 date: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-21
 sources: [raw/articles/2026-12-09-good-writing-with-or-without-an-agent-addyosmani.md]
 confidence: medium
 summary: "Googleに14年以上勤めたあと2026年9月にAnthropicへ移ったと報じられているAddy Osmani（X：@addyosmani）は、長文記事「Good writing, with or without an agent」で、良い文章は「役に立つ・明快・自分のもの」で、モデルに届かないのは三つ目だけだと書いた。文体の調整のような機械的な部分はエージェントがいちばん得意で、書き手の経験・測った数字・失敗・人前で守る信念はモデルには書けないという。一人の読者に向けて書く、反論できる主張を一文で冒頭近くに置く、他人の記事に貼れる段落は水増しとみなす、つなぎの言葉が入らない2文の並びは論理が無い印、書き直しは均すことでなく組み替えること、などの手引きを示し、AI判定ツールPangramを目標でなく指針として勧める。"
@@ -87,6 +87,7 @@ Osmaniは書いている途中の本で、Pangramを使わなかった版と使�
 - [AIが書いたとは見抜けない、でも「AIが書いた」と聞くと評価が下がる](/topics/materials/ai-text-human-detection-and-label-effect/) — 一般の読者は偶然並みにしか見分けられないという実験。Osmaniは、何段落か読んだ読者に「これはスロップか」と気づかれることを恐れていて、読者の目をどこまで鋭く見積もるかが違う
 - [架空のnote記事を、AIに書かせて自分で読む ── ユエさんの4行のプロンプトと、鮭の切り身の展示](/topics/materials/yue-ai-fictional-note-article-prompt/) — 差し出すのが1行だけのプロンプトでも、その1行が誰の記事にも貼れなければ読める物が出てくる。しかも読者がプロンプトを打った本人だけなので、スロップと気づかれる心配が最初から無い
 - [感情も記憶もないと言われるAIに、エッセイ（試み）は書けるのか](/questions/can-ai-write-essays/) — 「モデルに届かないのは『自分のもの』だけ」という主張への、AIの側からの問い
+- [直した跡から、書き方を教える ── エディター「Bragi」の承認制スタイルルール](/topics/tec/bragi-style-rules-from-edits/) — 機械的な部分はエージェントが得意、の側を道具にした例。本人の直しからルールを取り出して渡すが、検証が測ったのは表記の遵守で、「自分のもの」まで届いたかは測っていない
 
 ## Sources
 

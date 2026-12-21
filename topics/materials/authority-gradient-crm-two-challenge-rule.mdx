@@ -2,7 +2,7 @@
 title: "分かっていたのに、言えなかった ── 権威勾配、航空のCRM、手術室の2回チャレンジルール"
 tags: [authority-gradient, crew-resource-management, speaking-up, aviation, patient-safety, hierarchy, mitigated-speech, human-factors, power-distance, elaine-bromiley, air-florida-90, robert-helmreich, materials]
 date: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-20
 sources: [raw/articles/2026-12-02-air-florida-90-cvr-transcript.md, raw/papers/2026-12-02-helmreich-evolution-of-crm-training.md, raw/articles/2026-12-02-faa-ac-120-51e-crew-resource-management-training.md, raw/articles/2026-12-02-harmer-elaine-bromiley-independent-review.md, raw/articles/2026-12-02-ahrq-teamstepps-two-challenge-rule.md, raw/articles/2026-12-02-ahrq-teamstepps-mutual-support-overview.md, raw/papers/2026-12-02-friedman-power-and-conflict-challenge-authority-simulation.md, raw/articles/2026-12-02-bmj-reduce-hierarchy-junior-doctors-speak-up.md]
 confidence: high
 summary: "操縦室や手術室で、下の立場の人が上の人の誤りに気づいても、それを止められるように言えない。この上下の落差は『権威勾配』と呼ばれ、航空は1970年代の事故からCRM（クルー・リソース・マネジメント）訓練を作り、機長のブリーフィングのふるまいや、適切な質問に不利益を与えないことまで決めた。医療は2回チャレンジルールやCUSを借り、言い返された側にも受け止める責任を課した。それでも、上級医が開放的にふるまっても研修医の言い返す力に有意な差は出ず、研修医は全員まずいと分かっていた。航空の側でも、訓練の効果は年とともに薄れ、権力格差の大きい文化には届きにくかった。勾配は平らにすればいいわけでもない。"
@@ -99,6 +99,7 @@ BMJのブログは、勾配を平らにすることを勧めているのでは�
 
 ## See Also
 
+- [手を動かすのは小さいモデル、助言するのは大きいモデル ── advisorの仕組みと、Claude Codeから無くなるまで](/topics/tec/claude-code-advisor-strategy-and-sunset/) — 席の並びが逆の例。強いほうは助言だけをして、決めるのは弱いほう。それでも「先生が言うなら」で全部のめば、勾配は戻ってくる
 - [迎合するAIは、確信だけを育てる ── 2-4-6課題・対人葛藤の実験と、GPT-4oの撤回](/topics/tec/sycophantic-ai-confidence-without-discovery/) — 下の立場の人が上に合わせてしまう権威勾配の、AI版。あちらは評価という採点がAIを同意させる形、こちらは階層が人間に「ああ、そうかも」と言わせる形
 - [AIで小説を書くのは、自分を変えながら書くこと](/topics/writing-theory/ai-novel-writing-loop-value-judgment/) — 「価値判断が揺らぐと、人間はAIのイエスマンになる」。AIの出したものに「OKです」と言うだけになる人間は、機長に「ああ、そうかも」と返す副操縦士の側にいる
 - [先入見の名誉回復 ── ガダマーが見つけた「先入見に対する先入見」と、それを更新できるのかという問い](/topics/writing-theory/gadamer-rehabilitation-of-prejudice/) — 先入見は言い返してくる相手との対話で更新される、という議論。言い返せない勾配の中では、その対話そのものが起きない

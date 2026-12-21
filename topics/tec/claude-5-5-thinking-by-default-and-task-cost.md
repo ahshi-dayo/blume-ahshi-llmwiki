@@ -2,7 +2,7 @@
 title: "Claude 5.5系 ── 「毎回考えてから答える」が標準になったモデルと、タスク単価の読み方"
 tags: [claude, claude-code, opus, sonnet, model-swap, thinking, effort, prompt-caching, cost, claude-md, tec]
 date: 2026-09-29
-updated: 2026-12-06
+updated: 2026-12-20
 sources: [raw/tec/2026-09-29-claude-sonnet-5-5-building.md, raw/tec/2026-09-29-getting-the-most-out-of-opus-5-5.md, raw/tec/2026-09-29-what-a-task-costs-on-opus-5-5.md]
 confidence: medium
 summary: "2026年9月に出たClaude 5.5系（Opus 5.5・Sonnet 5.5）について、Anthropic公式ブログ3本をまとめる。共通点は、考えるかどうかをモデルが自分で決め、毎回考えてから答えること。そのため「よく考えて」と頼む指示は要らなくなり、効き目の調整はeffortで行う。費用はトークン単価ではなく、ターン数・キャッシュ読み・出力（thinkingを含む）・モデル選びで決まる。やり直しを1回減らすことが、どの節約策よりも効く。"
@@ -101,6 +101,7 @@ CLAUDE.mdはセッションの最初に文脈へ読み込まれるので、そ�
 
 ## See Also
 
+- [手を動かすのは小さいモデル、助言するのは大きいモデル ── advisorの仕組みと、Claude Codeから無くなるまで](/topics/tec/claude-code-advisor-strategy-and-sunset/) — この記事で「組み合わせに制限がある」とだけ書いたadvisorの中身。Claude Codeでは2027年1月に止まる
 - [Claude Haiku 5.5 ── 単価10分の1と10万トークンの崖、考えずに答えるeffort low](/topics/tec/claude-haiku-5-5-price-cliff-and-effort/) — 5.5系の3つ目。「小さいモデルは調べもの用」の小さいモデル側の事情（10万トークンを超えると全体が5倍の単価）と、lowで考えるのを省いて外す実測。effortを変えたときのキャッシュの扱いは、この記事と書かれ方が食い違う
 
 - [型は、モデルより長生きする ── パフォーマティビティ理論とペルソナベクトルが解く、キャラクター設定の生存条件](/topics/writing-theory/character-design-outlives-the-model/) — モデルが交代しても何が残るかを考えた記事。この記事は、交代が「エイリアスの付け替え」として静かに起きる仕組みの側を扱う

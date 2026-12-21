@@ -2,7 +2,7 @@
 title: "会話から知見を自動で抜くと何が起きるか ── 全段LLM任せの記憶づくりを1か月回して止めた記録"
 tags: [claude-code, ai-memory, hooks, session-end, knowledge-management, obsidian, failure-report]
 date: 2026-10-09
-updated: 2026-12-03
+updated: 2026-12-21
 sources: [raw/tec/2026-10-09-hook-auto-knowledge-extraction-failure.md]
 confidence: low
 summary: "Claude Codeのセッション終了hookで会話から『気づき』を抜き、知見ノート→索引と価値原則→行動規範まで、何を残すかの判断を全段LLMに任せた仕組みを1か月動かして止めた記録のまとめ。387件の知見ノートのうち156件は昔の日誌の独り言が根拠で、202件は根拠1件だけだった。著者は、判断の場に出どころ・反復・重要度が無いことと、結果しか残らず元の会話に戻れないことを、プロンプトでは直らない構造の問題だと結論している。"
@@ -72,6 +72,7 @@ Claude Codeを毎日使っていると、セッションで得た経験（作業
 - [Claude Code Hooksで会話ログを蒸留する — SessionEnd起点のナレッジ捕捉設計](/topics/tec/claude-code-hooks-conversation-capture/) — 同じSessionEnd起点の捕捉設計。あっちが「捕捉した後どう蒸留するか」を書き残したところに、この記事が実地の答え（判断を全段LLMに渡すと壊れる）を出している
 - [AIエージェントの記憶をWikiにする ── Perplexity Brainの設計と、実装して分かった落とし穴](/topics/tec/perplexity-brain-agentic-memory-wiki/) — BrainのDreamエージェントは、提案をいったんステージングに置き、証拠に裏付けられているか・他のページと矛盾しないかを検証してから本体へ移し、ページには `cite` で証拠へ降りる道を残す。この記事で欠けていた「比べる相手」と「出どころ」と「後から直す道」を、最初から設計に入れた例
 - [「勝手に育つwiki」は半分だけ本当 ── LLM Wikiを8か月運用して見えた、止まる入口と1本足のページ](/topics/tec/llm-wiki-eight-months-input-stopped/) — 人が資料を選ぶLLM Wikiでも、概念ページの69%が資料1本だけの根拠だった。「根拠1件の規則」は全自動の設計だけの病気じゃない、と分かる例
+- [直した跡から、書き方を教える ── エディター「Bragi」の承認制スタイルルール](/topics/tec/bragi-style-rules-from-edits/) — AIが規則を抜く点は同じだが（材料はあっちが会話、こっちが書き手の直し）、採否・書き換え・無効化の手を人間だけに残し、無効にした規則も履歴から消さない。この記事で壊れた「判断」を、人間の側に置き直した設計
 
 ## Sources
 

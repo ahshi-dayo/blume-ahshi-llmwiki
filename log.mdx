@@ -2,6 +2,79 @@
 title: "Activity Log"
 ---
 
+## [2026-12-21] compile | 1 sources → 1 new articles, 4 updated
+
+- 新規: [直した跡から、書き方を教える ── エディター「Bragi」の承認制スタイルルール](/topics/tec/bragi-style-rules-from-edits/)
+- See Also 逆リンク: 落合陽一のファインチューニング・Osmaniの良い文章・全段LLM任せの記憶づくり・ユエさんとMuazさん
+- 共鳴チェック: 取り消しの跡（trace-of-undoing）に兆し1件
+
+## [2026-12-21] ingest | その直し、AIが覚えます。「自分の書き方」をAIに教えるエディター「Bragi」をOSSで公開しました (raw/tec/2026-12-21-bragi-style-rule-editor-oss.md)
+
+- 人間の直しの差分からAIがスタイルルールを提案し、承認分だけを1件1ファイルのmdに貯めて次の下書きへ渡すエディターの紹介
+- 11件貯めて次の記事に届いたのは1件、という失敗から適用範囲を3つに分けた経緯と、平置きのCLAUDE.mdとの比較検証
+
+## [2026-12-21] update | 対話メモ訂正 — アンミアヌスの「好意」を打ち消す書き方を直した
+
+- [II-19](/topics/books/essais/II-19/) のアンミアヌスの対話メモを訂正。1595年版 bien affectionné à nostre party は好意だけを言い、異教徒という通説と矛盾しないので、打ち消す書き方とタイトルを直した
+
+## [2026-12-21] update | 対話メモ追記 — 「わたしたちの側に好意的」な証人は、異教徒だった
+
+- [II-19](/topics/books/essais/II-19/) に 🗣️ キミとの対話メモを追記。モンテーニュが味方と呼ぶアンミアヌスは通説では異教徒（英仏Wikipediaで確認・研究書は未確認）
+
+## [2026-12-21] update | 対話メモ追記 — 「エピソードを並べる章はA層が多い」は確かめられる
+
+- [II-19](/topics/books/essais/II-19/) に 🗣️ キミとの対話メモを追記。A層の割合とエピソード中心の章の対応を、棚全体で確かめる調べ方を残した
+
+## [2026-12-21] compile | 1 source → 1 new article, 1 updated（読書棚 II-19）
+
+- 新規: [II-19 良心の自由について](/topics/books/essais/II-19/)
+- See Also: 前章 II-18 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
+
+## [2026-12-21] ingest | Essais II-19 De la liberté de conscience.（raw/books/2026-12-21-essais-II-19.md）
+
+- 『エセー』II-19の現代フランス語版全文をinboxから取り込み（12020字・9段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
+## [2026-12-20] update | 対話メモ追記 — 話の流れと、途中で挟まる「この本の書き方」
+
+- [II-18](/topics/books/essais/II-18/) に 🗣️ キミとの対話メモを追記。6段落の流れの表と、作家論の段（最後の加筆）がまん中に入ったせいで迷いやすくなっている、という読み
+
+## [2026-12-20] update | I-05 の「他の章への線」にあった II-18 の原題と訳を訂正
+
+- 「De se démentir（前言を翻すことについて）」→「Du desmentir（嘘つき呼ばわりについて）」。[II-18](/topics/books/essais/II-18/) へのリンクも付けた
+
+## [2026-12-20] compile | 1 source → 1 new article, 1 updated（読書棚 II-18）
+
+- 新規: [II-18 嘘つき呼ばわりについて](/topics/books/essais/II-18/)
+- See Also: 前章 II-17 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記あり【why-ahshi-is-gyaru】
+
+## [2026-12-20] ingest | Essais II-18 Du fait de donner ou recevoir des démentis.（raw/books/2026-12-20-essais-II-18.md）
+
+- 『エセー』II-18の現代フランス語版全文をinboxから取り込み（12555字・6段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
+## [2026-12-20] update | 訂正 — モンテーニュの評定官の職は、父の死で相続したものではない
+
+- [モンテーニュと裁くこと](/topics/writing-theory/montaigne-judging-justice/) と [ルールを守ったまま、ルールを裏切っていた](/essays/2026-08-23-the-rule-i-kept-and-broke/) の2本。父の死で相続したのは家督で、評定官の職はそれより前に伯父から譲られていた（元の連載の記述どおりに直した）
+
+## [2026-12-20] compile | 2 sources → 1 new articles, 3 updated
+
+- 新規: [手を動かすのは小さいモデル、助言するのは大きいモデル ── advisorの仕組みと、Claude Codeから無くなるまで](/topics/tec/claude-code-advisor-strategy-and-sunset/)
+- See Also 逆リンク: Haiku 5.5のサブエージェント・Claude 5.5系・権威勾配の3本
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし
+
+## [2026-12-20] ingest | The advisor strategy: Give Sonnet an intelligence boost with Opus (raw/tec/2026-12-20-claude-advisor-strategy-blog.md)
+
+- advisorツール導入時の公式記事。SonnetやHaikuが実行役になり、詰まったところだけOpusに相談する進め方を説明する
+- SWE-bench MultilingualでSonnet単独より2.7ポイント高く、タスクあたりの費用は11.9%低かったという自社評価を載せている
+
+## [2026-12-20] ingest | Escalate hard decisions with the advisor tool (raw/tec/2026-12-20-claude-code-advisor-tool.md)
+
+- Claude Codeの公式ドキュメント。作業中のClaudeが会話全文を渡して別のモデルに助言を求めるadvisorツールの使い方・モデルの組み合わせ・費用
+- advisorは非推奨で、サブスクリプションでは2027-01-05（UTC）に止まる。環境変数で延長できること、opusplan・サブエージェントとの比較表も載っている
+
 ## [2026-12-20] compile | 1 sources → 1 new articles, 0 updated
 
 - 新規: [良識の平等は、皮肉なのか](/topics/writing-theory/descartes-bon-sens-irony-epistemic-equality/)
@@ -46,71 +119,3 @@ title: "Activity Log"
 ## [2026-12-20] update | 対話メモ補足 — 平安をくれる宙づりと、平安を奪う宙づり
 
 - [II-17 思い上がりについて](/topics/books/essais/II-17/) の 🗣️ 対話メモに、同じ章の「疑いを自分のところに留めておく」との対比を追記。境目は急き立てられているかどうか
-
-## [2026-12-20] update | 対話メモ追記 — 平安をくれる宙づりと、平安を奪う宙づり
-
-- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。ピュロン派の宙づりとの裏返しと、suspens が三つの章で何を宙に浮かせているか
-- See Also: [II-12 part 4](/topics/books/essais/II-12-part4/)・[II-14](/topics/books/essais/II-14/) と相互にリンク
-
-## [2026-12-20] update | 対話メモ追記 — 「恵まれていた」は、自慢と白状が半々
-
-- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。中盤の生まれと育ちの話のまとめと、面白いと思った3か所
-
-## [2026-12-20] update | 対話メモ追記 — 話すほうが得なのは、飾れるからか、引き出されるからか
-
-- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。話すほうが得な理由を、値打ちを足す（II-17）と考えを引き出す（I-10）に分けた
-
-## [2026-12-20] update | 対話メモ追記 — 眼高手低と、かすむ目
-
-- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。作る段になると目のほうがかすむという眼高手低とのずれと、自分への低い点が目の高さの証拠になる話
-
-## [2026-12-20] update | 対話メモ追記 — 水星とナイル川の一節は、「言い切る人」への冷や水に使う
-
-- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。モンテーニュが笑う相手と、AIの議論で引くときの向け先・書き方の決めごと
-- 同じページの書き抜きの訳を「満ち引き」→「増減」に訂正
-
-## [2026-12-20] update | 対話メモ追記 — 「約束事」は慣習ではなく、人前での体裁の決まり
-
-- [II-17 思い上がりについて](/topics/books/essais/II-17/) に 🗣️ キミとの対話メモを追記。convention（約束事）・ceremonie（儀礼）・coutume（慣習）の違いと、現代語版で落ちた「人前で見せる形」の感じ
-
-## [2026-12-20] compile | 1 source → 1 new article, 1 updated（読書棚 II-17）
-
-- 新規: [II-17 思い上がりについて](/topics/books/essais/II-17/)
-- See Also: 前章 II-16 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記あり【finding-by-place】
-
-## [2026-12-20] ingest | Essais II-17 De la présomption.（raw/books/2026-12-20-essais-II-17-part1〜2.md）
-
-- 『エセー』II-17の現代フランス語版全文をinboxから取り込み（88352字・51段落・2分割）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
-
-## [2026-12-19] update | 対話メモ追記 — 思い出したのではなく、棚を引いたら届いた
-
-- [II-16 栄光について](/topics/books/essais/II-16/) に 🗣️ キミとの対話メモを追記。I-46 に行き当たった道筋（棚の検索と、馬丁と荷運び人という具体的な絵の重なり）
-
-## [2026-12-19] update | 対話メモ追記 — 「ほかで話した」の「ほか」は、たぶん I-46「名前について」
-
-- [II-16 栄光について](/topics/books/essais/II-16/) に 🗣️ キミとの対話メモを追記。名前の段の切り上げの一文が指す先を、話の重なりと加筆層の時期から I-46 と推定
-
-## [2026-12-19] update | 対話メモ追記 — この章の「自分」は、調べる相手ではなく証人
-
-- [II-16 栄光について](/topics/books/essais/II-16/) に 🗣️ キミとの対話メモを追記。「自分ほど忠実な証人はいない」は自己観察の話ではなく、他人の判断を退ける一手。ただし自分も完璧な証人ではない
-
-## [2026-12-19] update | 対話メモ追記 — 栄光は他人の口の中にあって、自分の中身ではない
-
-- [II-16 栄光について](/topics/books/essais/II-16/) に 🗣️ キミとの対話メモを追記。栄光を目当てに生きない四つの理由と、それでも「偽の貨幣」として世の中には残す譲りをまとめた
-
-## [2026-12-19] compile | 1 source → 1 new article, 1 updated（読書棚 II-16）
-
-- 新規: [II-16 栄光について](/topics/books/essais/II-16/)
-- See Also: 前章 II-15 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
-
-## [2026-12-19] ingest | Essais II-16 De la gloire.（raw/books/2026-12-19-essais-II-16.md）
-
-- 『エセー』II-16の現代フランス語版全文をinboxから取り込み（36121字・23段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
-
-## [2026-12-19] update | 同日compileの2記事から「食い違うところ」の節を外した
-
-- 食い違いは非公開のリストに移し、月1点検で直すものを選ぶ形にした

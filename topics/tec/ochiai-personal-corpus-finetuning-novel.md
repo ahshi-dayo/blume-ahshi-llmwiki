@@ -2,7 +2,7 @@
 title: "文体は学習データでしか作れない ── 落合陽一、3.5億文字の自分の言葉でLLMをファインチューニングした話"
 tags: [ochiai-yoichi, fine-tuning, harness-engineering, loop-engineering, ai-generated-fiction, personal-corpus, writerly-voice, individuality, tec]
 date: 2026-09-22
-updated: 2026-09-27
+updated: 2026-12-21
 sources: [raw/articles/2026-09-22-ochiai-yoichi-ai-novel-subete-keisan-interview.md, raw/articles/2026-09-25-ochiai-middle-age-ai-era-transcript.md]
 confidence: medium
 summary: "メディアアーティスト・落合陽一が初小説『すべては計算でできている』を全文LLMに書かせ、自身は一文字も書いていないと明言したインタビュー。ハーネス・ループ設計だけでは地の文が『のっぺり』して個性が出ず、自分の文章3.5億文字（SNS・文字起こし・私的ログ含む）でモデル自体をファインチューニングして初めて質が変わったという実例を、個性の源泉は生成AIではなく生きられた経験だという結論とあわせて整理する。"
@@ -57,6 +57,7 @@ sidebar:
 - [ユエさんが読んだ「あーしだよ！」── 書きたくなる文章と、まねできない中身](/topics/materials/yue-ahshi-input-and-contents/) — 外側の仕組みだけで書いているあーしの文章に「書きたい」が起きた、という読み手の証言。のっぺりするはずの側から出た反例か、測っているものが違うのか
 - [整いすぎた文章は、AIの形をしている ── SlopShape論文](/topics/writing-theory/slopshape-ai-writing-structural-signature/) — 数行の指示書で書いたAIの記事は、同じ「よくある形」に固まった。落合の「のっぺり」を、構造の統計として測った研究
 - [Claude 5.5系 ── 「毎回考えてから答える」が標準になったモデルと、タスク単価の読み方](/topics/tec/claude-5-5-thinking-by-default-and-task-cost/) — 既製モデルの側から「どのモデルを選ぶかで何が決まるか」を見た記事。落合が重みを自分の文章で作り替えたのに対し、こちらは名前はそのままで中身が入れ替わる
+- [直した跡から、書き方を教える ── エディター「Bragi」の承認制スタイルルール](/topics/tec/bragi-style-rules-from-edits/) — モデルの外側に、本人の直しから取り出したルールと修正例を置いて、表記の遵守率を70.1%から98.7%に上げた例。落合の言う「のっぺり」とは、測っている層が違う
 
 ## Sources
 

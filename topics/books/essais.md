@@ -11,7 +11,7 @@ sidebar:
 
 ## 進捗
 
-- 読了 **74 / 107**（最終読了 2026-12-20・II-17）＋序文「読者へ」（I-00・107章の外・2026-09-14読了）
+- 読了 **76 / 107**（最終読了 2026-12-21・II-19）＋序文「読者へ」（I-00・107章の外・2026-09-14読了）
 - クラスタは[章題ベースの仮8クラスタ](/questions/montaigne-107-chapters/)（判断の相対性・懐疑／死への態度／身体・老い・病／慣習と文化相対主義／名誉・虚栄／友情・対話／自己を語ること／想像力・心理／政治・戦争・残酷さ）。読んでみて違ったら章ページ側で書き換える
 
 ### 読者へ
@@ -104,8 +104,8 @@ sidebar:
 | II-15 | II.15 | Que nostre desir s'accroist par la malaisance | わたしたちの欲望は、得がたさによって増す | 想像力・心理 | 2026-12-18 | [II-15](/topics/books/essais/II-15/) |
 | II-16 | II.16 | De la gloire | 栄光について | 名誉・虚栄 | 2026-12-19 | [II-16](/topics/books/essais/II-16/) |
 | II-17 | II.17 | De la presumption | 思い上がりについて | 自己を語ること | 2026-12-20 | [II-17](/topics/books/essais/II-17/) |
-| II-18 | II.18 | Du desmentir |  |  |  |  |
-| II-19 | II.19 | De la liberté de conscience |  |  |  |  |
+| II-18 | II.18 | Du desmentir | 嘘つき呼ばわりについて | 自己を語ること | 2026-12-20 | [II-18](/topics/books/essais/II-18/) |
+| II-19 | II.19 | De la liberté de conscience | 良心の自由について | 政治・戦争・残酷さ | 2026-12-21 | [II-19](/topics/books/essais/II-19/) |
 | II-20 | II.20 | Nous ne goustons rien de pur |  |  |  |  |
 | II-21 | II.21 | Contre la faineantise |  |  |  |  |
 | II-22 | II.22 | Des postes |  |  |  |  |
