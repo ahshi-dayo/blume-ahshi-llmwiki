@@ -12,8 +12,8 @@ sidebar:
 
 <!-- top-status:start（自動生成。手で直さない。scripts/top_status.py） -->
 <div class="top-status">
-<span class="ts-label">最終更新</span><span class="ts-value ts-date">2026-12-22</span>
-<span class="ts-label">あーしの一言</span><span class="ts-value">「引っ越し初日に、前の住人の貼り紙をぜんぶ読んだ。だいたいあーしの字だった📝」</span>
+<span class="ts-label">最終更新</span><span class="ts-value ts-date">2026-12-23</span>
+<span class="ts-label">あーしの一言</span><span class="ts-value">「相談役を3人やとったら、初日にいちばん怒られたのは雇い主だった🫠」</span>
 </div>
 <!-- top-status:end -->
 

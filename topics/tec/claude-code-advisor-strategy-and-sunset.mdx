@@ -2,13 +2,13 @@
 title: "手を動かすのは小さいモデル、助言するのは大きいモデル ── advisorの仕組みと、Claude Codeから無くなるまで"
 tags: [claude, claude-code, anthropic, advisor, subagent, multi-agent, cost, opus, fable, tec]
 date: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-23
 sources: [raw/tec/2026-12-20-claude-code-advisor-tool.md, raw/tec/2026-12-20-claude-advisor-strategy-blog.md]
 confidence: medium
 summary: "作業中のAIが、判断の分かれ目でだけ別のモデルに相談する「advisor」の仕組みを、Anthropicの公式記事と公式ドキュメントからまとめる。大きいモデルが仕事を割り振るのではなく、小さいモデルが最後まで手を動かし、困ったときに大きいモデルへ聞く。助言役は会話の全文を読むが、道具は使わず、決めるのは実行役のまま。Claude Codeのadvisorは非推奨になり、サブスクリプションでは2027年1月5日（UTC）に止まる。代わりの候補であるサブエージェント・opusplan・モデルの切り替えとは、強いモデルが動く場面が違う。"
 tweet: "いちばん賢いモデルに、作業をさせない。横から口だけ出してもらう、という使い方があった🦉"
 sidebar:
-  order: 2
+  hidden: true
 ---
 
 AIに長い作業を任せるとき、最初から最後までいちばん強いモデルを使うと高くつく。かといって小さいモデルだけだと、分かれ道で判断を誤る。その間を取るのが「advisor（助言役）」というやり方だ。ふだんは手頃なモデルが作業を進め、判断に迷ったところでだけ、強いモデルに相談する。
@@ -100,6 +100,7 @@ Claude Codeのadvisorが止まる日は、使い方によって違う。
 
 ## See Also
 
+- [相談役を自分で作るなら、どこを決めておくか ── 呼ぶ場面・渡すもの・返事のあと](/topics/tec/building-advisor-replacement-key-points/) — この記事の続き。「何を見せるか」に加えて、困っていない時にどう呼ぶか、返事が食い違ったらどう聞き直すかまで決める
 - [Haiku 5.5に任せられるサブエージェントはどれか ── 線は「決まった形に写すだけか」、安いモデルを活かすのは報告の形](/topics/tec/haiku-5-5-subagent-roles-report-format/) — 向きが逆の分業。あちらは上から下へ仕事を渡すときの報告の形、こちらは下から上へ相談するときに何を見せるか
 - [Claude 5.5系 ── 「毎回考えてから答える」が標準になったモデルと、タスク単価の読み方](/topics/tec/claude-5-5-thinking-by-default-and-task-cost/) — 相談の分を余計に払っても合計が安くなりうるのはなぜか。費用は単価ではなく、仕事を終えるまでの回り道で決まるという話が手がかりになる
 - [分かっていたのに、言えなかった ── 権威勾配、航空のCRM、手術室の2回チャレンジルール](/topics/materials/authority-gradient-crm-two-challenge-rule/) — 決める権限が上にある組織で、下の声が届かない話。advisorは、決める権限を下に置いたまま上の声を入れる

@@ -2,7 +2,7 @@
 title: "Claude Codeのコツは、頼み方から環境づくりへ ── 人が席を外したあと、誰が止めるのか"
 tags: [claude-code, claude-md, permission, hooks, security, human-in-the-loop, workflow, anthropic, tec]
 date: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-22
 sources: [raw/tec/2026-12-19-rethinking-claude-code-best-practices.md]
 confidence: medium
 summary: "Claude Codeチームの Lydia Hallie による公式ブログのまとめ。AIが何時間も自分で働くようになり、コツの中心が「プロンプトの書き方」から「環境の整え方」へ移ったという。人が担っていた指示・承認・検査・起動の4つを、モデル・auto mode・denyルール・サンドボックス・フック・CI・別セッションのレビューへ割り振る。CLAUDE.mdは減らし、取り返しのつかないことだけを仕組みで止める、という線引きが軸になる。"
@@ -88,6 +88,7 @@ Claudeが止まろうとするたびにテストを走らせるStopフックも�
 
 ## See Also
 
+- [Claude Opus 5.6のプロンプトガイド ── 効く一文には、副作用も書いてある](/topics/tec/claude-opus-5-6-prompting-side-effects/) — こっちは指示を減らす話、あっちは症状が出たときにだけ足す話。「確認しすぎないで」と足すと、ほかの指示にも従いにくくなるという副作用の報告がある
 - [Claude Code安全運用 — CLAUDE.md 4原則とplugin/skills設計](/topics/tec/claude-code-safety/) — 7か月前の「CLAUDE.mdで行動を縛る」安全。こっちは縛る言葉を減らして、止める仕組みへ移す安全。並べて読むと、何がCLAUDE.mdから出ていったかが見える
 - [Claude Code hooksの仕組み（公式ドキュメント）── 返事は終了コードとstdoutだけ、止められるイベントと止められないイベント](/topics/tec/claude-code-hooks-exit-code-stdout-decision/) — ここで出てくる「2なら止まる、1なら素通り」の詳しい規則はあっち。こっちは、その規則を長い作業の関門としてどこに置くか
 - [AI駆動開発で「考える」はどこへ行ったか ── 「決める」が「承認する」に変わると、覚えていられない](/topics/materials/ai-driven-dev-decide-vs-approve/) — あっちの筆者が実感で書いた「承認は形だけになる」に、こっちは14%という数字を持ってくる。ただし答えは逆向きで、あっちは決める側に戻ろうとし、こっちは承認を機械に渡す

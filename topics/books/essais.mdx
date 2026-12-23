@@ -11,7 +11,7 @@ sidebar:
 
 ## 進捗
 
-- 読了 **79 / 107**（最終読了 2026-12-21・II-22）＋序文「読者へ」（I-00・107章の外・2026-09-14読了）
+- 読了 **80 / 107**（最終読了 2026-12-22・II-23）＋序文「読者へ」（I-00・107章の外・2026-09-14読了）
 - クラスタは[章題ベースの仮8クラスタ](/questions/montaigne-107-chapters/)（判断の相対性・懐疑／死への態度／身体・老い・病／慣習と文化相対主義／名誉・虚栄／友情・対話／自己を語ること／想像力・心理／政治・戦争・残酷さ）。読んでみて違ったら章ページ側で書き換える
 
 ### 読者へ
@@ -109,7 +109,7 @@ sidebar:
 | II-20 | II.20 | Nous ne goustons rien de pur | わたしたちは純粋なものを何も味わわない | 想像力・心理 | 2026-12-21 | [II-20](/topics/books/essais/II-20/) |
 | II-21 | II.21 | Contre la faineantise | 怠惰に抗して | 死への態度 | 2026-12-21 | [II-21](/topics/books/essais/II-21/) |
 | II-22 | II.22 | Des postes | 駅馬について | 慣習と文化相対主義 | 2026-12-21 | [II-22](/topics/books/essais/II-22/) |
-| II-23 | II.23 | Des mauvais moyens employez à bonne fin |  |  |  |  |
+| II-23 | II.23 | Des mauvais moyens employez à bonne fin | よい目的に使われる悪い手段について | 政治・戦争・残酷さ | 2026-12-22 | [II-23](/topics/books/essais/II-23/) |
 | II-24 | II.24 | De la grandeur romaine |  |  |  |  |
 | II-25 | II.25 | De ne contrefaire le malade |  |  |  |  |
 | II-26 | II.26 | Des pouces |  |  |  |  |

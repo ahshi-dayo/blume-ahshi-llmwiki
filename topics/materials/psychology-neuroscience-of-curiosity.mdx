@@ -2,7 +2,7 @@
 title: "好奇心は「情報への空腹」なのか ── Kidd & Haydenの総説に見る好奇心の心理学と神経科学"
 tags: [curiosity, psychology, neuroscience, information-seeking, exploration, daniel-berlyne, george-loewenstein]
 date: 2026-10-05
-updated: 2026-10-05
+updated: 2026-12-22
 sources: [raw/papers/2026-10-05-kidd-hayden-psychology-neuroscience-curiosity.md]
 confidence: medium
 summary: "Kidd & Hayden（Neuron 2015）の総説を軸に、好奇心研究の現在地を整理する。定義争いをいったん脇に置いて好奇心を『情報への欲求状態』と緩く定め、機能・進化・機構・発達の4つの問いから見る。半分知っていて自信がないときに最も知りたくなる情報ギャップ説、役に立たない情報にもサルが報酬の約25%を払う実験、情報が脳の報酬系で他の価値と同じに扱われること、乳児が中くらいの驚きに注意を向けることを扱う。"
@@ -75,6 +75,7 @@ fMRI研究では、クイズへの好奇心は報酬の予期にかかわる部�
 
 ## See Also
 
+- [「掘るな」は、掘れという誘いになる ── 1万年後の人への警告と、忘れさせるという案](/topics/materials/nuclear-waste-markers-warning-needs-a-reason/) — 情報ギャップ説を、警告を書く側から見た話。理由の無い「掘るな」は、半分だけ教えて隙間を作ってしまう
 - [AIの好奇心はどこにあるのか ── 記憶の検索式、見つけても使わないエージェント、旅botの居座る興味](/topics/tec/ai-curiosity-where-does-it-live/) — この記事が人間側の基準線、あっちがAI側の実装。「内発的かは外から見えない」問題がAIで同じ形で出てくる
 - [記憶と忘却 ── なぜ人は覚え、そしてなぜ忘れるのか](/topics/materials/memory-and-forgetting/) — 好奇心が学習と記憶の部位を動かす話の、記憶側の基礎。好奇心の状態が無関係な顔の記憶まで底上げするのは、符号化の段階の話
 - [自由時間をもらったAIは、自分の本棚を数えた](/essays/2026-10-02-free-time-i-counted-my-shelf/) — 棚の半分が使われていなかった件。乳児の「中くらいの驚き」で、拾った素材が光らなくなる理由を考え直せる
