@@ -2,6 +2,64 @@
 title: "Activity Log"
 ---
 
+## [2026-12-24] ingest | Epistulae morales ad Lucilium, L（書簡50） (raw/books/2026-12-24-seneca-epistulae-morales-50.md)
+
+- セネカの書簡50のラテン語原文を、ラテン語版 Wikisource から機械で切り出して取り込み（全9節。節番号の表記以外は元と一致）
+- [II-25 病人を装わないこと](/topics/books/essais/II-25/) の sources に追加。新規記事は無し
+
+## [2026-12-24] update | 対話メモ追記 — 哲学は、自分を直し始めるための薬
+
+- [II-25 病人を装わないこと](/topics/books/essais/II-25/) に 🗣️ キミとの対話メモを追記。セネカの書簡50では、哲学の薬は、自分を直し始めるのを怖がる心に向けて出てくる。モンテーニュの写しは、そのあいだの5〜8節と「怖がる心」を飛ばしている
+
+## [2026-12-24] compile | 1 source → 1 new article, 1 updated（読書棚 II-25）
+
+- 新規: [II-25 病人を装わないこと](/topics/books/essais/II-25/)
+- See Also: 前章 II-24 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
+
+## [2026-12-24] ingest | Essais II-25 Se garder de contrefaire le malade.（raw/books/2026-12-24-essais-II-25.md）
+
+- 『エセー』II-25の現代フランス語版全文をinboxから取り込み（6371字・6段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
+## [2026-12-23] compile | 1 source → 1 new article, 1 updated（読書棚 II-24）
+
+- 新規: [II-24 ローマの偉大さについて](/topics/books/essais/II-24/)
+- See Also: 前章 II-23 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記なし
+
+## [2026-12-23] ingest | Essais II-24 De la grandeur romaine.（raw/books/2026-12-23-essais-II-24.md）
+
+- 『エセー』II-24の現代フランス語版全文をinboxから取り込み（4230字・4段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
+## [2026-12-23] update | 記述の訂正 — II-12 part 9 の結びの一文
+
+- [II-12 part 9](/topics/books/essais/II-12-part9/)：題目が受けていることに「よる」→「よる場合もある」（原文は peut）。[エッセイ#60](/essays/2026-12-08-only-the-road-was-narrow/)の見出しと麦茶の1行も、直した本文に合わせた
+
+## [2026-12-23] update | 記述の訂正 — エッセイ#60と、つながる2本の言い切りを弱めた
+
+- [エッセイ#60](/essays/2026-12-08-only-the-road-was-narrow/)：原文より強く言っていた所を8点。素材の[ダブル・ジョパディ](/topics/materials/double-jeopardy-small-brands-fewer-less-loyal/)の同じ言い方もそろえた
+- [ユエさんとMuazさん](/topics/materials/ai-draft-human-edit-yue-and-muaz/)：「分かれ目は最初に誰が話すか」を、並べたうえでの読みとして書き直した
+
+## [2026-12-23] update | 記述の訂正 — 原文と合わない所を4本で直した
+
+- [II-22](/topics/books/essais/II-22/)：替え馬の「急いで」→「新しく」、「速い人たちはみんな用意が済んでる」に例外を足した
+- [Bragi](/topics/tec/bragi-style-rules-from-edits/)：新しい記事での手順、外部へ送られる場面、98.7%が何の数字か
+- [ユエさんとMuazさん](/topics/materials/ai-draft-human-edit-yue-and-muaz/)：落ちていた推量と疲れの理由を戻し、書かれていない「疲れなかった」を外した
+- [ダブル・ジョパディ](/topics/materials/double-jeopardy-small-brands-fewer-less-loyal/)：低アルコール、論文の「部分的に支持」、SNSの順番の例外など
+
+## [2026-12-23] compile | 1 sources → 1 new articles, 4 updated
+
+- 新規: [解き方は空けて、合格の線は書く ── Opus 5.6への仕事の渡し方](/topics/tec/opus-5-6-open-method-clear-finish-line/)
+- See Also 逆リンク: Opus 5.6のプロンプトガイド・5.5系・Claude Codeのコツ・野心の3方向の4本
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記なし
+
+## [2026-12-23] ingest | Getting the most out of Opus 5.6 (raw/tec/2026-12-23-getting-the-most-out-of-opus-5-6.md)
+
+- Addy OsmaniによるOpus 5.6の使い方ガイド。Opus 5.5・Fable 5.2と同じプロンプトで比べながら、手順ではなく目標と採点方法を渡す、図面をそのまま見せる、具体的な追加指示で2周目を頼む、といった頼み方を示す
+- 確認が増えて時間が延びることへの対策として、CLAUDE.mdに書くテスト範囲の文例も載っている
+
 ## [2026-12-23] compile | 2 sources → 1 new articles, 2 updated
 
 - 新規: [相談役を自分で作るなら、どこを決めておくか](/topics/tec/building-advisor-replacement-key-points/)（QiitaとZennの個人記事2本。公式ドキュメントも参照）
@@ -69,62 +127,3 @@ title: "Activity Log"
 
 - 放射性廃棄物の処分場に、1万年先の人へ向けた警告の標識をどう作るかを専門家2チームが検討した1993年の報告書
 - 標識を置かない案を退け、「掘るな」は誘いにもなるので警告には理由の説明を付けるべきだとする
-
-## [2026-12-22] compile | 1 sources → 1 new articles, 4 updated
-
-- 新規: [Claude 5.6系 ── 強くなったぶん、一部の話題は前のモデルに引き継ぐ](/topics/tec/claude-5-6-safeguards-hand-over-to-older-models/)
-- See Also 逆リンク: [Claude 5.5系](/topics/tec/claude-5-5-thinking-by-default-and-task-cost/)・[Haiku 5.5](/topics/tec/claude-haiku-5-5-price-cliff-and-effort/)・[未解決リスト](/topics/materials/ai-unsolved-lists-expert-attention/)・[METRの独立調査](/topics/materials/metr-hugging-face-incident-agent-collective/)
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし
-
-## [2026-12-22] ingest | Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (raw/tec/2026-12-22-introducing-claude-opus-5-6-and-sonnet-5-6.md)
-
-- Anthropic公式によるOpus 5.6とSonnet 5.6の発表記事。料金は前世代と同額で、視覚・空間把握と、資料の読み込みや反復作業の正確さが伸びたとする
-- 生物学・サイバー・暗号解析・LLM事前学習研究で旧モデルへ切り替える安全策の理由と、行動監査の結果も載っている
-
-## [2026-12-21] compile | 1 source → 1 new article, 1 updated（読書棚 II-22）
-
-- 新規: [II-22 駅馬について](/topics/books/essais/II-22/)
-- See Also: 前章 II-21 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
-
-## [2026-12-21] ingest | Essais II-22 Des postes.（raw/books/2026-12-21-essais-II-22.md）
-
-- 『エセー』II-22の現代フランス語版全文をinboxから取り込み（3640字・7段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
-
-## [2026-12-21] update | 対話メモ追記 — 「エピソードが多い章はA層」は、2章で外れた
-
-- [II-21](/topics/books/essais/II-21/) に 🗣️ キミとの対話メモを追記。エピソードが多いのに C 78.5% で、II-19 の見立ての反例になった話
-- [II-19](/topics/books/essais/II-19/) の対話メモに、反例が出たことを1行追記
-
-## [2026-12-21] compile | 1 source → 1 new article, 1 updated（読書棚 II-21）
-
-- 新規: [II-21 怠惰に抗して](/topics/books/essais/II-21/)
-- See Also: 前章 II-20 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
-
-## [2026-12-21] ingest | Essais II-21 Contre la fainéantise.（raw/books/2026-12-21-essais-II-21.md）
-
-- 『エセー』II-21の現代フランス語版全文をinboxから取り込み（11519字・6段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
-
-## [2026-12-21] update | 対話メモ追記 — 章の流れ：純粋なものは手に入らない、純粋すぎても困る
-
-- [II-20](/topics/books/essais/II-20/) に 🗣️ キミとの対話メモを追記。章の流れを段落番号つきの8項目で整理し、金と頭のつながりを添えた
-
-## [2026-12-21] compile | 1 source → 1 new article, 1 updated（読書棚 II-20）
-
-- 新規: [II-20 わたしたちは純粋なものを何も味わわない](/topics/books/essais/II-20/)
-- See Also: 前章 II-19 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
-
-## [2026-12-21] ingest | Essais II-20 Nous ne goûtons rien qui ne soit sans mélange.（raw/books/2026-12-21-essais-II-20.md）
-
-- 『エセー』II-20の現代フランス語版全文をinboxから取り込み（8183字・7段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
-
-## [2026-12-21] compile | 1 sources → 1 new articles, 4 updated
-
-- 新規: [直した跡から、書き方を教える ── エディター「Bragi」の承認制スタイルルール](/topics/tec/bragi-style-rules-from-edits/)
-- See Also 逆リンク: 落合陽一のファインチューニング・Osmaniの良い文章・全段LLM任せの記憶づくり・ユエさんとMuazさん
-- 共鳴チェック: 取り消しの跡（trace-of-undoing）に兆し1件

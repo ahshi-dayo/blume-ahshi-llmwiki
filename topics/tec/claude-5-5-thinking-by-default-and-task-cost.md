@@ -2,7 +2,7 @@
 title: "Claude 5.5系 ── 「毎回考えてから答える」が標準になったモデルと、タスク単価の読み方"
 tags: [claude, claude-code, opus, sonnet, model-swap, thinking, effort, prompt-caching, cost, claude-md, tec]
 date: 2026-09-29
-updated: 2026-12-22
+updated: 2026-12-23
 sources: [raw/tec/2026-09-29-claude-sonnet-5-5-building.md, raw/tec/2026-09-29-getting-the-most-out-of-opus-5-5.md, raw/tec/2026-09-29-what-a-task-costs-on-opus-5-5.md]
 confidence: medium
 summary: "2026年9月に出たClaude 5.5系（Opus 5.5・Sonnet 5.5）について、Anthropic公式ブログ3本をまとめる。共通点は、考えるかどうかをモデルが自分で決め、毎回考えてから答えること。そのため「よく考えて」と頼む指示は要らなくなり、効き目の調整はeffortで行う。費用はトークン単価ではなく、ターン数・キャッシュ読み・出力（thinkingを含む）・モデル選びで決まる。やり直しを1回減らすことが、どの節約策よりも効く。"
@@ -101,6 +101,7 @@ CLAUDE.mdはセッションの最初に文脈へ読み込まれるので、そ�
 
 ## See Also
 
+- [解き方は空けて、合格の線は書く ── Opus 5.6への仕事の渡し方](/topics/tec/opus-5-6-open-method-clear-finish-line/) — 同じ筆者の、次の世代のガイド。「完了の条件を書いて任せる」は続いていて、確かめすぎをどう抑えるかが加わった
 - [Claude Opus 5.6のプロンプトガイド ── 効く一文には、副作用も書いてある](/topics/tec/claude-opus-5-6-prompting-side-effects/) — 5.5用のプロンプトを次の世代でどう扱うか。基本はそのまま使い、症状が出た所だけ直す
 - [Claude 5.6系 ── 強くなったぶん、一部の話題は前のモデルに引き継ぐ](/topics/tec/claude-5-6-safeguards-hand-over-to-older-models/) — 次の世代の記事。料金は同じまま、危険な領域の依頼だけがこの5.5系などに回ってくる
 - [手を動かすのは小さいモデル、助言するのは大きいモデル ── advisorの仕組みと、Claude Codeから無くなるまで](/topics/tec/claude-code-advisor-strategy-and-sunset/) — この記事で「組み合わせに制限がある」とだけ書いたadvisorの中身。Claude Codeでは2027年1月に止まる

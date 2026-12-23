@@ -2,7 +2,7 @@
 title: "AIの使い方で野心的になるには ── 高さ・深さ・広さの3方向と、自分にできると思う範囲"
 tags: [llm, claude, anthropic, prompting, ambition, self-efficacy]
 date: 2026-10-16
-updated: 2026-10-16
+updated: 2026-12-23
 sources: [raw/tec/2026-10-16-how-to-be-more-ambitious-with-models.md]
 confidence: medium
 summary: "Claudeを作る側で働くFelix Riesebergのブログ記事（2026-10-13）の解説。AIの使い方の野心を、速さ以外の3方向に分ける。高さ＝課題の先にある目的ごと任せる、深さ＝その分野の一流が使う道具と生の材料を使い、判定はモデルの外に置く、広さ＝名詞を動詞に言い換えて、別分野の人の「やること」を借りる。四半期レビュー資料の例で段階を上げて示し、最後に、人がずっと自分にできると思う範囲（自己効力感）に縛られてきたことを、ダンツィクや1マイル4分の壁の例で語る。"
@@ -88,6 +88,7 @@ Riesebergがよく使うプロンプトは、「大きい版ではなく深い�
 
 ## See Also
 
+- [解き方は空けて、合格の線は書く ── Opus 5.6への仕事の渡し方](/topics/tec/opus-5-6-open-method-clear-finish-line/) — 「結果を任せる」と「判定を外に置く」を、実際のプロンプトでやるとどうなるか。採点の仕方を先に渡すと、頼んでいない工夫が出てきた例がある
 - [AIはなぜ「わからない」と言わないのか](/topics/tec/llm-i-dont-know-abstention/) — この記事の「解けると言い続けろ」とぶつかる記事。止まる許可を外から出すと嘘が減る。Riesebergはその許可を取り上げ、代わりに判定を外に置く
 - [人間キャンセル界隈](/topics/materials/ningen-cancel-kaiwai/) — AIに知性を明け渡すと人間が要らなくなる、という危機の議論。Riesebergは逆に、人間を毎回の指示から外すことを「高さ」の到達点に置いている
 - [AIは論文の題を覚えて、年を覚えない](/topics/tec/llm-citation-hierarchical-memorization/) — 「外の判定」が要る理由の具体例。止まらずに答えると、出力の一部が作り話になる

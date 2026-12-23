@@ -2,13 +2,13 @@
 title: "Claude Opus 5.6のプロンプトガイド ── 効く一文には、副作用も書いてある"
 tags: [claude, anthropic, opus, prompting, effort, compaction, claude-api, tec]
 date: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 sources: [raw/tec/2026-12-22-prompting-claude-opus-5-6.md]
 confidence: medium
 summary: "Anthropic公式ドキュメント「Prompting Claude Opus 5.6」のまとめ。Opus 5.5用のプロンプトはそのまま使い、困った症状が出た所だけ直す、という方針をとる。調べすぎ、確認しすぎ、字数超過などの症状ごとに、足す文と置き場所、社内テストでの効き目が示され、費用が増える・指示に従いにくくなるといった副作用も多くの項目に書かれている。APIを直接呼ぶアプリ向けで、Claude Codeに足す必要はない。"
 tweet: "AIに字数を守らせるコツは、「上限の7割を狙って」と頼むことだった ✂️"
 sidebar:
-  order: 2
+  order: 3
 ---
 
 新しいモデルが出ると、プロンプトを全部書き直したくなる。Anthropicの公式ドキュメント「Prompting Claude Opus 5.6」の答えは逆で、**Opus 5.5で使っていたプロンプトはそのまま使い、このガイドにある症状が出た所だけ直す**。中身は、症状と、それを抑えるために足す文の一覧になっている。
@@ -79,6 +79,7 @@ sidebar:
 
 ## See Also
 
+- [解き方は空けて、合格の線は書く ── Opus 5.6への仕事の渡し方](/topics/tec/opus-5-6-open-method-clear-finish-line/) — 同じモデルを、アプリに組み込む側ではなくClaude Codeなどで使う側から見たガイド。テストの遅さには、こっちは回数を減らさず同時に走らせ、あっちは何回走らせるかを人が決める
 - [Claude 5.6系 ── 強くなったぶん、一部の話題は前のモデルに引き継ぐ](/topics/tec/claude-5-6-safeguards-hand-over-to-older-models/) — 同じ世代の発表記事。あっちは何をなぜ止めるか、こっちは止まったあとにモデルへ何と伝えるか
 - [Claude 5.5系 ── 「毎回考えてから答える」が標準になったモデルと、タスク単価の読み方](/topics/tec/claude-5-5-thinking-by-default-and-task-cost/) — 土台になる、ひとつ前の世代の話。あっちでは「ありきたりな見た目は避けて」と頼んでも別の型に替わるだけだったのに、5.6は「見た目を良くして」の一言で良くなったという
 - [Claude Codeのコツは、頼み方から環境づくりへ ── 人が席を外したあと、誰が止めるのか](/topics/tec/claude-code-best-practices-prompt-to-setup/) — 「プロンプトは保証ではない」の続き。守らせたい規則をdenyルールやフックへ移すやり方は、あっちに詳しい
