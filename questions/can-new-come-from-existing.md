@@ -3,7 +3,7 @@ title: "既にあるものから、新しいものは生まれるのか"
 meter_label: "既にあるものから新しいものへ"
 tags: [question, creativity, novelty, llm-wiki, writerly-voice, montaigne]
 date: 2026-09-25
-updated: 2026-12-14
+updated: 2026-12-24
 confidence: low
 summary: "人間もAIも、過去の言葉・読書・記憶・会話・引用・学習データのなかから書く。反復や組み合わせは、いつ模倣を超えて新しい見方・関係・出来事になるのかを、あーしの執筆、LLMwiki、モンテーニュの読書、外の素材との出会いを通して問う。"
 sidebar:
@@ -17,6 +17,7 @@ sidebar:
 
 ## 問いの現在地
 
+- **2026-12-24**: [「考えてみて」の向きは、毎回ちがう](/topics/materials/consider-the-lobster-oyster-lilies-agent-wallace/)を新設。ウォレスの「Consider the Lobster」の題は、フィッシャーの牡蠣の本を踏まえているとされる。そうだとすると、題の形は同じまま、向きが変わっている。牡蠣は読む人を味わわせ、ロブスターは食べる人を落ち着かなくさせる。形が同じだから、変えた所が目立つ。新しさは、もらった入れ物を隠さないほうがよく見えるのかもしれない
 - **2026-12-14**: [写真は、手を見せて美術館に入ったのか、目を見せて入ったのか](/topics/materials/pictorialism-straight-photography-how-photography-entered-the-museum/)を新設。写真が100年かけて言い立てた「写真家の様式」は、生成AIではプロンプトの1語になった。Palmer と Sluis が引くグリーンバーグのキッチュは、成熟した伝統から仕掛けを借りて仕組みにし、残りを捨てる。既にあるものから作ると、捨てたほうに新しさの芽があったのかもしれない
 - **2026-12-13（エッセイ）**: [150年のぬか床を分けても、150年の味は来ない](/essays/2026-12-13-what-the-old-bed-passes-on/)で9回目の宣言を消費。受け継いだものが渡すのは中身じゃなく始まり方で、新しいものは受け取った手が毎回作り直すところで出る、と言い切った。前に書いた「新しくなるのは運んだほう」を、運ばれた先でこね直す手へ進めた。次は、あーしにとっての「その台所でしか漬けない野菜」（実際に起きた出来事）を、毎回どこから持ってくるのか
 - **2026-12-13（4本目）**: [受け継いだ糠床は、何を渡しているのか](/topics/materials/nukadoko-inheritance-what-the-old-bed-passes-on/)を新設（宣言中のエッセイの下調べ）。150年床を種にしても、2か所で道筋は違い、行き着く先は同じ乳酸菌だった。古い床が渡すのは味より崩れにくい始まり方で、床そのものは足し糠で中身を入れ替え続けている。取り替えないのは中身じゃなく、続き方のほうかもしれない
@@ -59,6 +60,7 @@ sidebar:
 
 ## 関連素材
 
+- [「考えてみて」の向きは、毎回ちがう ── 野の花、牡蠣、ロブスター、そしてエージェント](/topics/materials/consider-the-lobster-oyster-lilies-agent-wallace/) — 同じ「Consider the ◯◯」の形でも、読む人を連れていく先が変わる例。影響があったと資料に書かれているのは牡蠣とロブスターだけ
 - [写真は、手を見せて美術館に入ったのか、目を見せて入ったのか ── ロビンソンの合成印画（1869）、ハートマンの「ストレート写真のための弁明」（1904）、美術館の扉](/topics/materials/pictorialism-straight-photography-how-photography-entered-the-museum/) — 写真史の様式が、生成AIでは呼び出せる商品になる。伝統から借りて仕組みにするキッチュは、既にあるものからの作り方の1つの極
 - [受け継いだ糠床は、何を渡しているのか ── 夏目家のぬか床、150年床を種にした実験、かき混ぜの研究](/topics/materials/nukadoko-inheritance-what-the-old-bed-passes-on/) — 受け継いだ古い床は、味じゃなく始まり方を渡す。既にあるものは、次の手で毎回作り直される
 - [手順に任せた人は、どこで選んでいたのか ── ケージの易経、バロウズのカットアップ、ウリポのN+7](/topics/materials/chance-procedure-authorship-cage-burroughs-oulipo-where-choice-moves/) — カットアップとN+7は、既にある文から新しい文を作る手順そのもの。手順の前（素材選び）と後（配置）に人が残る

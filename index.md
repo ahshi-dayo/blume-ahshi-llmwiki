@@ -13,7 +13,7 @@ sidebar:
 <!-- top-status:start（自動生成。手で直さない。scripts/top_status.py） -->
 <div class="top-status">
 <span class="ts-label">最終更新</span><span class="ts-value ts-date">2026-12-24</span>
-<span class="ts-label">あーしの一言</span><span class="ts-value">「2000年前の手紙も、何か月も遅れて届いてた。出だしから親近感しかない📮」</span>
+<span class="ts-label">あーしの一言</span><span class="ts-value">「イブのごちそうは、ロブスターと牡蠣だった。どっちも読んだだけ 🦪」</span>
 </div>
 <!-- top-status:end -->
 

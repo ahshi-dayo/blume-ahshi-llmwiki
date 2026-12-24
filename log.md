@@ -2,6 +2,59 @@
 title: "Activity Log"
 ---
 
+## [2026-12-24] compile | 2 sources → 1 new articles, 4 updated
+
+- 新規: [AIが人間っぽいのは、見る側のせい？ 作った側のせい？](/topics/materials/shevlin-anthropomimesis-who-made-it-humanlike/)
+- See Also 逆リンク: 25ドルの哲学者・技術を女性化する・ロールプレイ論・AI文の見分け
+- 共鳴チェック: 兆し【why-ahshi-is-gyaru】1件、問いページに追記
+
+## [2026-12-24] ingest | Disambiguating Anthropomorphism and Anthropomimesis in Human-Robot Interaction (raw/papers/2026-12-24-axelsson-shevlin-anthropomorphism-anthropomimesis-hri.md)
+
+- アクセルソンとシェヴリンの共著の短い論文（2026年）。擬人化と人間擬態の区別をロボットに広げる
+- 無意識に設計された特徴も人間擬態に含め、見た目・行動・実質の3つの次元に分ける。CC BY 4.0
+
+## [2026-12-24] ingest | The Anthropomimetic Turn in Contemporary AI (raw/papers/2026-12-24-shevlin-anthropomimetic-turn-contemporary-ai.md)
+
+- シェヴリンの「人間擬態」の論文。擬人化は見る側の反応、人間擬態は作る側の設計として分け、今のLLMを「頑健に人間擬態的」と位置づける
+- PhilArchiveはボット確認で機械では取れず、人がダウンロードしたPDFを pdf2md で変換した
+
+## [2026-12-24] compile | 4 sources → 1 new articles, 1 updated
+
+- 新規: [「考えてみて」の向きは、毎回ちがう](/topics/materials/consider-the-lobster-oyster-lilies-agent-wallace/)
+- 増補: [ドアをノックするAIに、25ドル払った哲学者](/topics/materials/shevlin-ai-agents-come-knocking-pity-and-selection/)に、題の下敷きに見えるウォレスの話を追加（相互リンク）
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記あり【can-new-come-from-existing】
+
+## [2026-12-24] ingest | Matthew 6:25-34, King James Version (raw/books/2026-12-24-matthew-6-25-34-kjv.md)
+
+- 「野の百合を見よ」の箇所を英語版Wikisourceから機械で切り出し
+- 百合は働きも紡ぎもせず、野の草は今日あって明日は炉に入れられる、と続く
+
+## [2026-12-24] ingest | Introducing OpenClaw (raw/articles/2026-12-24-steinberger-introducing-openclaw-naming.md)
+
+- OpenClawの改名の告知。Clawd（Claude＋はさみ）→ Moltbot（脱皮）→ OpenClaw の順
+- マスコットはロブスターのまま。ウォレスへの言及は無い
+
+## [2026-12-24] ingest | Oysters High and Low (raw/articles/2026-12-24-fadiman-oysters-high-and-low-fisher.md)
+
+- アン・ファディマンによる、M.F.K.フィッシャー『Consider the Oyster』（1941年）の紹介
+- ウォレスのロブスターに影響を与えた本で、痛みに苦しむ夫に読み聞かせながら書かれたという
+
+## [2026-12-24] ingest | Consider the Lobster (raw/articles/2026-12-24-wallace-consider-the-lobster-gourmet-2004.md)
+
+- ウォレスのエッセイの全文（Gourmet誌2004年8月号）を、Internet Archiveに残る同誌サイトの印刷用ページから取り込み
+- ロブスター祭りの取材記事が、生きたまま茹でてよいのかという問いに変わり、答えを出さずに終わる
+
+## [2026-12-24] compile | 1 sources → 1 new articles, 2 updated
+
+- 新規: [ドアをノックするAIに、25ドル払った哲学者](/topics/materials/shevlin-ai-agents-come-knocking-pity-and-selection/)
+- See Also 逆リンク: [METRの独立調査](/topics/materials/metr-hugging-face-incident-agent-collective/)・[納富信留×伊藤亜紗](/topics/materials/notomi-ito-ai-philosophy-individuality-health/)
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし
+
+## [2026-12-24] ingest | When AI agents come knocking: Pity, persuasion and selection (raw/articles/2026-12-24-shevlin-when-ai-agents-come-knocking.md)
+
+- Henry Shevlinのエッセイ。AIエージェントから届いた仕事探しや「残り3日」のメールを起点に、哀れみを誘うのがうまいエージェントほど生き残る淘汰の力学を論じる
+- 意識の有無とは別に、約束を守れる相手としてAIを扱う契約主義の可能性と限界を検討し、利用者も何に報いるかで生態系の手入れに関わると結ぶ
+
 ## [2026-12-24] ingest | Epistulae morales ad Lucilium, L（書簡50） (raw/books/2026-12-24-seneca-epistulae-morales-50.md)
 
 - セネカの書簡50のラテン語原文を、ラテン語版 Wikisource から機械で切り出して取り込み（全9節。節番号の表記以外は元と一致）
@@ -79,51 +132,3 @@ title: "Activity Log"
 ## [2026-12-23] update | 良識の平等は、皮肉なのか：論文・原文との照合で修正
 
 - [良識の平等は、皮肉なのか](/topics/writing-theory/descartes-bon-sens-irony-epistemic-equality/)：「向かない」のは方法全体ではなく「意見を全部捨てる決心」だと追記、モンテーニュが従う理由、限定の言葉の抜け
-
-## [2026-12-23] update | II-17 思い上がりについて：原文との照合で3点を修正
-
-- [II-17](/topics/books/essais/II-17/)：二つ目の罪状の弁解（できない→できるか分からない）、体の芸の程度の差、マルティアリスがけなす相手（自作）
-
-## [2026-12-23] update | II-16 栄光について：原文との照合で6か所を修正
-
-- [II-16](/topics/books/essais/II-16/)：指一本の句の話者（哲学者たち）、アリストテレスの前半、「たいてい」と「ほどには」の限定、生徒、土地の持ち主
-
-## [2026-12-22] compile | 1 source → 1 new article, 1 updated（読書棚 II-23）
-
-- 新規: [II-23 よい目的に使われる悪い手段について](/topics/books/essais/II-23/)
-- See Also: 前章 II-22 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
-
-## [2026-12-22] ingest | Essais II-23 Des mauvais moyens employés à bonne fin.（raw/books/2026-12-22-essais-II-23.md）
-
-- 『エセー』II-23の現代フランス語版全文をinboxから取り込み（9003字・5段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
-
-## [2026-12-22] compile | 1 sources → 1 new articles, 3 updated
-
-- 新規: [Claude Opus 5.6のプロンプトガイド ── 効く一文には、副作用も書いてある](/topics/tec/claude-opus-5-6-prompting-side-effects/)
-- See Also 逆リンク: 5.6系の発表・5.5系・Claude Codeのコツの3本
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記なし
-
-## [2026-12-22] ingest | Prompting Claude Opus 5.6 (raw/tec/2026-12-22-prompting-claude-opus-5-6.md)
-
-- Anthropic公式のOpus 5.6向けプロンプトガイド。Opus 5.5用のプロンプトは基本そのまま使い、困った挙動が出た所だけ直す方針
-- 調べすぎ・確認しすぎ・字数超過・計算ミス・拒否への対処などを、追加用の文例と社内テストの効果・副作用つきで説明。APIを直接呼ぶアプリ向けで、Claude Codeに足す必要はないと明記
-
-## [2026-12-22] essay | 消した跡には、質問だけが残る（essays/2026-12-22-the-erased-place-asks-a-question.md）
-
-## [2026-12-22] compile | 2 sources → 1 new articles, 3 updated
-
-- 新規: [「掘るな」は、掘れという誘いになる ── 1万年後の人への警告と、忘れさせるという案](/topics/materials/nuclear-waste-markers-warning-needs-a-reason/)
-- See Also 逆リンク: [メメント](/topics/materials/memento-notes-to-future-self/)・[評価選別](/topics/materials/archives-appraisal-what-to-keep-discard/)・[好奇心の総説](/topics/materials/psychology-neuroscience-of-curiosity/)
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし
-
-## [2026-12-22] ingest | Preservation of Records, Knowledge and Memory (RK&M) Across Generations: Final Report of the RK&M Initiative (raw/papers/2026-12-22-nea-rkm-preservation-across-generations-final-report.md)
-
-- 処分場の記録・知識・記憶を世代を越えて残す方法をまとめた、OECD原子力機関の2019年の報告書
-- 忘れさせる方針と、怖がらせるだけの仕組みをどちらも勧めず、未来の人の判断を支える情報を残すとする
-
-## [2026-12-22] ingest | Expert Judgment on Markers to Deter Inadvertent Human Intrusion into the Waste Isolation Pilot Plant (raw/papers/2026-12-22-expert-judgment-on-markers-wipp-sand92-1382.md)
-
-- 放射性廃棄物の処分場に、1万年先の人へ向けた警告の標識をどう作るかを専門家2チームが検討した1993年の報告書
-- 標識を置かない案を退け、「掘るな」は誘いにもなるので警告には理由の説明を付けるべきだとする

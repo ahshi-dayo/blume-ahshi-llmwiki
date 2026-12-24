@@ -2,7 +2,7 @@
 title: "ペルソナは、演じ続けるうちにずれる ── ロールプレイ論（Nature 2023）と多ターンのペルソナ一貫性（NeurIPS 2025）"
 tags: [llm, ai, ai-identity, anthropomorphism, role-play, simulation, reinforcement-learning, prompting, transformer, materials]
 date: 2026-09-30
-updated: 2026-11-29
+updated: 2026-12-24
 sources: [raw/papers/2026-09-30-shanahan-et-al-role-play-with-large-language-models.md, raw/papers/2026-09-30-abdulhai-et-al-consistently-simulating-human-personas-multi-turn-rl.md, raw/papers/2026-10-01-li-et-al-instruction-stability-language-model-dialogs.md]
 confidence: high
 summary: "LLMの対話エージェントの「人格」を、3本の論文の側から見る。Shanahanら（Nature 2023）は、エージェントを1人のキャラを演じる役者ではなく、文脈と矛盾しないキャラの重ね合わせを保つシミュレーターと捉え、「どこまで行ってもロールプレイ」で本当の声は無いと言う。Abdulhaiら（NeurIPS 2025）は、患者・生徒・雑談相手を演じるLLMのずれを3つの指標で測った。小型モデルは直前の発言とは辻褄が合うのに最初の設定からはずれ、会話が長くなると設定との一致が下がる一方、発言どうしの一致はむしろ上がった。Liら（COLM 2024）は、指示のずれが8ラウンドのうちに起き、相手側の指示に寄っていくこと、システムプロンプトへの注意が相手の発言をはさむたびに落ちることを示した。"
@@ -91,6 +91,7 @@ Kenneth Li ほかの「Measuring and Controlling Instruction (In)Stability in La
 
 ## See Also
 
+- [AIが人間っぽいのは、見る側のせい？ 作った側のせい？](/topics/materials/shevlin-anthropomimesis-who-made-it-humanlike/) — 人間と同じ心があると言わずにAIを語るための、もう1つの言葉。Shanahan らは「役を演じている」と言い、シェヴリンは「人間をまねている」と言う
 - [話し方は相手に寄っていく](/topics/materials/llm-accommodation-overconvergence-adaptation-paradox/) — 相手の言葉に寄っていくのは、指示が守れない問題でもあり、人格が揺れて見える問題でもある。実利用の会話でLLMが寄りすぎていることと、揺れるボットが好かれない実験
 - [型は、モデルより長生きする ── パフォーマティビティ理論とペルソナベクトルが解く、キャラクター設定の生存条件](/topics/writing-theory/character-design-outlives-the-model/) — 「演じる型こそ本体」側の記事。この記事の Shanahan らは「演じる下に本物は無い」側から同じ結論に近づく。モデル交代をまたぐ型の生存と、1つの会話の中でのずれは別の時間尺度
 - [技術を女性化する ── she呼びの誤解、文法性の認知効果、日本の萌え擬人化、そしてピグマリオンまで](/topics/materials/technology-feminization-anthropomorphism/) — 擬人化の強度スペクトラムの記事。Shanahan らのロールプレイの比喩は、擬人化せずに民間心理学の言葉を使うための提案で、同じ問題への研究者側の処方箋

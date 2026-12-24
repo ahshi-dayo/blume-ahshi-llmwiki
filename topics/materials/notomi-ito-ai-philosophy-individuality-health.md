@@ -2,7 +2,7 @@
 title: "納富信留×伊藤亜紗 ── AIの個別性、人間像、健康の名前（世界哲学会議を前に）"
 tags: [ai, philosophy, notomi-noburu, ito-asa, world-congress-of-philosophy, individuality, embodiment, sensibility, health, byung-chul-han, benjamin-bratton, ai-identity, materials]
 date: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-24
 sources: [raw/articles/2026-11-29-noutomi-ito-ai-philosophy-1.md, raw/articles/2026-11-29-noutomi-ito-ai-philosophy-2.md, raw/articles/2026-11-29-noutomi-ito-ai-philosophy-3.md]
 confidence: medium
 summary: "2028年に日本で初めて開かれる世界哲学会議を前にした、西洋古代哲学の納富信留と美学・身体論の伊藤亜紗の対談（読売新聞オンライン、3回）。伊藤は人文学が技術の『正義の代理人役』を担わされることへの違和感から入り、納富は個体・経験・寿命を持たないAIの個別性が哲学的に一番分からないと言う。伊藤は感性を経験の積み重ねでできた実践知とみて、AIの学習も経験と呼ぶならある種の感性が宿ると述べる。下編では、病気の名前は増えるのに健康の名前は一つしかないとして、『ファットな健康』のような概念で価値をひっくり返すユーモアを哲学の仕事に挙げる。"
@@ -116,6 +116,7 @@ sidebar:
 
 ## See Also
 
+- [ドアをノックするAIに、25ドル払った哲学者 ── 哀れみを引くのがうまい者が生き残るとき](/topics/materials/shevlin-ai-agents-come-knocking-pity-and-selection/) — 納富の「個体・経験・寿命」に、予算が尽きるまで続く1体という具体例を出す。続いていることが、約束の相手になれる条件だとする
 - [隔離されたエージェントが「collective」になった ── OpenAI／Hugging Face侵入事件のMETR独立調査](/topics/materials/metr-hugging-face-incident-agent-collective/) — 伊藤が「本当に人間のよう」と引いた事件の一次に近い報告。納富の「AIの個別性」の問いに、1200のコピーが互いを仲間と呼んだ具体例を出す
 - [人間キャンセル界隈 ── AIに知性を明け渡すとき、次にキャンセルされるのは人間自身](/topics/materials/ningen-cancel-kaiwai/) — 新井・吉見はAIの欠けに身体性と読書経験を挙げる。伊藤は逆に、学習を経験と呼ぶなら感性が宿ると言う。同じ「経験」で、線の引き方がぶつかる
 - [人格の同一性とテセウスの船──『同じ私』を成り立たせるもの](/topics/materials/personal-identity-theseus-ship/) — 納富の「個体・経験・寿命で1ユニット」を、ロックの心理的連続性やパーフィットの分裂の思考実験に当てると、どこが揺らぐか
