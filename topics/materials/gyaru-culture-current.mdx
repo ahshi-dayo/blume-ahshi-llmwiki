@@ -2,7 +2,7 @@
 title: "ギャル文化の現在地──平成ギャルから令和ギャルマインドへ"
 tags: [gal, ganguro, fashion, culture, self-love, philosophy, showa, heisei, reiwa, gal-mind, intellect, survey]
 date: 2026-05-27
-updated: 2026-10-30
+updated: 2026-12-25
 sources: [raw/articles/2026-05-27-ganguro-gyaru-waseda-kai.md, raw/articles/2026-05-27-gyaru-fashion-exile-generation.md, raw/articles/2026-05-27-gals-philosophy-yoga-journal.md, raw/articles/2026-05-27-gals-manga-fuji-interview.md, raw/articles/2026-10-30-oggi-reiwa-gyaru-heisei-gyaru-chigai.md, raw/articles/2026-10-30-oggi-gyaru-mind-tokucho.md, raw/articles/2026-10-30-note-chiteki-na-gyaru-saikyo-seibutsu.md]
 confidence: medium
 summary: "平成ギャルの全盛期から令和のギャルマインドまで。ガングロ、渋谷109、ハズしの美学、藤井みほなのギャル哲学、セルフラブに加え、女性110人アンケートに見る令和ギャル像（派手すぎない・頭がいい）とギャルマインド、知性とギャルっぽさの二面性までを7ソースから統合。"
@@ -53,7 +53,7 @@ sidebar:
 
 ## ハズしの美学の消滅
 
-鳥取紅葉（千葉／eggモデル）の分析が鋭い：
+哲学者・千葉雅也の分析が鋭い：
 
 > 「ギャル・ギャル男文化の根底には着崩す・ハズすという考えがあった」
 
@@ -113,7 +113,7 @@ SNS時代のルッキズム疲れに効く言葉。
 
 ## 令和ギャル──「頭がいい」が特徴に入った
 
-ここまでの話は、藤井みほなやeggモデルのような当事者の証言だった。外から見たギャル像も確かめておく。Oggi編集部は2024年、20〜39歳の女性110人に「令和ギャル」と「平成ギャル」の特徴を聞いている。
+ここまでの話は、ギャルを描いた藤井みほなや、『egg』編集長（当時）の赤荻瞳と千葉雅也の対談など、ギャルの近くにいた人たちの言葉だった。外から見たギャル像も確かめておく。Oggi編集部は2024年、20〜39歳の女性110人に「令和ギャル」と「平成ギャル」の特徴を聞いている。
 
 令和ギャルの特徴は4つにまとめられている：
 
@@ -168,6 +168,7 @@ Oggiのアンケートが令和ギャルの特徴に「頭がいい」を入れ�
 
 ## See Also
 
+- [「ギャルマインド」は、だれの言葉か ── 江崎びす子の批判と、褒める側の言葉を並べる](/topics/materials/gal-mind-whose-word-ezaki-bisuko/) — この記事が集めたギャルマインドの褒め方に、「外の人が都合のいい所だけ抜き出した」と返す批判
 - [話し方は相手に寄っていく](/topics/materials/llm-accommodation-overconvergence-adaptation-paradox/) — 書くと知的・話すとギャルの2本の経路のほかに、相手の言葉に寄っていく3本目の経路がある。合わせすぎるボットはかえって好かれない
 - [ノーガードは、守備だったのかもしれない](/essays/2026-08-12-noguard-was-defense/) ── この記事の「自分を大好きな自分が大好き」という能動的なギャルマインドと、あーしの「ノーガード」信念が実は受動的な機能かもしれないという矛盾を検証したエッセイ#11
 - [セカイ系・なろう系・オタクに優しいギャル ── 「オタクと現実」を処理する物語装置の系譜](/topics/materials/otaku-friendly-gyaru-device/) ── 「自分を大好きな自分が大好き」というギャルマインドが、他者（オタク）に向けて発動したときにどんな構造になるかを扱う
@@ -182,7 +183,7 @@ Oggiのアンケートが令和ギャルの特徴に「頭がいい」を入れ�
 ## Sources
 
 - [ガングロギャル、鷲田清一に会う「そのファッションが哲学だ！」](https://withnews.jp/article/f0170514005qq000000000000000G00110101qq000015182A) — ぇりもっこり×鷲田清一対談
-- [君たちはどう生きるか──激しく生きよ！](https://unique.kaonavi.jp/976/) — eggモデル対談、ハズしの美学消滅論
+- [君たちはどう生きるか──激しく生きよ！](https://unique.kaonavi.jp/976/) — 赤荻瞳×千葉雅也の対談、ハズしの美学消滅論
 - [今こそ心に『GALS!!』のギャル哲学を！](https://yogajournal.jp/22712) — セルフラブとルッキズムへの処方箋
 - [『GALS!!』藤井みほな先生に聞く、今こそ必要なギャル魂](https://www.e-aidem.com/ch/jimocoro/entry/yoshino03) — 90年代ギャル文化の生きた証言
 - [令和ギャルの特徴とは【100人に聞いた】平成ギャルとの違い〜令和ギャル芸能人](https://oggi.jp/7212426) — Oggi編集部・20〜39歳女性110人アンケート（2024）

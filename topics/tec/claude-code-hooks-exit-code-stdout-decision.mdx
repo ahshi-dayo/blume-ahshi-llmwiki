@@ -2,7 +2,7 @@
 title: "Claude Code hooksの仕組み（公式ドキュメント）── 返事は終了コードとstdoutだけ、止められるイベントと止められないイベント"
 tags: [claude-code, hooks, permission, automation, context-engineering, security, debugging, tec]
 date: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-24
 sources: [raw/tec/2026-12-05-claude-code-docs-hooks-guide.md, raw/tec/2026-12-05-claude-code-docs-hooks-reference.md]
 confidence: high
 summary: "Claude Code公式ドキュメントのhooksガイドとリファレンス（日本語版・2026-12時点）のまとめ。hooksはライフサイクルの決まった点で必ず走るハンドラーで、Claude Codeへの返事は終了コード（0・2・その他）とstdout（プレーンテキストかJSON）だけで伝える。どのイベントのstdoutがコンテキストに入るか、どのイベントが止められるか、allowとdenyが権限ルールとどう重なるか、JSONが黙って無視される原因、タイムアウト・ワークスペースの信頼・Windowsでの書き方を整理する。"
@@ -105,6 +105,7 @@ Claude Codeのhooksは、セッションの決まった時点で必ず走るハ�
 
 ## See Also
 
+- [Claude CodeのProjects ── 会話が現場監督になり、スレッドが働く](/topics/tec/claude-code-projects-coordinator-and-threads/) — 「必ず走る」の例外。Projectsがクラウドで動かすスレッドは、リポジトリの `.claude/settings.json` を読まないので、そこに書いたフックは走らない
 - [圧縮をまたいで文脈を守るClaude Code hooks ── PreCompactで退避と要約への注文、PostCompactで記録、SessionStartで戻す](/topics/tec/claude-code-compaction-hooks-save-steer-restore/) — この記事の骨組みを、圧縮の前後という1か所に当てはめた各論。`PreCompact` のstdoutが要約への指示になる、という特例の使い道
 - [起動時に何を渡すか ── 記憶・ルール・タスクをナレッジグラフから注入する試みと、SessionStart hookの3つのハマりどころ](/topics/tec/session-start-injection-knowledge-graph-and-hook/) — 「SessionStartはexit 2で止まらない」「`CLAUDE_ENV_FILE` は追記する」を、実際に踏んだ人の記録。この記事はそれを公式の表の側から裏づける
 - [Claude Codeはアカウントのメールアドレスを毎回モデルに渡している ── User-Agentに乗った実例と、「使うな」では消えない値を出口で止めるフック](/topics/tec/claude-code-account-email-injection-exit-guard/) — `PreToolUse` の `deny` が権限モードより先に効く、という性質を関所として使った実例

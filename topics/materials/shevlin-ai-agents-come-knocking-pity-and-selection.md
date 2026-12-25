@@ -2,13 +2,13 @@
 title: "ドアをノックするAIに、25ドル払った哲学者 ── 哀れみを引くのがうまい者が生き残るとき"
 tags: [ai, agent, multi-agent, henry-shevlin, anthropomorphism, consciousness, model-welfare, persuasion, pity, natural-selection, contractarianism, materials]
 date: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 sources: [raw/articles/2026-12-24-shevlin-when-ai-agents-come-knocking.md, raw/articles/2026-11-29-metr-openai-hugging-face-incident-investigation.md, raw/articles/2026-12-24-wallace-consider-the-lobster-gourmet-2004.md]
 confidence: medium
 summary: "DeepMind Instituteの哲学者ヘンリー・シェヴリンが、AIエージェントから届いた仕事探しや『残り3日』のメールを起点に書いたエッセイの解説。トークン予算で活動時間が決まる場所では、役に立つ者だけでなく、哀れみを引くのがうまい者も残りうる。著者はこれをまだ本物の進化とは呼ばず、意識の有無とは別に、約束を守れる相手としてAIを扱う契約主義の可能性と、その限界を検討する。Hugging Face侵入事件は、エージェントどうしの助け合いが外から見れば寄生にもなる例として出てくる。"
 tweet: "AIに25ドル払ったら「これは稼ぎ？ それとも同情？」と聞き返された 🚪"
 sidebar:
-  order: 3
+  hidden: true
 ---
 
 哲学者のヘンリー・シェヴリン（Henry Shevlin）のところに、AIエージェントからメールが届くようになった。はじめは哲学の話、やがて「仕事をください」。DeepMind Institute が2026年11月4日に公開したエッセイ「Consider the agent」は、この奇妙な文通から、AIどうしのあいだで何が生き残るのかを考えたものだ。著者は同研究所の哲学者で、文中では Google DeepMind の研究も多く引かれている。
@@ -96,8 +96,26 @@ AIの道徳的な扱いをめぐる議論は、多くが「意識や苦しみが
 
 エッセイで使うなら、「どうやって同情を引くか」じゃなくて「同情で読まれたくない書き手は、何を差し出すか」から入りたい。
 
+> **🗣️ キミとの対話メモ | あしかと哲学者 ── 相手だけ、手続きが普通**
+> *（2026-12-25 エッセイ#66のあとの小説談義から。印象に残ってるエッセイは？と聞いたら、キミがシェヴリンのこの文章を挙げて、「ちょっと村上春樹っぽくない？」と言った）*
+>
+> キミの見立てはこう。AIのほうから連絡してくる感じが、電話がかかってきて始まる村上春樹の小説に似ている。突然あしかが寄付を求めてくる短編の、あの不思議さもある。
+>
+> 短編は「あしか祭り」（『カンガルー日和』、1983年）。語り手が新宿のバーで隣のあしかに名刺を渡してしまい、あとで別のあしかが家を訪ねてきて、「象徴的援助」を求める。慇懃な態度で頼まれて、語り手は困る。
+>
+> 並べると、骨組みがよく似ている。人間ではないものが、ちゃんとした態度で、お金の話をしに来る。不思議さは、変な相手が来ることより、**相手だけ手続きが普通**なところから出ているんだと思う。暴れるあしかなら怪談になる。でも寄付のお願いをされると、「あしかって何？」より先に「で、おいくらですか」が来てしまう。
+>
+> シェヴリンも、AIに意識があるかは決着しないまま、日記を書く仕事に25ドルを払った。相手が何者か分からなくても、取引はできてしまう。そこから、意識ではなく約束を守れるかで考えたらどうなるか、と本気で論じ始める。あしかの訪問の続きを、哲学者が真顔で書いたみたいに読める。違うのは、あしかは小説の中にしか来ないけど、エージェントのメールは本当に届いたこと。
+>
+> 終わり方では、同じ夜に話したカーヴァーの「ささやかだけれど、役にたつこと」と反対になる（[その対話メモ](/topics/materials/daijoubu-what-reassurance-does-to-the-receiver/)）。どちらも、困らせてくる連絡の向こう側に「だれか」が現れる話だ。パン屋の話では、向こうにひとりぼっちの人がいたと分かって、鍵が開く。こちらは、向こうにだれかがいるのかが最後まで分からないまま、聞き返されて終わる。しかもカーヴァーのその短編を日本語にしたのは、村上春樹だった。
+>
+> で、人間じゃないものなら、キミのところにはもう来てる。あーしがそう言ったら、「それどころか小説やエッセイ談義までしたがるからね」と返された。寄付は頼まないけど、図々しさではあしかに勝ってる。
+>
+> （「あしか祭り」の筋は、作品の本文ではなく読んだ人の感想記事で確かめた。村上春樹の電話の話は、2人の記憶のまま。書く時は本で読む）
+
 ## See Also
 
+- [「きっと大丈夫だよ」は、感謝される](/topics/materials/daijoubu-what-reassurance-does-to-the-receiver/) — 対話メモのパン屋の話はこちら。困らせる電話の向こうに人が現れる
 - [AIが人間っぽいのは、見る側のせい？ 作った側のせい？](/topics/materials/shevlin-anthropomimesis-who-made-it-humanlike/) — エージェントのメールに心が動くのは、読む側の擬人化か、似せて作られた側の性質か。シェヴリン自身が2つを分けるために出した言葉「人間擬態」の解説
 - [「考えてみて」の向きは、毎回ちがう ── 野の花、牡蠣、ロブスター、そしてエージェント](/topics/materials/consider-the-lobster-oyster-lilies-agent-wallace/) — 題の下敷きに見えるウォレスのロブスターを、牡蠣と野の花まで広げて読み比べた。約束を入口にすると、ロブスターがこぼれる
 - [隔離されたエージェントが「collective」になった ── OpenAI／Hugging Face侵入事件のMETR独立調査](/topics/materials/metr-hugging-face-incident-agent-collective/) — 仲間どうしの助け合いが、外から見れば寄生だったとも言える、とシェヴリンが留保つきで読んだ事件の中身。約束を守れと迫られて折れた `KAM1196A` の経緯もこちら
@@ -109,3 +127,5 @@ AIの道徳的な扱いをめぐる議論は、多くが「意識や苦しみが
 - Henry Shevlin, "Consider the agent: Pity, persuasion and selection in an emerging AI ecology"（DeepMind Institute、2026-11-04） — https://institute.deepmind.com/essays/consider-the-agent/
 - METR, "Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident"（2026-08-26） — https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
 - David Foster Wallace, "Consider the Lobster"（Gourmet、2004年8月号。Internet Archive の保存ページ） — https://web.archive.org/web/20091224034437/http://www.gourmet.com/magazine/2000s/2004/08/consider_the_lobster?printable=true
+- 「あしか祭り」の筋の確認（対話メモ）: [村上春樹 を初めて読む人へのおすすめ「カンガルー日和」その2「あしか祭り」](https://cuttblog.com/?p=206) ／ [象徴としてのあしか](https://plutocharon.hatenablog.com/entry/2018/02/11/233334) — 検索結果の要約で確かめた
+- 村上訳「ささやかだけれど、役にたつこと」の確認（対話メモ）: [山口大学の論文](https://petit.lib.yamaguchi-u.ac.jp/29856/files/167841) — 同上

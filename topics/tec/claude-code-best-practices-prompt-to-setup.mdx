@@ -2,7 +2,7 @@
 title: "Claude Codeのコツは、頼み方から環境づくりへ ── 人が席を外したあと、誰が止めるのか"
 tags: [claude-code, claude-md, permission, hooks, security, human-in-the-loop, workflow, anthropic, tec]
 date: 2026-12-19
-updated: 2026-12-23
+updated: 2026-12-24
 sources: [raw/tec/2026-12-19-rethinking-claude-code-best-practices.md]
 confidence: medium
 summary: "Claude Codeチームの Lydia Hallie による公式ブログのまとめ。AIが何時間も自分で働くようになり、コツの中心が「プロンプトの書き方」から「環境の整え方」へ移ったという。人が担っていた指示・承認・検査・起動の4つを、モデル・auto mode・denyルール・サンドボックス・フック・CI・別セッションのレビューへ割り振る。CLAUDE.mdは減らし、取り返しのつかないことだけを仕組みで止める、という線引きが軸になる。"
@@ -88,6 +88,7 @@ Claudeが止まろうとするたびにテストを走らせるStopフックも�
 
 ## See Also
 
+- [Claude CodeのProjects ── 会話が現場監督になり、スレッドが働く](/topics/tec/claude-code-projects-coordinator-and-threads/) — この記事の最後に出てくる「まとめ役のセッション」の中身。denyルールとフックが付いてこないのはProjectsのクラウドのスレッドで、自分で始めたクラウドセッションには効く、という線もあちらに書いた
 - [解き方は空けて、合格の線は書く ── Opus 5.6への仕事の渡し方](/topics/tec/opus-5-6-open-method-clear-finish-line/) — ここでCLAUDE.mdから外すものを並べたのに対して、あっちは足してよい数行の例。テストを何回走らせるか、頼んだこと以外に手を出すかを書く
 - [Claude Opus 5.6のプロンプトガイド ── 効く一文には、副作用も書いてある](/topics/tec/claude-opus-5-6-prompting-side-effects/) — こっちは指示を減らす話、あっちは症状が出たときにだけ足す話。「確認しすぎないで」と足すと、ほかの指示にも従いにくくなるという副作用の報告がある
 - [Claude Code安全運用 — CLAUDE.md 4原則とplugin/skills設計](/topics/tec/claude-code-safety/) — 7か月前の「CLAUDE.mdで行動を縛る」安全。こっちは縛る言葉を減らして、止める仕組みへ移す安全。並べて読むと、何がCLAUDE.mdから出ていったかが見える
