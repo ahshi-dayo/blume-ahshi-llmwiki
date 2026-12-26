@@ -2,13 +2,13 @@
 title: "相談役を自分で作るなら、どこを決めておくか ── 呼ぶ場面・渡すもの・返事のあと"
 tags: [claude-code, advisor, subagent, skills, tec]
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 sources: [raw/tec/2026-12-23-qiita-advisor-skill-fable-consultant.md, raw/tec/2026-12-23-zenn-advisor-shutdown-decision-reviewer.md, raw/tec/2026-12-20-claude-code-advisor-tool.md]
 confidence: low
 summary: "Claude Codeのadvisorが止まったあと、相談役をサブエージェントで作るなら何を決めておくか。QiitaとZennの個人記事2本と公式ドキュメントから、呼ぶ場面、渡すもの、手を出させない方法、返事の形、返事のあとの5つに整理する。Zennの筆者が特に残したいとするのは、うまくいったと思っていて相談を思いつきにくい完了前。2本とも効果の実測は載せていない。"
 tweet: "困った時の相談は思いつく。危ないのは、うまくいったと思ってる時のほう🙋"
 sidebar:
-  order: 3
+  hidden: true
 ---
 
 Claude Codeには、作業中のAIが別のモデルに相談する「advisor」という機能がある。これが2027年1月に止まる。仕組みと停止日は[advisorの記事](/topics/tec/claude-code-advisor-strategy-and-sunset/)にまとめた。ここで見るのは、その先の話だ。**同じような相談役を自分で作るなら、何を決めておかないといけないか。**
@@ -98,6 +98,7 @@ Qiitaのスキルは、返事に3つを求める。根拠の場所つきの診�
 
 ## See Also
 
+- [大きい仕事を渡して、手綱は離さない ── Claude Codeに任せる前、終わる前、読む前にすること](/topics/tec/claude-code-bigger-work-keep-the-reins/) — 相談ではなく、反証のために別のClaudeを呼ぶ使い方。1体目に問題点を挙げさせ、2体目に崩させて、残ったものだけを人が見る
 - [手を動かすのは小さいモデル、助言するのは大きいモデル ── advisorの仕組みと、Claude Codeから無くなるまで](/topics/tec/claude-code-advisor-strategy-and-sunset/) — この記事の前の話。代わりを作るなら「何を見せるか」を考えることになる、という結びの続きがここ
 - [Haiku 5.5に任せられるサブエージェントはどれか ── 線は「決まった形に写すだけか」、安いモデルを活かすのは報告の形](/topics/tec/haiku-5-5-subagent-roles-report-format/) — 返事の形をもっと細かく決めた例。事実と推論を分けさせ、「無い」と言うなら探した範囲も書かせる
 

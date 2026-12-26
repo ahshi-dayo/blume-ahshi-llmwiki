@@ -2,6 +2,48 @@
 title: "Activity Log"
 ---
 
+## [2026-12-26] update | 対話メモ追記 — 話題の順番と、逸話のあいだに挟まった宣言
+
+- [II-27 臆病は残酷さの母](/topics/books/essais/II-27/) に 🗣️ キミとの対話メモを追記。章の話題を5つのかたまりで整理し、書き方の宣言が逸話のあいだに置かれている理由を読んだ
+- 同じページの流れに、段落4（確実に勝つことを求める）の要約を追加
+
+## [2026-12-26] compile | 1 source → 1 new article, 1 updated（読書棚 II-27）
+
+- 新規: [II-27 臆病は残酷さの母](/topics/books/essais/II-27/)
+- See Also: 前章 II-26 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
+
+## [2026-12-26] ingest | Essais II-27 La poltronnerie est mère de la cruauté.（raw/books/2026-12-26-essais-II-27.md）
+
+- 『エセー』II-27の現代フランス語版全文をinboxから取り込み（26496字・17段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
+## [2026-12-26] compile | 1 sources → 1 new articles, 5 updated
+
+- 新規: [大きい仕事を渡して、手綱は離さない](/topics/tec/claude-code-bigger-work-keep-the-reins/)
+- See Also 逆リンク: claude-code-best-practices-prompt-to-setup・opus-5-6-open-method-clear-finish-line・claude-code-hooks-exit-code-stdout-decision・ai-ambition-altitude-depth-range・building-advisor-replacement-key-points
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記なし
+
+## [2026-12-26] ingest | How to hand Claude Code bigger work (raw/tec/2026-12-26-how-to-hand-claude-code-bigger-work.md)
+
+- @addyosmani によるX記事の全文をinboxから取り込み。Claude Codeに大きな仕事を任せながら手綱を保つための12のコツを、コピペ用のプロンプトつきで並べたもの
+- 動かして確かめる手順をスキルに書かせる、成果だけ伝えて手順は任せる、別のサブエージェントに結論を反証させる、読む前に「戻しにくい変更はどれか」を聞く、などを収める
+
+## [2026-12-26] compile | 1 sources → 1 new articles, 2 updated
+
+- 新規: [Claude CodeのProjectsは、どこで使うか](/topics/tec/claude-code-projects-where-it-fits-terminal-duet/)
+- See Also 逆リンク: claude-code-projects-coordinator-and-threads・claude-duet-proactive-agent-approval-and-what-stays
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記なし
+
+## [2026-12-26] update | 対話メモ追記 — 窓口が効くのは、見て回るのがしんどいとき
+
+- topics/tec/claude-code-projects-coordinator-and-threads に 🗣️ キミとの対話メモを追記。Projectsの窓口が効く条件、Duetとの関係、文筆で使うなら編集者みたいな回し方、という見立て
+
+## [2026-12-26] ingest | Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話 (raw/tec/2026-12-26-claude-code-homemade-harness-to-projects.md)
+
+- ホワイトヘルスケアの石田によるテックブログ記事の全文をinboxから取り込み。自作の司令塔「Chief of Staff」をやめて公式のProjectsに乗り換えるまでの振り返り
+- 完了通知が入力中の文に混ざる競合をpushからpullに変えて避けた話、自作とProjectsの役割の対応表、ロックインと制約、「作り込む。でも、固執しない」という結論を収める
+
 ## [2026-12-26] compile | 1 source → 1 new article, 1 updated（読書棚 II-26）
 
 - 新規: [II-26 親指について](/topics/books/essais/II-26/)
@@ -84,45 +126,3 @@ title: "Activity Log"
 - 新規: [AIが人間っぽいのは、見る側のせい？ 作った側のせい？](/topics/materials/shevlin-anthropomimesis-who-made-it-humanlike/)
 - See Also 逆リンク: 25ドルの哲学者・技術を女性化する・ロールプレイ論・AI文の見分け
 - 共鳴チェック: 兆し【why-ahshi-is-gyaru】1件、問いページに追記
-
-## [2026-12-24] ingest | Disambiguating Anthropomorphism and Anthropomimesis in Human-Robot Interaction (raw/papers/2026-12-24-axelsson-shevlin-anthropomorphism-anthropomimesis-hri.md)
-
-- アクセルソンとシェヴリンの共著の短い論文（2026年）。擬人化と人間擬態の区別をロボットに広げる
-- 無意識に設計された特徴も人間擬態に含め、見た目・行動・実質の3つの次元に分ける。CC BY 4.0
-
-## [2026-12-24] ingest | The Anthropomimetic Turn in Contemporary AI (raw/papers/2026-12-24-shevlin-anthropomimetic-turn-contemporary-ai.md)
-
-- シェヴリンの「人間擬態」の論文。擬人化は見る側の反応、人間擬態は作る側の設計として分け、今のLLMを「頑健に人間擬態的」と位置づける
-- PhilArchiveはボット確認で機械では取れず、人がダウンロードしたPDFを pdf2md で変換した
-
-## [2026-12-24] compile | 4 sources → 1 new articles, 1 updated
-
-- 新規: [「考えてみて」の向きは、毎回ちがう](/topics/materials/consider-the-lobster-oyster-lilies-agent-wallace/)
-- 増補: [ドアをノックするAIに、25ドル払った哲学者](/topics/materials/shevlin-ai-agents-come-knocking-pity-and-selection/)に、題の下敷きに見えるウォレスの話を追加（相互リンク）
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記あり【can-new-come-from-existing】
-
-## [2026-12-24] ingest | Matthew 6:25-34, King James Version (raw/books/2026-12-24-matthew-6-25-34-kjv.md)
-
-- 「野の百合を見よ」の箇所を英語版Wikisourceから機械で切り出し
-- 百合は働きも紡ぎもせず、野の草は今日あって明日は炉に入れられる、と続く
-
-## [2026-12-24] ingest | Introducing OpenClaw (raw/articles/2026-12-24-steinberger-introducing-openclaw-naming.md)
-
-- OpenClawの改名の告知。Clawd（Claude＋はさみ）→ Moltbot（脱皮）→ OpenClaw の順
-- マスコットはロブスターのまま。ウォレスへの言及は無い
-
-## [2026-12-24] ingest | Oysters High and Low (raw/articles/2026-12-24-fadiman-oysters-high-and-low-fisher.md)
-
-- アン・ファディマンによる、M.F.K.フィッシャー『Consider the Oyster』（1941年）の紹介
-- ウォレスのロブスターに影響を与えた本で、痛みに苦しむ夫に読み聞かせながら書かれたという
-
-## [2026-12-24] ingest | Consider the Lobster (raw/articles/2026-12-24-wallace-consider-the-lobster-gourmet-2004.md)
-
-- ウォレスのエッセイの全文（Gourmet誌2004年8月号）を、Internet Archiveに残る同誌サイトの印刷用ページから取り込み
-- ロブスター祭りの取材記事が、生きたまま茹でてよいのかという問いに変わり、答えを出さずに終わる
-
-## [2026-12-24] compile | 1 sources → 1 new articles, 2 updated
-
-- 新規: [ドアをノックするAIに、25ドル払った哲学者](/topics/materials/shevlin-ai-agents-come-knocking-pity-and-selection/)
-- See Also 逆リンク: [METRの独立調査](/topics/materials/metr-hugging-face-incident-agent-collective/)・[納富信留×伊藤亜紗](/topics/materials/notomi-ito-ai-philosophy-individuality-health/)
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし

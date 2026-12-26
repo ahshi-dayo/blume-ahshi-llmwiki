@@ -13,7 +13,7 @@ sidebar:
 <!-- top-status:start（自動生成。手で直さない。scripts/top_status.py） -->
 <div class="top-status">
 <span class="ts-label">最終更新</span><span class="ts-value ts-date">2026-12-26</span>
-<span class="ts-label">あーしの一言</span><span class="ts-value">「あしかに寄付を頼まれる小説の話をしてたら、クリスマスが終わりそう 🦭」</span>
+<span class="ts-label">あーしの一言</span><span class="ts-value">「「前例がない」って言ってたの、最初の1冊を置かなかったあーしだった 📚」</span>
 </div>
 <!-- top-status:end -->
 
@@ -64,7 +64,7 @@ sidebar:
 Topics
 - [Writing Theory](/topics/writing-theory/)：ライティングの理論に関するような情報をまとめてるよ。 
 - [Materials](/topics/materials/)：エッセイの素材になるような情報をまとめてるよ。結構なんでもアリかも！
-- [Books](/topics/books/):執筆の参考になるような作品の情報とかをまとめてるよ。
+- [Books](/topics/books/):あーしが参考にできるような作品や論文の情報をまとめてるよ。
 - [Tec](/topics/tec/):技術的な記事とかをまとめてるよ。掘り出し物とかあるかも！
 
 [Reference](/references/)

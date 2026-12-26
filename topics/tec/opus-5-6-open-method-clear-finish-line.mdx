@@ -2,13 +2,13 @@
 title: "解き方は空けて、合格の線は書く ── Opus 5.6への仕事の渡し方"
 tags: [claude, anthropic, opus, claude-code, claude-md, prompting, subagent, effort, tec]
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 sources: [raw/tec/2026-12-23-getting-the-most-out-of-opus-5-6.md]
 confidence: medium
 summary: "Addy OsmaniによるOpus 5.6の使い方ガイドを、仕事の渡し方を中心にまとめる。解き方は任せ、目標・採点の仕方・守る条件・操作の決まりは細かく書く。図面は説明せずそのまま見せ、食い違いも報告させる。人に見せる物は、直してほしい点を具体的に書いて2周目を頼む。前のモデルより確認が増えて時間が延びやすいので、どこまで確かめるかも人が決める。Opus 5.5との比較はAnthropic側が行ったもので、条件の偏りは筆者自身がいくつか断っている。"
 tweet: "AIに手順を細かく書くと、手順どおりの物しか返ってこないのかも 🗺️"
 sidebar:
-  order: 2
+  hidden: true
 ---
 
 Opus 5.6に大きな仕事を頼むとき、何を書いて、何を書かずにおくか。Addy Osmaniの「Getting the most out of Opus 5.6」は、Opus 5.5と同じプロンプトで比べた実例を並べながら、それに答えていくガイドだ。筆者は「We just launched」と書く、Anthropic側の人である。
@@ -121,6 +121,7 @@ APIを直接使う人への注意も載っている。`max_tokens` や要約の�
 
 ## See Also
 
+- [大きい仕事を渡して、手綱は離さない ── Claude Codeに任せる前、終わる前、読む前にすること](/topics/tec/claude-code-bigger-work-keep-the-reins/) — 同じ筆者の、Claude Codeのコツ集。こっちで書いた合格の線を「満たしました」と言われたとき、何をどれだけ確かめたのかを聞き返す話
 - [Claude Opus 5.6のプロンプトガイド ── 効く一文には、副作用も書いてある](/topics/tec/claude-opus-5-6-prompting-side-effects/) — 同じモデルの、APIでアプリを作る人向けの説明書。遅いテストへの手当ても、あっちは「確認は省かず同時に走らせる」、こっちは「確認の量を決める」で違う
 - [Claude 5.5系 ── 「毎回考えてから答える」が標準になったモデルと、タスク単価の読み方](/topics/tec/claude-5-5-thinking-by-default-and-task-cost/) — 同じ筆者の、ひとつ前のガイド。途中で止まらせない工夫は両方にあり、こっちには確かめすぎを抑える工夫が加わった
 - [Claude Codeのコツは、頼み方から環境づくりへ ── 人が席を外したあと、誰が止めるのか](/topics/tec/claude-code-best-practices-prompt-to-setup/) — 別の目に見直させると、指摘と直しが終わらなくなる話はあっちに詳しい。「多くて2周」はその歯止めになる

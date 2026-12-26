@@ -2,7 +2,7 @@
 title: "Claude Duet ── 頼む前に動くエージェントと、承認カード・常設ルール・切っても残るもの"
 tags: [claude, anthropic, claude-duet, agent, human-in-the-loop, prompt-injection, safety, tec]
 date: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-26
 sources: [raw/tec/2026-12-16-claude-duet-get-started.md]
 confidence: medium
 summary: "Anthropicのヘルプ記事「Get started with Claude Duet」のまとめ。Duetは人にメッセージを送るように頼めるアプリで、クラウド上の専用コンピュータで接続アプリを使って動き、朝のブリーフや数時間ごとのチェックで頼む前から仕事を進める。重要な操作の前には承認カードを出し、常設ルールで任せる範囲を広げられる。アプリの接続を切っても、読み終えた情報は会話・タスク・記憶に残る。ブラウザを返すと、送信していない入力までClaudeに見える。記事の安全の記述はほとんどが「〜するよう設計されている」という言い方で、防御は完全ではないと本文で認めている。"
@@ -98,6 +98,7 @@ Duetはメールやウェブページのような他人の書いた物を読む�
 
 ## See Also
 
+- [Claude CodeのProjectsは、どこで使うか ── 自作の司令塔をやめた人の記録と、ターミナル・Duetとの分かれ目](/topics/tec/claude-code-projects-where-it-fits-terminal-duet/) — Duetに頼めばプロジェクトにも書き込める。人の1日を見る窓口と、1つの仕事を見る窓口の分かれ目を並べた
 - [エージェントの記憶は「寝てる間」に整える ── Anthropicの記憶4層とdreaming実験、記憶は未来への予測だという見方](/topics/tec/anthropic-agent-memory-components-dreaming/) — あっちのコラムは、相手の人を軸にした記憶が役立つアシスタントの例としてDuetの名を挙げている。こっちを読むと、その記憶が接続を切っても、Duetのデータを消しても残る側にあることが分かる。どう育てるかの話と、どこまで消せるかの話が、同じ記憶の表と裏になる
 - [AI駆動開発で「考える」はどこへ行ったか ── 「決める」が「承認する」に変わると、覚えていられない](/topics/materials/ai-driven-dev-decide-vs-approve/) — あっちは、承認するだけの人は決めたことを覚えていないと言う。Duetの常設ルールは、承認の回数そのものを減らす答えで、そのぶん最初にルールを決めた1回の重さが増える
 - [Claude Codeはアカウントのメールアドレスを毎回モデルに渡している ── User-Agentに乗った実例と、「使うな」では消えない値を出口で止めるフック](/topics/tec/claude-code-account-email-injection-exit-guard/) — 「使うな」と言っても、モデルの手元にある値は漏れうるとあっちは言う。Duetのブラウザの節は、送信していない入力やクッキーも、手元に渡った時点で使える物になると書いていて、同じ穴を製品の側から認めている
