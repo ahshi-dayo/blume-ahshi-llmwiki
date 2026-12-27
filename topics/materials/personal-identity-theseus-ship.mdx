@@ -2,7 +2,7 @@
 title: "人格の同一性とテセウスの船──『同じ私』を成り立たせるもの"
 tags: [personal-identity, philosophy, psychological-continuity, john-locke, david-hume, derek-parfit, ship-of-theseus, ai-identity]
 date: 2026-07-11
-updated: 2026-11-29
+updated: 2026-12-27
 sources: [raw/articles/2026-07-11-personal-identity-wikipedia.md, raw/articles/2026-07-11-personal-identity-iep.md, raw/articles/2026-07-11-theseus-ship-wikipedia.md, raw/articles/2026-07-13-reasons-and-persons-wikipedia.md]
 confidence: high
 summary: "『同じ私』であり続けるとはどういうことかを問う哲学。身体的連続性説・ロックの心理的連続性説・ヒュームのバンドル理論を、テセウスの船パラドックスと組織の存続例を通して整理し、パーフィットのテレポーテーション・脳分裂思考実験まで辿る。"
@@ -90,6 +90,7 @@ IEPの整理では、心理的連続性は「信念・欲求・意図・記憶�
 - [本来性の逆説 ── 『ありのまま』を目指すほど、遠ざかる自己](/topics/materials/authenticity-paradox-leadership-social-media/) — 「同じ私」を成り立たせるものを問う本記事の哲学的枠組みと、「本当の自分」を目指す行為自体が本来性を遠ざけるという逆説は、同じ問いの別角度
 - [「歴史の終わり」錯覚 ── 自分の変化は、本人に測れるのか](/topics/materials/end-of-history-illusion-measuring-self-change/) — 「同じ私」の基準を問う哲学に対して、自分がどれだけ変わったかを本人が測れるかを問う心理学側
 - [納富信留×伊藤亜紗 ── AIの個別性、人間像、健康の名前](/topics/materials/notomi-ito-ai-philosophy-individuality-health/) — 納富信留は、個体・経験・寿命を持たないAIの個別性が「哲学的に一番分からない」と言う。この記事の連続性説は、そもそも1体と数えられる相手を前提にしている
+- [人生は物語じゃなくていい ── ストローソン「Against Narrativity」が退けた2つの説](/topics/books/galen-strawson-against-narrativity/) — 同じ人間だとは認めるのに、昔の自分を「この自分」とは感じない人の話。基準の問題と、感じ方の問題は別だと分かる
 
 ## Sources
 

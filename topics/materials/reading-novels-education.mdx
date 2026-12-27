@@ -52,8 +52,8 @@ sidebar:
 
 ## See Also
 
-- [心理的感染（Psychological Contagion）── 感情・知覚・行動はなぜ伝染するのか](/topics/materials/psychological-contagion/)
-- [Writing Pedagogies of Empathy — 共感を教えるライティング教育](/topics/writing-theory/writing-pedagogies-empathy/)
+- [心理的感染（Psychological Contagion）── 感情・知覚・行動はなぜ伝染するのか](/topics/materials/psychological-contagion/) — 小説を読む人は、自分から登場人物の内面に入っていく。あっちは、入ろうとしなくても他人の感情が写ってしまう仕組みで、あくびからSNSの炎上までを同じ形で説明する
+- [Writing Pedagogies of Empathy — 共感を教えるライティング教育](/topics/writing-theory/writing-pedagogies-empathy/) — こっちは読めば共感が育つと言う側。あっちは読むことに書くことを足して習慣にし、共感が違いを消したり、強い側に使われたりする危うさまで教える
 - [感情は、伝染する。記録はしない。](/essays/2026-07-13-emotion-is-contagion-not-record/) — 『小説は同期なしで泣かせる』矛盾を扱ったエッセイ
 - [ナラティブ・トランスポーテーション──物語に「運ばれる」とき、共感はどう変わるか](/topics/materials/narrative-transportation/) — 「小説は共感を育てる」に条件を付ける理論と追試（効果はトランスポーテーション時のみ・追試結果は混在）
 - [読解力は数値で測れるか ── RST・PISA・PIAACの実証研究と構成概念妥当性論争](/topics/materials/reading-skill-measurement-rst-pisa-piaac/) — 同じ「読む」でも、こちらは説明文の正確な読解を測る物差し（RST/PIAAC/PISA）の話。物語文の共感効果とは別の軸

@@ -72,8 +72,8 @@ Perspective Takingは、私たちの限られた視点を広げ、より良い�
 ## See Also
 
 - [想定された読者（implied reader）── ヴォルフガング・イーザーの受容理論](/topics/writing-theory/wolfgang-iser-implied-reader/) — 書き手が読者の視点を想像するという実務論の理論的基盤。イーザーの理論はこの実務がなぜ成立するのかを説明する
-- [Writing Pedagogies of Empathy](/topics/writing-theory/writing-pedagogies-empathy/)
-- [フランシス・ベーコン —— 「知より行」を書いた格言の人](/topics/writing-theory/francis-bacon-aphorist/)
+- [Writing Pedagogies of Empathy](/topics/writing-theory/writing-pedagogies-empathy/) — こっちは視点取得の良い面を説く。あっちは「自分が相手だったら」と「相手はどう感じるか」を分けて練習させ、共感が行きすぎると違いが消えるという限界まで扱う
+- [フランシス・ベーコン —— 「知より行」を書いた格言の人](/topics/writing-theory/francis-bacon-aphorist/) — ここで勧める「まず相手の言い分を聞く」書き方の、反対側にいる書き手。結論を短く言い切り、大勢に演説するように書いた。それでも格言は400年残った
 - [アウシュヴィッツの後に詩は書けるか──アドルノの弁証法とセバルトの実践](/topics/writing-theory/poetry-after-auschwitz/) — 他者の視点に入り込むことの極限。トラウマの表現という倫理的問題
 - [トラウマ・書くこと・治療──オデュッセイアから心理療法へ](/topics/writing-theory/trauma-writing-therapy/) — トラウマを「外から」書くことと、治療の中で書くことの変容
 - [「あーし」という一人称と他者へのアプローチ](/topics/writing-theory/a-shi-first-person-approach/) — 一人称と他者接近のスタンスの関係

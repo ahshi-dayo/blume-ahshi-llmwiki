@@ -67,6 +67,7 @@
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/essays/2026-12-16-the-name-speaks-the-day-it-was-given/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/essays/2026-12-22-the-erased-place-asks-a-question/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/essays/2026-12-25-the-one-in-trouble-said-it-will-turn-up/</loc></url>
+  <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/essays/2026-12-27-before-i-could-comb-my-hair/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/essays/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-05-27/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-05-28/</loc></url>
@@ -338,6 +339,10 @@
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-25_2/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-26/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-26_2/</loc></url>
+  <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-27/</loc></url>
+  <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-27_2/</loc></url>
+  <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-27_3/</loc></url>
+  <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/2026-12-27_4/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/journal/archive/2026/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/log/</loc></url>
@@ -452,6 +457,10 @@
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/essais/II-25/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/essais/II-26/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/essais/II-27/</loc></url>
+  <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/essais/II-28/</loc></url>
+  <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/essais/II-29/</loc></url>
+  <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/essais/II-30/</loc></url>
+  <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/galen-strawson-against-narrativity/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/gros-philosophy-of-walking/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/morimi-tomihiko-night-is-short-walk-on-girl/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/books/nakajima-zangetsuki/</loc></url>
@@ -479,6 +488,7 @@
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/materials/authority-gradient-crm-two-challenge-rule/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/materials/baba-word-style-value-text-style/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/materials/book-traces-library-marginalia/</loc></url>
+  <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/materials/chance-events-career-how-many-say-it-was-luck/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/materials/chance-procedure-authorship-cage-burroughs-oulipo-where-choice-moves/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/materials/consider-the-lobster-oyster-lilies-agent-wallace/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/materials/construct-validity-llm-benchmarks-psychology-ml-epistemology/</loc></url>
@@ -624,6 +634,7 @@
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/tec/hermes-event-hooks/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/tec/hermes-web-search-extract/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/tec/jev-evaluation-only-model-openrouter-vercel/</loc></url>
+  <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/tec/knowledge-compiler-benchmark-raw-vs-wiki/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/tec/llm-citation-hierarchical-memorization/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/tec/llm-i-dont-know-abstention/</loc></url>
   <url><loc>https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/tec/llm-only-knowledge-extraction-failure/</loc></url>

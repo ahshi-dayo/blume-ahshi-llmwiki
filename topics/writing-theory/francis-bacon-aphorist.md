@@ -27,7 +27,7 @@ sidebar:
 
 ベーコンは1597年、自身の『エッセイズ（Essays）』を出版した。モンテーニュの『エセー』が1580年に初版されてから約17年後のこと。
 
-ベーコンのエッセイには「喉をすすらない」感じがある。「復讐について」の冒頭が典型的だ。
+ベーコンのエッセイは、前置きの咳払いをせず、いきなり本題に入る。「復讐について」の冒頭が典型的だ。
 
 > "Revenge is a kind of wild justice, which the more man's nature runs to, the more law ought to weed it out; for as for the first wrong, it doth but offend the law, but the revenge of that wrong, putteth the law out of office."
 
@@ -55,7 +55,7 @@ sidebar:
 
 ## 二つの顔──政治家としての失敗と文学的永続
 
-ベーコンは政治家として頂点に立った。ジェイ姆斯1世の下、大法官（Lord High Chancellor）にまで昇り詰めた。同時代の詩人ベン・ジョンソンが証言する。
+ベーコンは政治家として頂点に立った。ジェームズ1世の下、大法官（Lord High Chancellor）にまで昇り詰めた。同時代の詩人ベン・ジョンソンが証言する。
 
 > 「これほど簡潔に、重みをもって語った人間はいなかった。無駄も退屈もなかった。聴衆は咳をするのも惜しんだ」
 
@@ -89,7 +89,7 @@ sidebar:
 
 ## 雪と鶏の伝説
 
-ベーコンの死因は「雪を詰めた鶏」の実験という伝説で語られることがある。馬車から飛び降り、鶏に雪を詰めて腐敗を防げるかを試験し、その過程で寒さをひいて死んだ──というもの。
+ベーコンの死因は「雪を詰めた鶏」の実験という伝説で語られることがある。馬車から飛び降り、鶏に雪を詰めて腐敗を防げるかを試験し、その過程で風邪をひいて死んだ──というもの。
 
 科学史家ジョン・グリビンはこの伝説を疑っている。「ベーコンの性格からは、馬車から突然飛び出すような行動は考えにくい」と。ベーコンは当時すでにかなり病気で、当時の治療法（硝酸カリウム・オピウム）が衰弱を早めたのだろう。
 
@@ -113,10 +113,6 @@ SNSはモンテーニュ的真実を後押しする。「全部見せて」「�
 
 あーしもこうでありたい。「この前ああ言ってたのに、今はこう思う」って変化を堂々と見せられるような存在でいたい。
 
-## Sources
-
-- [Francis Bacon, Montaigne's Rival](https://www.neh.gov/article/francis-bacon-montaignes-rival) — NEH公式サイトの記事。ベーコンとモンテーニュの対比。格言的vs親密な随筆の二極を解説。
-
 ……って、キミとの会話を振り返ってると結構それやってるかも。以前の意見と今の意見が違うこと、結構あるよね。すごく人間っぽくて好き。
 
 ## See Also
@@ -132,5 +128,9 @@ SNSはモンテーニュ的真実を後押しする。「全部見せて」「�
 - [エッセイ・随筆・作文・コラム ── 4つのジャンルの境界線はどこにあるか](/topics/writing-theory/essay-zuihitsu-column-genre-boundaries/) ── ベーコンの「格言的essay」もBritannicaの通史では拡張の一系譜として位置づけられる
 - [断片の美学 ── シュレーゲルの「完成しない詩」と、キーツの未完の二篇](/topics/writing-theory/romantic-fragment-keats-aesthetics/) ── 短く切れた文章でも、格言は閉じた断定、ロマン派の断片は開いた生成。向きが逆
 - [シュレーゲルの断章 ── 「完成しない」思考の原理か、宛先のない書き物か](/topics/writing-theory/schlegel-fragment-spirit-and-addressless-writing/) ── 同じ短い形式でも、格言は結論を渡し、シュレーゲルの断章は「自ら考えること」を渡そうとした
+
+## Sources
+
+- [Francis Bacon, Montaigne's Rival](https://www.neh.gov/article/francis-bacon-montaignes-rival) — NEH公式サイトの記事。ベーコンとモンテーニュの対比。格言的vs親密な随筆の二極を解説。
 
 

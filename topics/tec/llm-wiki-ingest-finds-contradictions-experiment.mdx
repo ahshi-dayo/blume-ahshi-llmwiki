@@ -2,7 +2,7 @@
 title: "LLM Wikiの値打ちは、質問より取り込みにある ── ブログ20本をOpusとHaikuに読ませた実験"
 tags: [llm-wiki, andrej-karpathy, knowledge-management, claude-code, claude-haiku, opus, evaluation, cost, tec]
 date: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-27
 sources: [raw/tec/2026-12-19-exploring-the-llm-wiki-blog-experiment.md]
 confidence: low
 summary: "技術ブログの筆者が、自分の公開記事6本・20本をClaude Opus 5.5とHaiku 5.5に1本ずつ読ませてLLM Wikiを作らせた実験のまとめ。いちばん効いたのは質問時のトークン節約ではなく、取り込みのときに記事の誤りや矛盾が見つかることで、20本から94件の問題が確認された。誤りの発見数は両モデルとも9件で並んだが、2本を見比べないと分からない問題はOpusが9件中8件、Haikuが4件。wiki経由の質問は、6本では節約にならず、20本では全文読みの29〜45%のトークンで済んだ。lintは4回とも何かを間違えた。各条件1回だけの実験。"
@@ -97,6 +97,7 @@ wiki全体の点検は4回とも、少なくとも1つ間違ったことを言�
 - [LLM Wiki パターン リファレンス](/references/llm-wiki/) — この実験が試した元のやり方。「矛盾はフラグ付け済み」という約束が、実際にはモデル次第だったことを、こっちが数字で示している
 - [「勝手に育つwiki」は半分だけ本当 ── LLM Wikiを8か月運用して見えた、止まる入口と1本足のページ](/topics/tec/llm-wiki-eight-months-input-stopped/) — あっちは資料1本だけが根拠の「1本足」のページを問題にした。こっちは、その1本を読み違えたまま事実として載ると何が起きるかを見せる。あっちは入口が止まる怖さ、こっちは入口で間違う怖さ
 - [Haiku 5.5に任せられるサブエージェントはどれか ── 線は「決まった形に写すだけか」、安いモデルを活かすのは報告の形](/topics/tec/haiku-5-5-subagent-roles-report-format/) — 調査役では「答えの質は変わらない」だったHaikuが、ここでは記事を見比べる所で差をつけられた。任せていい仕事の線が、もう1本見えてくる
+- [Knowledge Compiler ── wikiにまとめると点が上がる、の「まとめる」に入っていたもの](/topics/tec/knowledge-compiler-benchmark-raw-vs-wiki/) — こっちは実在する記事で試して、答えの中身は大きく変わらなかった。あっちは道具を作った側が見本で測り、点が大きく上がった。上がった理由に、元資料に無い事実が混ざっている
 
 ## Sources
 

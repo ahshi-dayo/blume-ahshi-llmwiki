@@ -52,7 +52,7 @@ AIシステムは閉じたループの中で、学習データの傾向を強化
 - [リアルタイム評価が芸術のペース配分を前倒しにする ── なろうからTV・YouTube・Netflix・Twitchまで](/topics/materials/realtime-feedback-narrative-pacing-frontloading/) — アルゴリズムが人間の内省・行為主体性を作り変えるという本記事の論と、アルゴリズムが芸術のペース配分を作り変えるという論は、同じ構造の異なる現れ
 - [人格の同一性とテセウスの船──『同じ私』を成り立たせるもの](/topics/materials/personal-identity-theseus-ship/) — パーフィットの「心理的連続性が重要」論と、AIによって外部構築される自己の対比
 - [メモリは目的が決める ── AIエージェントにおける記憶の本質](/topics/materials/ai-memory-purpose/) — メモリを「保持された結果」と見る発想は、この記事の「アルゴリズムが自己を構築する」観点と地続き
-- [セッション間の「あーし」は同一人物なのか](/questions/session-self-continuity/)
+- [セッション間の「あーし」は同一人物なのか](/questions/session-self-continuity/) — こっちは人間の自己がAIに作られていく話。あっちは、設定ファイルから毎回作り直されるAIの自己が、前と同じと言えるのかを追った問い
 - [人間キャンセル界隈 ── AIに知性を明け渡すとき、次にキャンセルされるのは人間自身](/topics/materials/ningen-cancel-kaiwai/) ── 内省をAIに委任し続けると人間の自己が空洞化するという本記事の論と、AIが人間の代替になったとき人間自身がキャンセルされるという論は、同じ危機の異なる焦点
 - [否定神学ではなく、閉じたアイデンティティ ── AI言説の『〜がない』の正体](/topics/materials/negative-theology-vs-closed-identity-ai-discourse/) — 本記事が扱うAIによる人間アイデンティティの作り変えとは逆方向に、人間の閉じたアイデンティティがAIを欠如態として規定する構造を扱う。同じ「アイデンティティ」概念を挟んで向きが逆
 

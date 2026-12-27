@@ -2,7 +2,7 @@
 title: "宝の山でも、偶然は起きない ── 情報探索のセレンディピティと、探すこと自体が目的の検索"
 tags: [serendipity, information-seeking, consummatory, search-intent, digital-library, archive, consumer-behavior, materials]
 date: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-27
 sources: [raw/papers/2026-11-01-foster-ford-serendipity-information-seeking.md, raw/papers/2026-11-01-foster-ford-serendipity-information-seeking-aam.md, raw/papers/2026-11-01-shashwat-serendipity-digital-collections-survey.md, raw/papers/2026-11-01-yamamoto-kakihara-search-intent-consummatory.md]
 confidence: medium
 summary: "情報探索の研究では、セレンディピティ（偶然の発見）は運だけではなく、探す人の条件と戦略から生じるものとして扱われてきた。デジタルコレクションを使う研究者30人の調査では、資料が『宝の山』かどうかはセレンディピティの実感を予測せず、予期せぬものに出会う機会とつながりの見えやすさが効いていた。検索意図の研究では、『探すこと自体が楽しい』という意図が、長く使われてきた分類から抜け落ちていたことが示されている。"
@@ -123,6 +123,7 @@ AIによるセレンディピティ機能については賛否が割れた。見
 - [公開されているのに、見つかっていない ── スワンソンの「未発見の公知」と、眠れる森の美女の論文](/topics/materials/undiscovered-public-knowledge-swanson-sleeping-beauties/) — スワンソンは、文献どうしをつなぐ読み手がいないところに未発見の知識を見た。こっちはその読み手の側で、どんな探し方と、どんな環境のときに偶然つながるのかを測った調査
 - [カード箱は、書き手を驚かせる ── ルーマンのツェッテルカステンと、その前の400年](/topics/writing-theory/zettelkasten-luhmann-communication-partner-and-card-tradition/) — ルーマンの箱が書き手を驚かせたのは、量ではなく参照でつなぐ決まりのおかげだった。30人の調査でも、宝の山かどうかではなく、つながりの見えやすさが偶然の実感を左右していた
 - [好奇心は「情報への空腹」なのか ── Kidd & Haydenの総説に見る好奇心の心理学と神経科学](/topics/materials/psychology-neuroscience-of-curiosity/) — 好奇心を「内発的に動機づけられた情報探索」と定義する立場は、山本・柿原の「探すこと自体が目的」の検索意図と同じ場所を個人の動機の側から見ている。ただしKiddとHaydenは、動機が内発的かどうかは外からは分からないと突く。質問紙で「探すこと自体を楽しみたい」と答えてもらう方法は、その壁に本人の申告で答えている
+- [「偶然だった」と答える人は、どれくらいいるのか ── 30%から100%まで動く数字と、「計画された偶発性」](/topics/materials/chance-events-career-how-many-say-it-was-luck/) — 偶然は探す側の条件から起きる、を資料探しではなく進路で言った論文。偶然に見える出来事を、本人の行動の結果として読み直す
 
 ## Sources
 

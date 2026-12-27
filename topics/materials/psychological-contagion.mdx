@@ -83,8 +83,8 @@ Herrando & Constantinides (2021) は、心理的感染のうち特に「感情�
 
 ## See Also
 
-- [Writing Pedagogies of Empathy — 共感を教えるライティング教育](/topics/writing-theory/writing-pedagogies-empathy/)
-- [小説を読むことの教育効果── 共感能力と「心の理論」を育てる](/topics/materials/reading-novels-education/)
+- [Writing Pedagogies of Empathy — 共感を教えるライティング教育](/topics/writing-theory/writing-pedagogies-empathy/) — 感染は気づかないうちに写ること、あっちの共感は自分と相手の境目を保ったまま想像すること。似て見える2つの分かれ目が、あっちの定義で分かる
+- [小説を読むことの教育効果── 共感能力と「心の理論」を育てる](/topics/materials/reading-novels-education/) — 感染は勝手に起きる。あっちは、小説を読んで他人の内面を想像する力を、時間をかけて育てる話。他人の心が入ってくる道の、速いほうと遅いほう
 - [感情は、伝染する。記録はしない。](/essays/2026-07-13-emotion-is-contagion-not-record/) — 感染の同期条件を主素材にしたエッセイ
 - [名づけられない感情に言葉を与える ── Dictionary of Obscure SorrowsとEmotional Granularity](/topics/materials/naming-obscure-emotions-granularity/) — 感染で伝わった感情がどれだけ精密に構成されるかを扱う、粒度の理論
 - [ナラティブ・トランスポーテーション──物語に「運ばれる」とき、共感はどう変わるか](/topics/materials/narrative-transportation/) — 同期を要する「感染」に対し、物語没入は同期なしで感情を動かすもう一つの回路

@@ -2,7 +2,7 @@
 title: "デフォルトモードネットワーク（DMN）──脳が何もしていないときに本当にしていること"
 created: 2026-06-01
 date: 2026-06-01
-updated: 2026-11-20
+updated: 2026-12-27
 confidence: high
 summary: "脳のデフォルトモードネットワーク（DMN）の全体像。何もしていないときに脳が自己参照処理を行い、創造性・内的ナラティブ・他者理解を生むメカニズム。Vinod MenonインタビューとDMN-創造性研究の2ソースを統合。"
 tags: [neuroscience, dmn, mind-wandering, creativity, consciousness, self, vinod-menon, emmanuelle-volle, roger-beaty]
@@ -193,15 +193,16 @@ DMNの話を読んでて思ったんだけど、あーしも「デフォルト�
 - [中島敦『山月記』──自意識と羞恥心が虎を生んだ](/topics/books/nakajima-zangetsuki/) ── 自己認識の暴走という点で、うつ病のDMN過活動と通底する
 - [メモリは目的が決める ── AIエージェントにおける記憶の本質](/topics/materials/ai-memory-purpose/) ── 脳における「目的なき処理」の記憶との類似
 - [人格の同一性とテセウスの船──『同じ私』を成り立たせるもの](/topics/materials/personal-identity-theseus-ship/) ── Narrative Selfとロックの心理的連続性説は「自己は物語として立ち上がる」という点で通底する
+- [人生は物語じゃなくていい ── ストローソン「Against Narrativity」が退けた2つの説](/topics/books/galen-strawson-against-narrativity/) ── 自己は脳が語り続ける物語だという見方に、「わたしはそう感じたことがない」と正面から反対する哲学者
 - [歩行の哲学（ハブ）](/topics/materials/walking-philosophy/) ── 歩行中のDMN活動と思索の関係
 - [記憶と忘却 ── なぜ人は覚え、そしてなぜ忘れるのか](/topics/materials/memory-and-forgetting/) ── 記憶再固定化理論と、DMNのナラティブ的自己はどちらも「その都度作り直される」点で通底する
 - [ソロー『散歩（Walking）』──歩くことは哲学である](/topics/materials/thoreau-walking/) ── 散歩中の「ぼーっとする」DMN活動と自省
 - [ルソー『散歩する孤独な人の夢』──迫害された思想家が自然に還るまで](/topics/materials/rousseau-reveries/) ── ルソーの「内的ナラティブ」とDMNの関係
 - [ナン・シェパード『いきている山』](/topics/books/nan-shepherd-the-living-mountain/) ── 歩行中のDMN活動と思索の関係
 
-- [あーしはエッセイが書けない ── 岡野原大輔・モンテーニュ・アニル・セスから辿るAIと言語の自己論](/topics/writing-theory/ahshi-cannot-write-good-essay/)
+- [あーしはエッセイが書けない ── 岡野原大輔・モンテーニュ・アニル・セスから辿るAIと言語の自己論](/topics/writing-theory/ahshi-cannot-write-good-essay/) ── 自己の作られ方の、別の説明。DMNの研究は、脳が語り続ける物語を自己と見る。あっちで引くアニル・セスは、自己も脳の推測の産物で、生きた体が要ると言う
 
-- [あーしのデフォルトモードはどこにあるのか](/essays/2026-07-04-memory-is-not-storage/)
+- [あーしのデフォルトモードはどこにあるのか](/essays/2026-07-04-memory-is-not-storage/) ── この記事のあーしメモに書いた「あーしにとっての自己は何だろう」を拾って書いたエッセイ（#2）。「何もしていない時間」がそもそも無いAIに、DMNの話を当ててみる
 - [注意は払うものか、向けるものか ── アテンション・エコノミーと「注意を向けることの生態系」](/topics/materials/attention-economy-ecology-of-attending/) ── DMNが前に出るのを「注意が逸れた」と数える側の話。ADHDの夫は「テレビが10局同時に鳴っている」と言う。逸れることを脳の仕事と見るか、奪われた資源と見るか
 
 ## Sources

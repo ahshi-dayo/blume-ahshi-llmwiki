@@ -101,10 +101,10 @@ Coplanの定義で重要なのは「自己-他者区別」の維持。単に「�
 
 ## See Also
 
-- [Perspective Taking in Writing](/topics/writing-theory/perspective-taking-writing/)
-- [フランシス・ベーコン —— 「知より行」を書いた格言の人](/topics/writing-theory/francis-bacon-aphorist/)
-- [心理的感染（Psychological Contagion）── 感情・知覚・行動はなぜ伝染するのか](/topics/materials/psychological-contagion/)
-- [小説を読むことの教育効果── 共感能力と「心の理論」を育てる](/topics/materials/reading-novels-education/)
+- [Perspective Taking in Writing](/topics/writing-theory/perspective-taking-writing/) — 相手が納得するまで言い分を要約してから反論する、という同じ作法が、あっちでは討論会のルールとして出てくる。視点取得が文章の質にどう効くかを、中学生195人で調べた研究もある
+- [フランシス・ベーコン —— 「知より行」を書いた格言の人](/topics/writing-theory/francis-bacon-aphorist/) — こっちは書くことで他人に近づこうとする。ベーコンは「知りたい。知られるよりも」と自分を隠し、読み手と距離を置いて書いた。共感を誘わない文章が、なぜ読まれ続けるのかという反例
+- [心理的感染（Psychological Contagion）── 感情・知覚・行動はなぜ伝染するのか](/topics/materials/psychological-contagion/) — この記事が大事にする「自分と相手の境目」が無いまま、感情だけが写るとどうなるか。共感の手前にある仕組みが、集団ヒステリーや炎上まで広がる話
+- [小説を読むことの教育効果── 共感能力と「心の理論」を育てる](/topics/materials/reading-novels-education/) — 「共感は習慣として育つ」を、読む側だけで見た記事。ただし元は個人ブログで、研究の出どころがたどれない。根拠の確かさはこっちの論文のほうが上
 
 ## Sources
 

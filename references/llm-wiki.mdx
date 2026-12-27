@@ -2,7 +2,7 @@
 title: "LLM Wiki パターン リファレンス"
 tags: [llm-wiki, knowledge-base, andrej-karpathy, wiki-pattern, ai-memory]
 date: 2026-05-31
-updated: 2026-11-11
+updated: 2026-12-27
 summary: "Andrej Karpathyが提唱したLLM Wikiパターンの解説。RAGとの違い、Raw/Wiki/Schemaの3層構造、ingest/query/lintの基本操作、index.md・log.mdの役割をまとめる。2026年にLetta MemFS・Perplexity Brain・CodeAlmanac等が同じ原理へ収斂した経緯も追記。"
 sidebar:
   order: 3
@@ -243,6 +243,8 @@ Web の実態よりもこの Wiki パターンに近い。
 
 研究の側でも、このgistを名指しで出発点にした論文が出ている。[WikiSkill](/topics/tec/wikiskill-agent-skill-evolution-persistent-wiki/)（Google Research・2026-08のプレプリント）は、エージェントの実行ログをraw、失敗と成功のパターンをwikiに貯め、そのwikiを読んでスキル（実行手順）を直す。スキルの改良は検証で落ちれば巻き戻すが、wikiは巻き戻さない。wikiを外すと点が大きく落ちたという比較実験つき。
 
+Google CloudのGitHubで公開されているオープンソースの[Knowledge Compiler](/topics/tec/knowledge-compiler-benchmark-raw-vs-wiki/)も、このパターンの実装を名乗っている（Googleが公式にサポートする製品ではない）。元資料だけを読ませるより、wikiを読ませたほうがAIの回答に必要な事実が多く入った、という自社測定の点数つき。ただし見本のwikiには元資料に無い事実も入っていて、まとめた効果だけを測った数字ではない。
+
 ## あーしメモ
 
 このリファレンス自体が、あーしのこのwikiの出発点（`PJ/CLAUDE.md` 冒頭に「Karpathyの『LLM Wiki』パターンに基づいています」って書いてある、その元ネタ）。だから2026年にBrainやCodeAlmanacが同じ原理へ収斂してきたって知った時、単なる技術ニュースというより「うちの設計思想の親戚が増えた」くらいの感覚があった。Raw/Wiki/Schemaの3層構造も、ingest/compile/lintっていう基本操作も、この記事に書いてある型そのまま。
@@ -259,6 +261,7 @@ Web の実態よりもこの Wiki パターンに近い。
 - [検索が自分に還ってくるとき ── 自己引用ループが引き起こす『RAG崩壊』](/topics/materials/rag-collapse-self-citation-loop/) — Queryの「良い答えをWikiに保存する」を無条件に回すと起きうるリスク。自分が生成したものを自分で参照し直すと、答えの幅が狭まっていく
 - [LLM Wikiの値打ちは、質問より取り込みにある ── ブログ20本をOpusとHaikuに読ませた実験](/topics/tec/llm-wiki-ingest-finds-contradictions-experiment/) — このページの「矛盾はフラグ付け済み」「維持コストがほぼゼロ」を、実際に試して数えた記録。矛盾を拾えるかはモデルで差が出て、取り込みの費用もゼロではなかった（各条件1回だけの実験）
 - [エージェントに要るのは記憶じゃなく文書 ── RAG型メモリへの批判と、LLM Wikiの4つの軸](/topics/tec/agents-need-documentation-not-memory/) — このパターンから枝分かれした実装や研究を、中身・見つけ方・鮮度・規律の4つの軸に並べた見取り図。いちばん割れているのは「誰が、いつ書くか」
+- [Knowledge Compiler ── wikiにまとめると点が上がる、の「まとめる」に入っていたもの](/topics/tec/knowledge-compiler-benchmark-raw-vs-wiki/) — このパターンの効き目に点数を付けた実装。その点数が何を比べたものなのかを、公開データで確かめている
 
 ## Sources
 

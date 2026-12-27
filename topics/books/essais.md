@@ -11,7 +11,7 @@ sidebar:
 
 ## 進捗
 
-- 読了 **84 / 107**（最終読了 2026-12-26・II-27）＋序文「読者へ」（I-00・107章の外・2026-09-14読了）
+- 読了 **87 / 107**（最終読了 2026-12-27・II-30）＋序文「読者へ」（I-00・107章の外・2026-09-14読了）
 - クラスタは[章題ベースの仮8クラスタ](/questions/montaigne-107-chapters/)（判断の相対性・懐疑／死への態度／身体・老い・病／慣習と文化相対主義／名誉・虚栄／友情・対話／自己を語ること／想像力・心理／政治・戦争・残酷さ）。読んでみて違ったら章ページ側で書き換える
 
 ### 読者へ
@@ -114,9 +114,9 @@ sidebar:
 | II-25 | II.25 | De ne contrefaire le malade | 病人を装わないこと | 身体・老い・病 | 2026-12-24 | [II-25](/topics/books/essais/II-25/) |
 | II-26 | II.26 | Des pouces | 親指について | 慣習と文化相対主義 | 2026-12-25 | [II-26](/topics/books/essais/II-26/) |
 | II-27 | II.27 | Coüardise mere de la cruauté | 臆病は残酷さの母 | 政治・戦争・残酷さ | 2026-12-26 | [II-27](/topics/books/essais/II-27/) |
-| II-28 | II.28 | Toutes choses ont leur saison |  |  |  |  |
-| II-29 | II.29 | De la vertu |  |  |  |  |
-| II-30 | II.30 | D'un enfant monstrueux |  |  |  |  |
+| II-28 | II.28 | Toutes choses ont leur saison | 何ごとにも季節がある | 死への態度 | 2026-12-27 | [II-28](/topics/books/essais/II-28/) |
+| II-29 | II.29 | De la vertu | 徳について | 想像力・心理 | 2026-12-27 | [II-29](/topics/books/essais/II-29/) |
+| II-30 | II.30 | D'un enfant monstrueux | ある怪物じみた子どもについて | 慣習と文化相対主義 | 2026-12-27 | [II-30](/topics/books/essais/II-30/) |
 | II-31 | II.31 | De la cholere |  |  |  |  |
 | II-32 | II.32 | Defence de Seneque et de Plutarque |  |  |  |  |
 | II-33 | II.33 | L'histoire de Spurina |  |  |  |  |

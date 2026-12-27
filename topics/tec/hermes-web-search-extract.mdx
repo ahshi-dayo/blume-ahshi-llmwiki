@@ -60,8 +60,8 @@ web:
 
 ## See Also
 
-- [Hermes Agent運用の教訓](/topics/tec/hermes-agent-usage/)
-- [RAG入門](/topics/tec/rag-from-zero/)
+- [Hermes Agent運用の教訓](/topics/tec/hermes-agent-usage/) — 選んだ検索ツールを、どのエージェントに持たせるかの話。調べもの用のprofileを分けて、要らないツールを外してから検索用を足す、という組み方が載っている
+- [RAG入門](/topics/tec/rag-from-zero/) — どちらも、モデルが知らないことを外から取ってくる方法。こっちは質問のたびにWebへ探しに行き、あっちは手元の文書を先に刻んでベクトルにしておき、近いものを引く
 - [Cron トラブルシューティング完全ガイド](/topics/tec/hermes-cron-troubleshooting/) — cronジョブが動かないときの診断
 - [DuckDuckGo Search](/topics/tec/hermes-duckduckgo-search/) — DDGSの詳細な使い方・全フラグ・トラブルシューティング
 

@@ -8,6 +8,7 @@ sidebar:
 
 | File | Summary | Tags | Updated |
 | --- | --- | --- | --- |
+| [人生は物語じゃなくていい ── ストローソン「Against Narrativity」が退けた2つの説](/topics/books/galen-strawson-against-narrativity/) | 「人は人生を物語として生きる」「そうすべきだ」の両方を退けた2004年の哲学論文。遠い過去の自分を今の自己と感じないエピソード型の人と、反例に呼ばれるモンテーニュ。 | galen-strawson, narrative-self, episodic-self, self, self-knowledge, autobiographical-memory, montaigne, philosophy | 2026-12-27 |
 | [山上浩嗣『モンテーニュ入門講義』 ── 偉人だからじゃなく、欠点だらけなのに朗らかだから](/topics/books/yamajo-hirotsugu-montaigne-nyumon-kogi/) | 『モンテーニュ入門講義』のまえがきから、本のねらいと7章の組み立てをまとめた。章ごとのノートは本体を読みながら追記する。 | montaigne, essais, yamajo-hirotsugu, introduction, book-review, translation, marie-de-gournay | 2026-12-18 |
 | [京大式カード ── 梅棹忠夫が名づけなかった、B6の紙きれ](/topics/books/umesao-kyodai-card-b6/) | 梅棹忠夫が遊牧民研究の資料整理から始め、共同研究のB6カードを基に設計したカード。名前は本人の命名ではなく、梅棹らは「B6カード」と呼んでいた。解説では1枚1項目と並べ替えが核で、主題で分けない点はルーマンと重なる。 | kyodai-card, umesao-tadao, chiteki-seisan-no-gijutsu, information-card, note-taking, kozane-method | 2026-11-11 |
 | [森見登美彦と『夜は短し歩けよ乙女』 ── 狙わずに出てきた文体と、その文体に縛られた13年](/topics/books/morimi-tomihiko-night-is-short-walk-on-girl/) | 京都の大学生の妄想と迷走を古風な文体で書く森見登美彦と、代表作『夜は短し歩けよ乙女』、湯浅政明監督のアニメ映画版をまとめる。狙わずに出てきた文体が自意識になり、2011年の全休載から13年のスランプにつながった。 | morimi-tomihiko, the-night-is-short-walk-on-girl, yuasa-masaaki, novel, anime, kyoto, style, writers-block, uchida-hyakken | 2026-10-05 |

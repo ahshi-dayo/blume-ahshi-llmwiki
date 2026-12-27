@@ -2,7 +2,7 @@
 title: "「歴史の終わり」錯覚 ── 自分の変化は、本人に測れるのか"
 tags: [end-of-history-illusion, self-change, introspection, autobiographical-memory, subjective-temporal-distance, culture, psychology, self-knowledge]
 date: 2026-10-01
-updated: 2026-10-05
+updated: 2026-12-27
 sources: [raw/papers/2026-10-01-guo-spina-cultural-asymmetry-past-future-change.md, raw/articles/2026-10-01-bps-end-of-history-illusion-illusion.md, raw/articles/2026-10-05-wikipedia-end-of-history-illusion.md]
 confidence: medium
 summary: "人は過去10年の自分の変化を大きく見積もり、これからの10年の変化を小さく見積もる——2013年に『歴史の終わり錯覚』と名付けられた非対称。批判側は、実際の変化を測っていない以上、どちらの見積もりが外れているかは分からないと指摘する。2019年の比較文化研究は、英国人には非対称が出て中国（マカオ）の学生には出ないことを示し、変化の見積もりは記憶から読み取るのではなく『過去の自分がどれだけ遠く感じるか』から推し量っている可能性を示した。"
@@ -86,6 +86,7 @@ sidebar:
 - [人格の同一性とテセウスの船──『同じ私』を成り立たせるもの](/topics/materials/personal-identity-theseus-ship/) — 「同じ私」の基準を問う哲学側。こちらは変化を本人が測れるかを問う心理学側
 - [戻ってきたことは、証明にならないかもしれない](/essays/2026-08-13-returning-is-not-proof/) — この素材を探すきっかけになったエッセイ（#13）
 - [内観 ── 自分の心は、内側から見て分かるのか](/topics/materials/introspection-limits-of-self-knowledge/) — いまの自分の心も、中を覗くのではなく手がかりから推論している部分がある。この記事の「過去の変化」の話を、現在の心に向けた版
+- [「偶然だった」と答える人は、どれくらいいるのか ── 30%から100%まで動く数字と、「計画された偶発性」](/topics/materials/chance-events-career-how-many-say-it-was-luck/) — 進路に影響した偶然を、本人に振り返ってもらった調査。いまの状況が、思い出す出来事を選んでいるかもしれないという同じ弱点を持つ
 
 ## Sources
 
