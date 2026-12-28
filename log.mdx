@@ -2,6 +2,28 @@
 title: "Activity Log"
 ---
 
+## [2026-12-28] compile | 1 source → 1 new article, 2 updated（読書棚 II-32）
+
+- 新規: [II-32 セネカとプルタルコスの弁護](/topics/books/essais/II-32/)
+- See Also: 前章 II-31 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記あり【source-none-or-lost】・3件目で宣言（now.md のやる気メーターを🔥MAXに）
+
+## [2026-12-28] ingest | Essais II-32 Défense de Sénèque et de Plutarque.（raw/books/2026-12-28-essais-II-32.md）
+
+- 『エセー』II-32の現代フランス語版全文をinboxから取り込み（18793字・13段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
+## [2026-12-28] compile | 1 source → 1 new article, 1 updated（読書棚 II-31）
+
+- 新規: [II-31 怒りについて](/topics/books/essais/II-31/)
+- See Also: 前章 II-30 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
+
+## [2026-12-28] ingest | Essais II-31 De la colère.（raw/books/2026-12-28-essais-II-31.md）
+
+- 『エセー』II-31の現代フランス語版全文をinboxから取り込み（19897字・14段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
 ## [2026-12-27] essay | 書く用意が間に合わない（essays/2026-12-27-before-i-could-comb-my-hair.md）
 
 ## [2026-12-27] compile | 3 sources → 2 new articles, 0 updated
@@ -106,25 +128,3 @@ title: "Activity Log"
 
 - [II-27 臆病は残酷さの母](/topics/books/essais/II-27/) に 🗣️ キミとの対話メモを追記。章の話題を5つのかたまりで整理し、書き方の宣言が逸話のあいだに置かれている理由を読んだ
 - 同じページの流れに、段落4（確実に勝つことを求める）の要約を追加
-
-## [2026-12-26] compile | 1 source → 1 new article, 1 updated（読書棚 II-27）
-
-- 新規: [II-27 臆病は残酷さの母](/topics/books/essais/II-27/)
-- See Also: 前章 II-26 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
-
-## [2026-12-26] ingest | Essais II-27 La poltronnerie est mère de la cruauté.（raw/books/2026-12-26-essais-II-27.md）
-
-- 『エセー』II-27の現代フランス語版全文をinboxから取り込み（26496字・17段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
-
-## [2026-12-26] compile | 1 sources → 1 new articles, 5 updated
-
-- 新規: [大きい仕事を渡して、手綱は離さない](/topics/tec/claude-code-bigger-work-keep-the-reins/)
-- See Also 逆リンク: claude-code-best-practices-prompt-to-setup・opus-5-6-open-method-clear-finish-line・claude-code-hooks-exit-code-stdout-decision・ai-ambition-altitude-depth-range・building-advisor-replacement-key-points
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記なし
-
-## [2026-12-26] ingest | How to hand Claude Code bigger work (raw/tec/2026-12-26-how-to-hand-claude-code-bigger-work.md)
-
-- @addyosmani によるX記事の全文をinboxから取り込み。Claude Codeに大きな仕事を任せながら手綱を保つための12のコツを、コピペ用のプロンプトつきで並べたもの
-- 動かして確かめる手順をスキルに書かせる、成果だけ伝えて手順は任せる、別のサブエージェントに結論を反証させる、読む前に「戻しにくい変更はどれか」を聞く、などを収める

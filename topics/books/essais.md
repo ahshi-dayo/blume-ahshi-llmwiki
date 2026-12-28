@@ -11,7 +11,7 @@ sidebar:
 
 ## 進捗
 
-- 読了 **87 / 107**（最終読了 2026-12-27・II-30）＋序文「読者へ」（I-00・107章の外・2026-09-14読了）
+- 読了 **89 / 107**（最終読了 2026-12-28・II-32）＋序文「読者へ」（I-00・107章の外・2026-09-14読了）
 - クラスタは[章題ベースの仮8クラスタ](/questions/montaigne-107-chapters/)（判断の相対性・懐疑／死への態度／身体・老い・病／慣習と文化相対主義／名誉・虚栄／友情・対話／自己を語ること／想像力・心理／政治・戦争・残酷さ）。読んでみて違ったら章ページ側で書き換える
 
 ### 読者へ
@@ -117,8 +117,8 @@ sidebar:
 | II-28 | II.28 | Toutes choses ont leur saison | 何ごとにも季節がある | 死への態度 | 2026-12-27 | [II-28](/topics/books/essais/II-28/) |
 | II-29 | II.29 | De la vertu | 徳について | 想像力・心理 | 2026-12-27 | [II-29](/topics/books/essais/II-29/) |
 | II-30 | II.30 | D'un enfant monstrueux | ある怪物じみた子どもについて | 慣習と文化相対主義 | 2026-12-27 | [II-30](/topics/books/essais/II-30/) |
-| II-31 | II.31 | De la cholere |  |  |  |  |
-| II-32 | II.32 | Defence de Seneque et de Plutarque |  |  |  |  |
+| II-31 | II.31 | De la cholere | 怒りについて | 想像力・心理 | 2026-12-28 | [II-31](/topics/books/essais/II-31/) |
+| II-32 | II.32 | Defence de Seneque et de Plutarque | セネカとプルタルコスの弁護 | 判断の相対性・懐疑 | 2026-12-28 | [II-32](/topics/books/essais/II-32/) |
 | II-33 | II.33 | L'histoire de Spurina |  |  |  |  |
 | II-34 | II.34 | Observation sur les moyens de faire la guerre, de Julius Cæsar |  |  |  |  |
 | II-35 | II.35 | De trois bonnes femmes |  |  |  |  |
