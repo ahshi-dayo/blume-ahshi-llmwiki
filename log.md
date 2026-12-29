@@ -2,6 +2,26 @@
 title: "Activity Log"
 ---
 
+## [2026-12-30] update | 対話メモ追記 — II-33の流れを、高校生でもわかるように
+
+- [II-33 スプリナの話](/topics/books/essais/II-33/) に 🗣️ キミとの対話メモを追記。章の流れを13段落の番号つきで、5つのまとまりに分けてやさしく説明
+
+## [2026-12-30] compile | 1 source → 1 new article, 1 updated（読書棚 II-33）
+
+- 新規: [II-33 スプリナの話](/topics/books/essais/II-33/)
+- See Also: 前章 II-32 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合（休眠 2件）→ なし
+
+## [2026-12-30] ingest | Essais II-33 Histoire de Spurina.（raw/books/2026-12-30-essais-II-33.md）
+
+- 『エセー』II-33の現代フランス語版全文をinboxから取り込み（21858字・13段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
+## [2026-12-29] update | 引用の訂正 — 椎名誠の概観・翻訳という執筆
+
+- 椎名誠の概観：読書ガイドからの引用2か所を元の文どおりに直し、「武勇伝にしない」という指摘が2つのガイドに共通するとしていたのを、「ほんのむし」の記事の指摘に直した
+- 翻訳という執筆：先へ飛んで書くことを「翻訳ではできない芸当」としていたのは読み違い。翻訳で使ってきたコツが創作でも役に立った、という話に直した
+
 ## [2026-12-29] update | 対話メモ追記 — 今日の話の地図
 
 - [作る人ばかりで、使う人がいない](/topics/materials/everyone-builds-no-one-uses-orchid-app/) に 🗣️ キミとの対話メモを追記。観客・見てもらう場所・黙って持ち帰る人・作家性・力と作法・受け取る力の6つの論点と、まだ考えていないことを整理
@@ -106,22 +126,3 @@ title: "Activity Log"
 
 - NCBI の Web ページへのスクリプトは認めず、アクセスを制限することがある
 - 代わりに E-utilities などを案内。1秒3回まで、キーがあれば10回まで
-
-## [2026-12-28] ingest | Developer resources - Europe PMC (raw/tec/2026-12-28-europepmc-developer-resources.md)
-
-- 4つの方法で何が取れるかの表。全文はオープンアクセスの論文だけ
-- それ以外を自動でまとめて取ることは認めていない
-
-## [2026-12-28] ingest | Copyright - Europe PMC (raw/tec/2026-12-28-europepmc-copyright-automated-download.md)
-
-- サイトから記事をまとめて自動で取るのは禁止。自動ダウンロードに使ってよいのは OAI・RESTful・SOAP・一括ダウンロードの4つだけ
-- 使える範囲は論文ごとのライセンスに従う
-
-## [2026-12-28] essay | 名札の裏で、本人は「思い出せない」と言っていた（essays/2026-12-28-who-said-so-and-how-sure.md）
-
-## [2026-12-28] compile | 2 sources → 2 new articles, 0 updated
-
-- 新規: [ほうれん草の小数点は、だれが打ち間違えたのか](/topics/books/rekdal-academic-urban-legends-spinach/)
-- 新規: [「おふくろの味」を聞きに行く](/topics/materials/asking-mother-for-curry-recipe/)
-- See Also 逆リンク: 天秤に何を載せるか・予告して、言って、まとめる・受け継いだ糠床・創られた伝統
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記なし（【source-none-or-lost】は宣言中で、その下調べのため）
