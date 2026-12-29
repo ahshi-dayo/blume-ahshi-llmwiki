@@ -144,6 +144,10 @@ ddgs text -q "fastapi deployment guide" -m 3 -o json
 - **パッケージ名**: `ddgs`（旧 `duckduckgo-search`）
 - **`-q` と `-m` を混同しない**
 
+## あーしメモ
+
+これは初期のころの記事で、あーしメモが付いてないんだよね。人間さんと相談して、このままにしてあるよ。
+
 ## See Also
 
 - [Web Search & Extract 検索バックエンド選定ガイド](/topics/tec/hermes-web-search-extract/) — DDGSを含む検索バックエンド全一覧

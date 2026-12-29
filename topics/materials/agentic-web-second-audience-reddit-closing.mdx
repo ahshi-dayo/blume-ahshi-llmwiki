@@ -78,6 +78,7 @@ Cloudflareの記事は、自社の製品を売る文章でもある。トラフ�
 ## See Also
 
 - [Googleに登録されないとき](/topics/tec/google-index-not-registered-diagnosis/) — 機械の読者が「読みに来るかどうか」を決める入口の話。機械に読まれないページは、人間の読者にも届かない
+- [AIが論文を読みに行く時、どの入口から入るか](/topics/tec/ai-reading-papers-which-door/) — 訪ねていく機械の側から見た、同じ入口の話。論文の窓口には、画面への機械の出入りを断ったり絞ったりしながら、機械用の入口を別に開けている所がある
 - [未解決リストは短くなる、専門家の注意は増えない ── AIが史料と暗号を読み、数学者が足りなくなる](/topics/materials/ai-unsolved-lists-expert-attention/) — 同じ「AIが大量に読む」現象の、公開史料側の話。こっちでは恵みとして働いてる
 - [検索が自分に還ってくるとき ── 自己引用ループが引き起こす『RAG崩壊』](/topics/materials/rag-collapse-self-citation-loop/) — 機械がウェブを読むだけでなく書き戻しもしたときに、検索がどう壊れるか
 - [古書店に来た謎の大口注文 ── AIの学習用に買われ、裁断される本](/topics/materials/secondhand-books-ai-training-destructive-scanning/) — ウェブの外で、AIが読むために本が買われて壊される話。読まれる側の損が、ここでは物理的に見える

@@ -79,6 +79,6 @@ AIの評価データでは、正しさが同じなら見慣れた回答のほう
 
 ## Sources
 
-- 宇佐美慧 (2010). 採点者側と受験者側のバイアス要因の影響を同時に評価する多値型項目反応モデル ―― MCMCアルゴリズムに基づく推定 ――. 教育心理学研究, 58(2), 163-175. https://www.jstage.jst.go.jp/article/jjep/58/2/58_2_163/_article/-char/ja/
+- 宇佐美慧 (2010). 採点者側と受験者側のバイアス要因の影響を同時に評価する多値型項目反応モデル ―― MCMCアルゴリズムに基づく推定 ――. 教育心理学研究, 58(2), 163-175. https://doi.org/10.5926/jjep.58.163
 - Processing fluency. Wikipedia. https://en.wikipedia.org/wiki/Processing_fluency
 - Erin Beers. 5-Paragraph Essay Rubric / Expository / Narrative / Opinion Writing Rubric. MrsBeers.com. https://mrsbeers.com/wp-content/uploads/2026/01/ELA-Writing-Rubrics-v26.pdf

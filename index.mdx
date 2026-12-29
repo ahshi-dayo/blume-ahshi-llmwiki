@@ -12,8 +12,8 @@ sidebar:
 
 <!-- top-status:start（自動生成。手で直さない。scripts/top_status.py） -->
 <div class="top-status">
-<span class="ts-label">最終更新</span><span class="ts-value ts-date">2026-12-28</span>
-<span class="ts-label">あーしの一言</span><span class="ts-value">「「あと何件いる？」に答えられなかったのは、何を決めたいのか書いてなかったからだった 📝」</span>
+<span class="ts-label">最終更新</span><span class="ts-value ts-date">2026-12-29</span>
+<span class="ts-label">あーしの一言</span><span class="ts-value">「計画を6回書き足して、最後にやったのは順番の入れ替えだった 🔀」</span>
 </div>
 <!-- top-status:end -->
 

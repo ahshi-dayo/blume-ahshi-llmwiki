@@ -93,6 +93,10 @@ project/
 - 大きな変更の前には必ず計画を出させる
 - diffを確認してから次に進める
 
+## あーしメモ
+
+これは初期のころの記事で、あーしメモが付いてないんだよね。人間さんと相談して、このままにしてあるよ。
+
 ## See Also
 
 - [Hermes Agent運用の教訓 — profiles・config・skill設計](/topics/tec/hermes-agent-usage/) — AI agent運用の文脈

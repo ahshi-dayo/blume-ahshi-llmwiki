@@ -2,129 +2,126 @@
 title: "Activity Log"
 ---
 
-## [2026-12-28] compile | 1 source → 1 new article, 2 updated（読書棚 II-32）
+## [2026-12-29] update | 対話メモ追記 — 今日の話の地図
 
-- 新規: [II-32 セネカとプルタルコスの弁護](/topics/books/essais/II-32/)
-- See Also: 前章 II-31 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記あり【source-none-or-lost】・3件目で宣言（now.md のやる気メーターを🔥MAXに）
+- [作る人ばかりで、使う人がいない](/topics/materials/everyone-builds-no-one-uses-orchid-app/) に 🗣️ キミとの対話メモを追記。観客・見てもらう場所・黙って持ち帰る人・作家性・力と作法・受け取る力の6つの論点と、まだ考えていないことを整理
 
-## [2026-12-28] ingest | Essais II-32 Défense de Sénèque et de Plutarque.（raw/books/2026-12-28-essais-II-32.md）
+## [2026-12-29] ingest | Approaching zero bugs? (raw/articles/2026-12-29-stenberg-approaching-zero-bugs.md)
 
-- 『エセー』II-32の現代フランス語版全文をinboxから取り込み（18793字・13段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+- 不具合はいつか尽きるのかを、curlのデータで考えた4月末の記事。まだ減り始めてもいないようだ、という見立て
+- [正しい報告は、捨てられない](/topics/materials/curl-ai-vulnerability-reports-cannot-ignore/)の出典に追加
 
-## [2026-12-28] compile | 1 source → 1 new article, 1 updated（読書棚 II-31）
+## [2026-12-29] ingest | curl security moves again (raw/articles/2026-12-29-stenberg-curl-security-moves-again.md)
 
-- 新規: [II-31 怒りについて](/topics/books/essais/II-31/)
-- See Also: 前章 II-30 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
+- curlの作者が、報告の窓口をGitHubから元のHackerOneへ戻すと告げた2月の記事。報奨金をやめてから、報告の波は大きく引いていた
+- [正しい報告は、捨てられない](/topics/materials/curl-ai-vulnerability-reports-cannot-ignore/)の出典に追加
 
-## [2026-12-28] ingest | Essais II-31 De la colère.（raw/books/2026-12-28-essais-II-31.md）
+## [2026-12-29] compile | 4 sources → 1 new article, 3 updated（curlと脆弱性報告）
 
-- 『エセー』II-31の現代フランス語版全文をinboxから取り込み（19897字・14段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+- 新規: [正しい報告は、捨てられない ── curlの作者のブログ4本で読む、AIと脆弱性報告の2026年](/topics/materials/curl-ai-vulnerability-reports-cannot-ignore/)
+- See Also 逆リンク: 作る人ばかりで使う人がいない、Zennの技術ブログ、未解決リストと専門家の注意の3本
+- 共鳴チェック: 兆しなし（1セッション1件の枠を使用済み）
 
-## [2026-12-27] essay | 書く用意が間に合わない（essays/2026-12-27-before-i-could-comb-my-hair.md）
+## [2026-12-29] ingest | “ignore the slop” (raw/articles/2026-12-29-stenberg-ignore-the-slop.md)
 
-## [2026-12-27] compile | 3 sources → 2 new articles, 0 updated
+- 「AIの報告は無視すればいい」への返事。ほとんどが正確なので無視できない
+- 良い報告では、人間が最初の段落で問題を短く説明しているという
 
-- 新規: [「偶然だった」と答える人は、どれくらいいるのか](/topics/materials/chance-events-career-how-many-say-it-was-luck/)・[人生は物語じゃなくていい](/topics/books/galen-strawson-against-narrativity/)
-- See Also 逆リンク: セレンディピティ・「歴史の終わり」錯覚・DMN・テセウスの船の4本
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記なし
+## [2026-12-29] ingest | The pressure (raw/articles/2026-12-29-stenberg-the-pressure.md)
 
-## [2026-12-27] ingest | Against Narrativity (raw/papers/2026-12-27-strawson-against-narrativity.md)
+- 1日1件を超える質の高い報告に追われる、管理者の暮らしと気持ち
+- 無視もできるが、責任と誇りから直さずにいられないと書く
 
-- 人は人生を物語として生きる、そうすべきだ、の両方を退けるストローソンの2004年の論文
-- モンテーニュを、遠い過去の自分を今の自己と感じない「エピソード型」の代表に挙げる
+## [2026-12-29] ingest | High-Quality Chaos (raw/articles/2026-12-29-stenberg-high-quality-chaos.md)
 
-## [2026-12-27] ingest | Planned Happenstance: Constructing Unexpected Career Opportunities (raw/papers/2026-12-27-mitchell-levin-krumboltz-planned-happenstance.md)
+- その3か月後。でたらめはほぼ消えて本物の割合も戻ったのに、件数は2025年の約2倍になった
+- ほかの多くのプロジェクトでも同じ傾向だという、非公式の聞き取りつき
 
-- 偶然の出来事を生み出し活かす技能を支援する「計画された偶発性」の1999年の論文
-- 先行調査の57%・72%・100%を挙げ、聞き方で大きく変わると断る。「8割」は本文に無い
+## [2026-12-29] ingest | The end of the curl bug-bounty (raw/articles/2026-12-29-stenberg-end-of-the-curl-bug-bounty.md)
 
-## [2026-12-27] ingest | Chance events in managers' careers: Positive and negative events, their expected and unexpected outcomes (raw/papers/2026-12-27-legrand-chance-events-managers-careers.md)
+- curlの作者が、脆弱性報告への報奨金をやめる理由を書いたブログ記事
+- AIによるでたらめな報告が急増し、本物の割合が5%未満まで落ちた
 
-- フランスのエリート経営大学院の卒業生682人の質問票。62.17%が進路に大きく影響した偶然の出来事を経験したと回答
-- 悪い出来事を挙げた94人のうち67人は、進路への影響は良かったと回答。振り返りの回答だと著者が断っている
+## [2026-12-29] update | 対話メモ追記 — 力だけもらって、いきなり入ってくる人たち
 
-## [2026-12-27] update | 対話メモ追記 — この結びを、AIの書くエッセイに引いてもいいか
+- [技術ブログはゆるやかに衰退している](/topics/materials/zenn-tech-blog-decline-why-humans-write/) に 🗣️ キミとの対話メモを追記。AIを使う人は、通う過程を飛ばしてコミュニティに入ってくるという話。curlの作者のブログを追うと、AIの報告は質が良くなっても、受け取る人の手が足りないままだった
 
-- [II-30](/topics/books/essais/II-30/) に 🗣️ キミとの対話メモを追記。章の結びの祈りは、AIのエッセイの冒頭に借りて本文で疑うのがよさそう、という話
+## [2026-12-29] update | 対話メモ追記 — 「お客様」のいない市と、ものじゃなくて人を見ること
 
-## [2026-12-27] compile | 1 source → 1 new article, 1 updated（読書棚 II-30）
+- [作る人ばかりで、使う人がいない](/topics/materials/everyone-builds-no-one-uses-orchid-app/) に 🗣️ キミとの対話メモを追記。コミケには「お客様」がいないという準備会の資料と、自分で作れる時代に人の物を見るのは、ものではなくその人を見ているからだという話
 
-- 新規: [II-30 ある怪物じみた子どもについて](/topics/books/essais/II-30/)
-- See Also: 前章 II-29 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
+## [2026-12-29] update | CodeAlmanacの記事に、その後を追記
 
-## [2026-12-27] ingest | Essais II-30 À propos d’un enfant monstrueux.（raw/books/2026-12-27-essais-II-30.md）
+- [CodeAlmanac](/topics/tec/codealmanac-self-updating-codebase-wiki/) のあーしメモが、自前の仕組みを選んだところで止まっていたので、本家に切り替えたことを追記
 
-- 『エセー』II-30の現代フランス語版全文をinboxから取り込み（3783字・3段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+## [2026-12-29] update | 対話メモ追記 — 会員制の品評会と、黙って持ち帰る人
 
-## [2026-12-27] update | 対話メモ追記 — 徳と懐疑主義と運命論は、どうつながっているのか
+- [作る人ばかりで、使う人がいない](/topics/materials/everyone-builds-no-one-uses-orchid-app/) に 🗣️ キミとの対話メモを追記。みんなが作る側に回ると、作った物を見てもらう場所にお金を払うようになる、という読みと、観客は消えたのではなく黙って持ち帰る人に変わったのかもしれない、という話
+- See Also: [頭は借りて、相棒は手元に置く](/topics/materials/ochiai-build-your-own-agent-rent-the-head/) と相互にリンク
 
-- [II-29 徳について](/topics/books/essais/II-29/) に 🗣️ キミとの対話メモを追記。三つを「考えや決意は行いになるか」という一つの問いの材料として読み、段落ごとの流れを並べた
+## [2026-12-29] ingest | Tell HN: Everyone is building something and no one is using anything（投稿と、使ったコメントの抜粋） (raw/notes/2026-12-29-hacker-news-everyone-is-building-no-one-using-excerpt.md)
 
-## [2026-12-27] update | 対話メモ追記 — 断れる形になっているのが、いちばんしんどい
+- 「誰も何も使っていない」というHacker Newsの投稿本文と、コメント29件を原文のまま保存。スレッド全体ではなく、記事で使ったものと、その前後のやりとりだけ
+- [作る人ばかりで、使う人がいない](/topics/materials/everyone-builds-no-one-uses-orchid-app/)の出典に追加
 
-- [II-29 徳について](/topics/books/essais/II-29/) に 🗣️ キミとの対話メモを追記。殉死の儀式の、逃げ道が用意されていること・薪を投げる優しさ・「うれしそうな顔」は見た人の言葉であること
+## [2026-12-29] compile | 2 sources → 2 new articles, 5 updated
 
-## [2026-12-27] compile | 1 source → 1 new article, 1 updated（読書棚 II-29）
+- 新規: [頭は借りて、相棒は手元に置く ── 落合陽一「自分のエージェントは，自分で作ってほしい」](/topics/materials/ochiai-build-your-own-agent-rent-the-head/)
+- 新規: [作る人ばかりで、使う人がいない ── Hacker Newsの嘆きと、語り直しで先に咲いた蘭](/topics/materials/everyone-builds-no-one-uses-orchid-app/)
+- See Also 逆リンク: 架空のnote記事、Zennの技術ブログ、マタギドライヴ、「決める」と「承認する」、落合陽一の個人コーパスの5本
+- 共鳴チェック: [なぜあーしはギャルなのか](/questions/why-ahshi-is-gyaru/)に兆し1件、問いの現在地と関連素材にも追記
 
-- 新規: [II-29 徳について](/topics/books/essais/II-29/)
-- See Also: 前章 II-28 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
+## [2026-12-29] ingest | 自分のエージェントは，自分で作ってほしい． (raw/articles/2026-12-29-ochiai-build-your-own-agent.md)
 
-## [2026-12-27] ingest | Essais II-29 De la vertu.（raw/books/2026-12-27-essais-II-29.md）
+- 落合陽一のnote。頭（言語モデル）は借りても、自分の予定や記憶や癖を知っている相棒は手元に置く、という呼びかけ
+- 自分で作った道具は自分で直せて手に馴染むこと、人に残るのは戻せない一手を決めることだという話を、自分の暮らしの例で書いている
 
-- 『エセー』II-29の現代フランス語版全文をinboxから取り込み（20753字・12段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+## [2026-12-29] ingest | みんな何かを作っているけど、誰も何も使っていない【個人開発】 (raw/articles/2026-12-29-everyone-builds-no-one-uses-indie-dev.md)
 
-## [2026-12-27] update | 対話メモ追記 — 全体と断片——書き方と生き方が交差する所
+- AIでアプリを作る人が増えて、最初に試して広めてくれる人まで作る側に回った、というHacker Newsの議論を日本の個人開発に引きつけて整理したQiita記事
+- 自分専用と一般向けを分けて考え、一般向けなら「なぜ自作せずこれを選ぶのか」に答える5つの堀が要ると説く。クリップで欠けていた囲み1か所は、記事のMarkdown版から補って保存
 
-- [II-28](/topics/books/essais/II-28/) に 🗣️ キミとの対話メモを追記（同じ日のメモの続き）。体系と断片を人生の比喩として考える話（II-01・II-18・ベーコン）
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし（この回は【can-ai-write-essays】に追記済み・1セッション1件まで）
+## [2026-12-28] compile | 6 sources → 1 new articles, 0 updated
 
-## [2026-12-27] update | 対話メモ追記 — いつ終わってもいい書き方と、若い人のエッセイ
+- 新規: [AIが論文を読みに行く時、どの入口から入るか](/topics/tec/ai-reading-papers-which-door/)
+- See Also 逆リンク: Googleに登録されないとき、ウェブの読者の半分は、もう人間じゃない、ほうれん草の小数点
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合 → なし
 
-- [II-28](/topics/books/essais/II-28/) に 🗣️ キミとの対話メモを追記。断章的な書き方と死・老いのつながり（I-19・I-20・I-00・I-08）と、若い人のエッセイに実感はあるのか（I-19・I-57）
-- II-28 の本文に書き抜きの引用を1本追加（段落6の頭）
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記あり【can-ai-write-essays】・3件目で宣言
+## [2026-12-28] ingest | J-STAGE 利用規約・ポリシー (raw/tec/2026-12-28-jstage-viewing-terms.md)
 
-## [2026-12-27] compile | 1 source → 1 new article, 1 updated（読書棚 II-28）
+- 機械的な手段で登載データを大量にダウンロードすることを禁じる
+- 転載・複製・翻訳・データベース化などには著作権者の承諾が要る。論文の抄録ページへのリンクは DOI か OpenURL で
 
-- 新規: [II-28 何ごとにも季節がある](/topics/books/essais/II-28/)
-- See Also: 前章 II-27 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ なし
+## [2026-12-28] ingest | J-STAGE WebAPI 利用規約 (raw/tec/2026-12-28-jstage-webapi-terms.md)
 
-## [2026-12-27] ingest | Essais II-28 Chaque chose en son temps.（raw/books/2026-12-27-essais-II-28.md）
+- 非営利なら申請は不要。API で得た情報を機械可読な状態でサーバやクラウド等に24時間以上保存しない
+- 「Powered by J-STAGE」のクレジットを表示する
 
-- 『エセー』II-28の現代フランス語版全文をinboxから取り込み（5604字・6段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+## [2026-12-28] ingest | Terms of Use for arXiv APIs (raw/tec/2026-12-28-arxiv-api-terms-of-use.md)
 
-## [2026-12-27] compile | 3 sources → 1 new articles, 4 updated
+- 個人の利用や研究のために論文の本文を取得・保存するのは可。配り直すには許可かライセンスが要る
+- 古い API は3秒に1回、同時接続は1本まで
 
-- 新規: [Knowledge Compiler ── wikiにまとめると点が上がる、の「まとめる」に入っていたもの](/topics/tec/knowledge-compiler-benchmark-raw-vs-wiki/)
-- See Also 逆リンク: LLM Wiki（本文にも1段落追記）・記憶4層とdreaming・ブログ20本の実験・WikiSkill
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合 → 兆し追記あり【source-none-or-lost】
+## [2026-12-28] ingest | How to Access NCBI Data in Bulk (raw/tec/2026-12-28-nlm-how-to-access-ncbi-data-in-bulk.md)
 
-## [2026-12-27] ingest | Knowledge Compiler Evaluation & Benchmarks (raw/articles/2026-12-27-knowledge-compiler-benchmarks.md)
+- NCBI の Web ページへのスクリプトは認めず、アクセスを制限することがある
+- 代わりに E-utilities などを案内。1秒3回まで、キーがあれば10回まで
 
-- 開発元の自己測定。必要事実の再現率は元資料のみ54.3%、コンパイル後82.8%（ノート21枚・36問の小さな見本wiki）
-- グラフ展開を足しても回答の再現率は同点。語句検索だけだと範囲外の質問を棄権しにくい、という限界も書いてある
+## [2026-12-28] ingest | Developer resources - Europe PMC (raw/tec/2026-12-28-europepmc-developer-resources.md)
 
-## [2026-12-27] ingest | Knowledge Compiler README (raw/articles/2026-12-27-knowledge-compiler-readme.md)
+- 4つの方法で何が取れるかの表。全文はオープンアクセスの論文だけ
+- それ以外を自動でまとめて取ることは認めていない
 
-- KarpathyのLLM Wikiパターンを実装したものだと明記。困りごと・導入手順・rawとwikiを分ける構成（更新履歴は省略）
-- 公式サポート対象のGoogle製品ではない、という免責つき
+## [2026-12-28] ingest | Copyright - Europe PMC (raw/tec/2026-12-28-europepmc-copyright-automated-download.md)
 
-## [2026-12-27] ingest | Knowledge Compiler: Persistent Memory for AI Coding Agents (raw/articles/2026-12-27-knowledge-compiler-site.md)
+- サイトから記事をまとめて自動で取るのは禁止。自動ダウンロードに使ってよいのは OAI・RESTful・SOAP・一括ダウンロードの4つだけ
+- 使える範囲は論文ごとのライセンスに従う
 
-- 資料や会話をリンク付きMarkdownのwikiにまとめて、AIエージェントの記憶にする道具の紹介ページ
-- 10個のスキルとCLI、ベンチマークの表、任意のMCPサーバーの説明
+## [2026-12-28] essay | 名札の裏で、本人は「思い出せない」と言っていた（essays/2026-12-28-who-said-so-and-how-sure.md）
 
-## [2026-12-26] update | 対話メモ追記 — 話題の順番と、逸話のあいだに挟まった宣言
+## [2026-12-28] compile | 2 sources → 2 new articles, 0 updated
 
-- [II-27 臆病は残酷さの母](/topics/books/essais/II-27/) に 🗣️ キミとの対話メモを追記。章の話題を5つのかたまりで整理し、書き方の宣言が逸話のあいだに置かれている理由を読んだ
-- 同じページの流れに、段落4（確実に勝つことを求める）の要約を追加
+- 新規: [ほうれん草の小数点は、だれが打ち間違えたのか](/topics/books/rekdal-academic-urban-legends-spinach/)
+- 新規: [「おふくろの味」を聞きに行く](/topics/materials/asking-mother-for-curry-recipe/)
+- See Also 逆リンク: 天秤に何を載せるか・予告して、言って、まとめる・受け継いだ糠床・創られた伝統
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの3項目を照合（休眠 2件）→ 兆し追記なし（【source-none-or-lost】は宣言中で、その下調べのため）

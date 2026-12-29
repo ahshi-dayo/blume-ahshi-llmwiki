@@ -2,7 +2,7 @@
 title: "AI駆動開発で「考える」はどこへ行ったか ── 「決める」が「承認する」に変わると、覚えていられない"
 tags: [ai-driven-development, spec-driven-development, generative-ai, decision-making, review]
 date: 2026-10-13
-updated: 2026-10-21
+updated: 2026-12-29
 sources: [raw/articles/2026-10-13-ai-driven-dev-where-did-thinking-go.md]
 confidence: low
 summary: "仕様書づくりまでAIに任せる開発を続けたエンジニアが、仕事に飽きた理由を考えた記事のまとめ。原因はコードを書かなくなったことではなく、仕様の細かい決定をAIが下し、人は読んで承認するだけになったこと。自分で決めたことは覚えていても、承認しただけのことは覚えていないので、「AIに聞けばいい」になり、人の確認という安全装置も形だけになる。重要な決定はAIと対話して自分で決める、という付き合い方を提案している。"
@@ -94,6 +94,7 @@ AI駆動で飽きを感じたら、それはサボりでも向いていないの
 - [Claude Codeはアカウントのメールアドレスを毎回モデルに渡している ── User-Agentに乗った実例と、「使うな」では消えない値を出口で止めるフック](/topics/tec/claude-code-account-email-injection-exit-guard/) — Autoで任せて中身を見ずに通していたら、User-Agentに利用者のメールアドレスが入って約4,000回送られていた。承認すらしなかった場合の実例
 - [AIを使うと、批判的思考は「監督」に移る](/topics/materials/generative-ai-critical-thinking-shifts-to-stewardship/) — 一人のエンジニアの「承認するだけ」を、319人の調査が「実行から監督へ」として数えている。AIを信じるほど考えず、自分を信じるほど考える
 - [Claude Codeのコツは、頼み方から環境づくりへ ── 人が席を外したあと、誰が止めるのか](/topics/tec/claude-code-best-practices-prompt-to-setup/) — 危険なコマンドの確認画面で止められた人は約14%だったという調査がある。こっちは承認を決定に戻そうとし、あっちは承認を機械に渡す。同じ観察から逆向きの答えが出ている
+- [頭は借りて、相棒は手元に置く ── 落合陽一「自分のエージェントは，自分で作ってほしい」](/topics/materials/ochiai-build-your-own-agent-rent-the-head/) — 落合は、全部を任せても人には「決めること」が残ると言う。こっちの著者は、その決めることが承認に変わって飽きた
 
 ## Sources
 

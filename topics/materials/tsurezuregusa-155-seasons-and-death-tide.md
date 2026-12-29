@@ -125,7 +125,7 @@ sidebar:
 ## Sources
 
 - 兼好法師『徒然草』第155段（烏丸光広本・校訂本文と翻刻）、やたがらすナビ: https://yatanavi.org/text/turezure/k_tsurezure155.txt
-- 高乗勲「徒然草の無常観について」『日本佛敎學會年報』38号、1973年、pp.73-85: https://www.jstage.jst.go.jp/article/nbra/38/0/38_73/_article/-char/ja
+- 高乗勲「徒然草の無常観について」『日本佛敎學會年報』38号、1973年、pp.73-85: https://doi.org/10.15033/nbra.38.0_73
 - 武田秀章「愛する人との別れで定まった『死の宿命』と『世代交代』」國學院大學: https://www.kokugakuin.ac.jp/article/296157
 - Montaigne, *Essais*, Livre I, Chapitre 57「De l'âge」, Wikisource: https://fr.wikisource.org/wiki/Essais/Livre_I/Chapitre_57
 - Montaigne, *Essais*, Livre II, Chapitre 6「De l'exercitation」, Wikisource: https://fr.wikisource.org/wiki/Essais/Livre_II/Chapitre_6

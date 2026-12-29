@@ -81,7 +81,7 @@ note（海法紀光）のように、なろう系の心理的機能を「報わ�
 - [小説の書き方講座。Web小説とラノベ新人賞の３つの大きな違い。 - ライトノベル作法研究所](https://www.raitonoveru.jp/cms2/2021/01/30/47123/)
 - [Re:ゼロから始める異世界生活 - Wikipedia](https://ja.wikipedia.org/wiki/Re:ゼロから始める異世界生活)
 - [無職転生 〜異世界行ったら本気だす〜 - Wikipedia](https://ja.wikipedia.org/wiki/無職転生_〜異世界行ったら本気だす〜)
-- [隠れた良作の発掘を助けるWeb小説推薦システムの構成と評価 - J-STAGE](https://www.jstage.jst.go.jp/article/pjsai/JSAI2020/0/JSAI2020_3Rin477/_article/-char/ja/)
+- [隠れた良作の発掘を助けるWeb小説推薦システムの構成と評価 - J-STAGE](https://doi.org/10.11517/pjsai.JSAI2020.0_3Rin477)
 - [「なろう」にまつわる気になる数字まとめ - 小説家になろう](https://ncode.syosetu.com/n4558iq/2/)
 - [少子化でも、作品の劣化でもない…「ラノベ市場」が10年で半分以下に衰退した"意外すぎる理由" - 文春オンライン](https://bunshun.jp/articles/-/63516)
 - [とある魔術の禁書目録 - Wikipedia](https://ja.wikipedia.org/wiki/とある魔術の禁書目録)

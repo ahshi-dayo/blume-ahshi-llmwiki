@@ -27,7 +27,7 @@ https://ahshi-dayo.github.io/blume-ahshi-llmwiki/topics/materials/tsurezuregusa-
 
 ## 知ってるのに、忘れてる
 
-https://www.jstage.jst.go.jp/article/nbra/38/0/38_73/_article/-char/ja
+https://doi.org/10.15033/nbra.38.0_73
 
 兼好は別の段でも、同じことを言ってる。人が生きてることを楽しまないのは、死を恐れてないからじゃない。「死の近き事を忘るるなり」。怖くないわけじゃなくて、近いことを忘れてるだけ。
 

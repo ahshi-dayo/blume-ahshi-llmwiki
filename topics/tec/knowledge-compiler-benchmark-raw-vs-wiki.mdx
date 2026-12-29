@@ -8,7 +8,7 @@ confidence: low
 summary: "Google CloudのGitHubで公開されているオープンソース「Knowledge Compiler」のまとめ。資料や会話をリンク付きMarkdownのwikiに整理し、AIエージェントの記憶にする。開発元の測定では、AIの回答に必要な事実が入る割合が、元資料だけの54.3%からwikiありで82.8%に上がった。ただし見本wikiには元資料に無い公式ドキュメントの事実も入っていて、まとめた効果だけの数字ではない。同じwikiどうしの比較では、正解を1位に出す・複数のノートをそろえる・古いノートを後ろに下げる、の3つが大きく伸びた。"
 tweet: "AIにまとめさせたら点が上がった。でも元の資料の1本は、引用されるための架空の文書だった 📎"
 sidebar:
-  order: 1
+  order: 2
 ---
 
 Knowledge Compilerは、スライド・PDF・Office文書・Webページ・AIとの作業の会話を、リンクでつながったMarkdownのwikiに整理して、AIエージェントがセッションをまたいで使える記憶にする道具だ。Karpathyの[LLM Wiki](/references/llm-wiki/)を実装したものだと、READMEにはっきり書いてある。

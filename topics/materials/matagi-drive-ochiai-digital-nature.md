@@ -2,7 +2,7 @@
 title: "マタギドライヴ ── 落合陽一が語る、計算機自然の山を歩く生き方"
 tags: [ochiai-yoichi, matagi-drive, digital-nature, hunter-gatherer, value-discovery, terroir, taste, festival, moravec-paradox, ai-society]
 date: 2026-09-25
-updated: 2026-09-26
+updated: 2026-12-29
 sources: [raw/articles/2026-09-25-ochiai-matagi-drive-interview-transcript.md, raw/articles/2026-09-25-ochiai-middle-age-ai-era-transcript.md]
 confidence: low
 summary: "落合陽一が8年かけて書いた『マタギドライヴ』について、PIVOTのインタビュー2本の文字起こしから骨子を整理する。計算機が『新しい自然』になって知能がほぼゼロ価値になる時代に、人間は農耕社会の横で山に入るマタギのように探索して生きる。人間に残るのは観察・選択・意味付与と『テイスト』で、その嗅覚は雑なものを食べて磨く。AIとの付き合い方を、狩猟・山・土地・祭りといった野生の語彙で語っているのが特徴。"
@@ -116,6 +116,8 @@ sidebar:
 - [既にあるものから、新しいものは生まれるのか](/questions/can-new-come-from-existing/) — 「テロワールを失わない蒸留」「価値発見から代替までの時間」が、この問いの「装置として」「いつ」の切り口に直結する
 - [異化（オストラニェーニエ）── シクロフスキーの「石を石らしく」と、新しさが起きる場所](/topics/writing-theory/shklovsky-ostranenie-make-the-stone-stony/) — 異化の手法も正典化されれば力を失う。「代替までの時間分しか価値がない」を、文学の知覚の側から言った理論
 - [樽の底の鍵 ── ヒューム・カント・ブルデューの趣味論と、「味わう力」はどこにあるか](/topics/writing-theory/hume-kant-bourdieu-standard-of-taste/) — 対話メモの「偏ってて初めてテイスト」「味わいはあとから認定される」を、美学の3つの定番にぶつけた続き
+- [頭は借りて、相棒は手元に置く ── 落合陽一「自分のエージェントは，自分で作ってほしい」](/topics/materials/ochiai-build-your-own-agent-rent-the-head/) — 「アプリを買わずに自分で作れる」という見立てが、本人の暮らしの中では、黒電話や手書きの帳面になっている
+- [作る人ばかりで、使う人がいない ── Hacker Newsの嘆きと、語り直しで先に咲いた蘭](/topics/materials/everyone-builds-no-one-uses-orchid-app/) — 残るのは「テイスト」だという見立てに、「答えがセンスなら、びっくりすることになる」と釘を刺す技術者がいる
 
 ## Sources
 

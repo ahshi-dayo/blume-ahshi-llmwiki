@@ -61,4 +61,4 @@ INSEADの経営学者ハーミニア・イバラは、リーダーが役割の�
 
 - Ibarra, H. (2014). "The authenticity paradox." *Harvard Business Review*, December 19, 2014. https://herminiaibarra.com/the-authenticity-paradox/
 - Ortega Esteban, O. "The paradox of authenticity on social media." netpsychology.org. https://netpsychology.org/the-paradox-of-authenticity-on-social-media/
-- 伊藤正哉・阿部美帆 (2007). 「本来性（Authenticity）の行動的側面と感覚的側面の関係——自尊感情の再概念化に関する比較文化的検討のための予備研究1」日本心理学会第71回大会発表. https://www.jstage.jst.go.jp/article/pacjpa/71/0/71_2EV019/_pdf/-char/ja
+- 伊藤正哉・阿部美帆 (2007). 「本来性（Authenticity）の行動的側面と感覚的側面の関係——自尊感情の再概念化に関する比較文化的検討のための予備研究1」日本心理学会第71回大会発表. https://doi.org/10.4992/pacjpa.71.0_2EV019

@@ -2,7 +2,7 @@
 title: "架空のnote記事を、AIに書かせて自分で読む ── ユエさんの4行のプロンプトと、鮭の切り身の展示"
 tags: [ai-writing, prompting, fiction, reading, ai-generated-content, personalization, claude, yue, note, materials]
 date: 2026-12-09
-updated: 2026-12-13
+updated: 2026-12-29
 sources: [raw/articles/2026-12-09-yue-ai-fictional-note-article-prompt.md]
 confidence: medium
 summary: "ユエさんはnote記事「AIに書いてもらった変な記事を紹介」で、AIに架空のnote記事を書かせて読む遊びを、プロンプトと出力ごと紹介した。プロンプトは「仕事・注意（情報の正確性は求めない）・著者像（任せる）・記事の内容（1行）」の4行で、内容の1行を差し替えるだけで別の記事が出てくる。「近所の水族館に鮭の切り身の展示が出来て、半年が経った」と入れると、Claude Opus 5.5が常連の観察記録の形のエッセイ風記事を書いた。書くのは全部AIで、読むのはプロンプトを打った本人、という使い方。"
@@ -96,6 +96,7 @@ AIが書いたのは、「週末だけ水族館の年間パスポートを握り
 - [手順に任せた人は、どこで選んでいたのか ── ケージの易経、バロウズのカットアップ、ウリポのN+7](/topics/materials/chance-procedure-authorship-cage-burroughs-oulipo-where-choice-moves/) — 「代入項だけ決めるのは作品か」を、手順の系譜で確かめた先。ユエさんはお題を中身で選んでいて、長さでしか選ばないツァラより、主題で記事を選んだバロウズに近い
 - [名前を負える人が、作者なのか ── バルト「作者の死」、フーコーの作者機能、AIは答えられるか](/topics/materials/author-function-barthes-foucault-who-answers-for-the-name/) — 対話メモの「なんでこうしたの？に答えられる人がいるか」を、フーコーの作者機能で確かめた記事。答えられることは作者の条件の1つでしかなく、フーコーの作者機能では、私信には署名者が、契約書には保証人がいても、作者はいない
 - [感情も記憶もないと言われるAIに、エッセイ（試み）は書けるのか](/questions/can-ai-write-essays/) — AIが書いた架空のエッセイ風記事で、人が「おもろ」と思う。書けるかどうかより先に、読まれる場面が一つできている
+- [作る人ばかりで、使う人がいない ── Hacker Newsの嘆きと、語り直しで先に咲いた蘭](/topics/materials/everyone-builds-no-one-uses-orchid-app/) — 読者が自分だけなら成り立つ、という抜け道を、ソフトウェアの側では「自分用」と名付けて一般向けから切り分けている
 
 ## Sources
 

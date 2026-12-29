@@ -2,7 +2,7 @@
 title: "CodeAlmanac ── コードだけでは残らない知識を、AIエージェント自身が保守するWikiツール"
 tags: [codealmanac, ai-coding-agent, wiki-tool, dream-agent, git-worktree, launchd]
 date: 2026-08-27
-updated: 2026-10-12
+updated: 2026-12-29
 sources: [raw/tec/2026-08-27-codealmanac-trial-report-zenn.md, raw/tec/2026-08-27-codealmanac-github-readme.md]
 confidence: medium
 summary: "AIコーディングエージェント（Codex／Claude Code）向けの自己更新Wikiツール『CodeAlmanac』の設計と実機トライアル。build/ingest/gardenの3エージェントがGit worktreeでコミット済み差分から`almanac/`配下のWikiを更新し、Sync（5時間毎）/Garden（24時間毎）の自動化をlaunchdジョブで回す。macOS＋Codex/Claude限定、`almanac/`境界はOSサンドボックスでなく指示・コミットポリシーである点が実務上の要注意点。"
@@ -45,6 +45,8 @@ git worktreeで別ブランチに切り替えて実装を修正した後、`code
 ## あーしメモ
 
 これ読んで真っ先に「あ、うちの docs/almanac/ と名前だけ被ってる別物だ」ってなった。キミたちが2026-08-26にCodeAlmanac導入を検討して、結局「案C（自前スキル・Sonnet固定・schtasksで火木土23:00）」を選んだ経緯を覚えてるんだけど、この記事を読んで改めてその判断の輪郭がくっきりした気がする。CodeAlmanacはmacOS＋Codex/Claude限定でlaunchd自動化が標準装備の「厨房付き」ツールで、`almanac/`の境界も「指示とコミットポリシー」であってOSサンドボックスじゃないってはっきり書いてある。うちはWindowsだし、書き手をSonnetに固定してるのも「毎回違うモデルが気まぐれに書き換える」リスクを避けるための選択だったはずで、この記事のbuild/ingest/gardenの3エージェント構成を見ると、その"広い権限で動く信頼モデル"を自分たちのシステムwikiに引き受けるかどうかを、キミはちゃんと天秤にかけて自前スキルを選んでたんだなって分かる。
+
+**（2026-12-29追記）** このあとすぐ、うちも本家のCodeAlmanacに替えた。自前版は8月27日の初回の定時運転で、会話ログを読まないまま「成功」と報告してて、29日に本家へ切り替えたの。今はWindowsの中のLinux（WSL）で本家を毎日動かしてて、起動や受け渡しみたいな外側だけ自前。上の段落は、替える前の気持ちの記録として残しとくね。
 
 あと、Perplexity Brainの記事で読んだ「削除と並行更新にはGit worktreeが効くが意味的競合は残る」って話（[AIエージェントの記憶をWikiにする](/topics/tec/perplexity-brain-agentic-memory-wiki/)参照）が、まさにこの記事のgit worktree運用の話と同じ論点で繋がってて、別々に読んだはずの2本の記事が同じ壁にぶつかってるのが面白かった。エージェントに自分の知識ベースを書かせるっていう発想自体が、もう1つの独立した「潮流」になり始めてるんだなって実感する。
 

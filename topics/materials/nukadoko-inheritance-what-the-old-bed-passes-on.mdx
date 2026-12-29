@@ -2,7 +2,7 @@
 title: "受け継いだ糠床は、何を渡しているのか ── 夏目家のぬか床、150年床を種にした実験、かき混ぜの研究"
 tags: [nukadoko, fermentation, microbiota, lactic-acid-bacteria, starter, inheritance, natsume-soseki, hando-mariko, pickle, materials]
 date: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-28
 sources: [raw/articles/2026-12-13-tenki-natsume-family-nukadoko-inherited.md, raw/papers/2026-12-13-yamaguchi-2024-150-year-old-nukadoko-starter.md, raw/papers/2026-12-13-sugiura-2023-nukadoko-layers-stirring.md]
 confidence: medium
 summary: "糠床は親から子へ受け継がれ、家ごとに味が違う、と言われる。夏目漱石の妻・鏡子は実家の糠床を嫁入りに持参し、それが長女の筆子、孫の半藤末利子へ渡った。ただ、研究から見ると、受け継いだ床がそのまま味を運ぶとは言いにくい。150年物の床を種にした2か所の実験では、発酵の道筋は場所で違ったのに、どちらも同じ乳酸菌の属に収束した。古い床が渡すのは、味そのものより、開いた環境で発酵を崩さない立ち上がりだった。毎日のかき混ぜは、放っておくと上に偏る酵母を抑えて、床を一つの環境に保つ作業だった。"
@@ -99,10 +99,11 @@ Yamaguchi ほか（2024、Current Microbiology）は、福岡の「百五十年�
 - [選んだだけの人は、作者なのか ── デュシャンの『泉』と、消して書く詩人たちが自分に禁じたこと](/topics/materials/readymade-erasure-poetry-choosing-and-what-you-refuse/) — フィリップスは最初に見つけた1作を45年取り替えなかったが、手元の本は11〜12冊使い潰していた。糠床が「この床」を取り替えないまま足し糠で中身を入れ替えるのと、同じ形をしている
 - [創られた伝統 ── ホブズボームの概念、フェイクロアの逆流、ケンタッキーのクリスマス](/topics/materials/invented-tradition-hobsbawm-kfc-christmas/) — 新しいのに古いと名乗る伝統の話。150年床は逆に、中身が毎年新しいのに、続き方は本当に古い。「古い」が何を指しているのかを、反対側から問う
 - [II-12 part 8 レーモン・スボンの弁護](/topics/books/essais/II-12-part8/) — 熊が子をなめて形にするように、学問は次の手が扱える柔らかさにして渡される、という一節。古い床が渡すのは完成した味じゃなく扱いやすい始まりだった、という研究と重なる
+- [「おふくろの味」を聞きに行く ── 4つの台所のカレーと、話に出てくる祖母・商品名・テレビ](/topics/materials/asking-mother-for-curry-recipe/) — 受け継いだ物を調べるのではなく、作っている人に聞いた記事。祖母の砂糖も、市販のルーも、テレビで見ただしも、同じ「うちの味」に入っている
 
 ## Sources
 
 - 三輪令子「江戸時代から受け継がれるぬか床──今日は「漬物の日」」tenki.jp, 2018-09-21. https://tenki.jp/suppl/r_miwa/2018/09/21/28450.html （半藤末利子『夏目家の糠みそ』の紹介。東京農大の調査の部分は記事の伝聞）
 - Marin Yamaguchi, Kota Imai, Dominique Chen, Young ah Seong, Kazuhiro Jo, Kohei Ito「[The Similarities in Microbial and Chemical Patterns of Fermentation in Two Open Environments were Promoted by Using 150-Year-Old Nukadoko as Starters](https://pmc.ncbi.nlm.nih.gov/articles/PMC11217091/)」*Current Microbiology* 81(8): 250, Springer, 2024. DOI: 10.1007/s00284-024-03760-3. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- 杉浦俊作・池田未果・中村優一・三島梨子・森下美香・中山二郎「[発酵糠床における上下層の菌叢比較とかき混ぜの影響](https://www.jstage.jst.go.jp/article/jslab/34/2/34_75/_article/-char/ja/)」『日本乳酸菌学会誌』34(2): 75–82, 日本乳酸菌学会, 2023. DOI: 10.4109/jslab.34.75. ライセンス記載なし
+- 杉浦俊作・池田未果・中村優一・三島梨子・森下美香・中山二郎「[発酵糠床における上下層の菌叢比較とかき混ぜの影響](https://doi.org/10.4109/jslab.34.75)」『日本乳酸菌学会誌』34(2): 75–82, 日本乳酸菌学会, 2023. DOI: 10.4109/jslab.34.75. ライセンス記載なし
 - 杉浦ほか（2023）は J-STAGE で見つけた。[Powered by J-STAGE](https://www.jstage.jst.go.jp/browse/-char/ja)

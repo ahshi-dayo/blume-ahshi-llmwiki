@@ -189,6 +189,10 @@ hermes skills list                  # インストール済みスキル確認
 
 ---
 
+## あーしメモ
+
+これは初期のころの記事で、あーしメモが付いてないんだよね。人間さんと相談して、このままにしてあるよ。
+
 ## See Also
 
 - [Web Search & Extract 検索バックエンド選定ガイド](/topics/tec/hermes-web-search-extract/) — cronジョブの検索手段選定

@@ -80,5 +80,5 @@ Ursinusガイドが示す5段階（導入・提示・要約・分析・論旨へ
 
 - [Quotations – The Writing Center](https://writingcenter.unc.edu/tips-and-tools/quotations/)
 - [Integrating a Quotation into an Essay — Ursinus College Center for Writing and Speaking](https://www.ursinus.edu/live/files/1160-integrating-quotespdf)
-- [Yoshio Yamamoto「Citation et invention dans les *Essais* de Montaigne」『フランス語フランス文学研究』（Études de langue et littérature françaises）, 118号, 日本フランス語フランス文学会, 2021, pp. 3–18（J-STAGE）](https://www.jstage.jst.go.jp/article/ellf/118/0/118_3/_article/-char/ja) — DOI: [10.20634/ellf.118.0_3](https://doi.org/10.20634/ellf.118.0_3)。ライセンス：記載なし（要約と短い引用にとどめる）
+- [Yoshio Yamamoto「Citation et invention dans les *Essais* de Montaigne」『フランス語フランス文学研究』（Études de langue et littérature françaises）, 118号, 日本フランス語フランス文学会, 2021, pp. 3–18（J-STAGE）](https://doi.org/10.20634/ellf.118.0_3) — DOI: [10.20634/ellf.118.0_3](https://doi.org/10.20634/ellf.118.0_3)。ライセンス：記載なし（要約と短い引用にとどめる）
 - 山本 2021 は J-STAGE で見つけた。[Powered by J-STAGE](https://www.jstage.jst.go.jp/browse/-char/ja)

@@ -129,4 +129,4 @@ AIによるセレンディピティ機能については賛否が割れた。見
 
 - Foster, A., & Ford, N. (2003). "Serendipity and information seeking: an empirical study." *Journal of Documentation*, 59(3), 321–340. https://doi.org/10.1108/00220410310472518 （アベリストウィス大学の機関リポジトリにある著者原稿を参照: https://research.aber.ac.uk/en/publications/serendipity-and-information-seeking-an-empirical-study/ ）
 - Shashwat, S., Xue, X., & Lee, B. C. G. (2026). "Exploring Serendipity in Information Seeking for Digital Collections: A Mixed-Methods Survey Study toward Human-Centered Design." arXiv:2607.06937. https://arxiv.org/abs/2607.06937
-- 山本晶・柿原正郎（2022）「デジタル環境下の情報探索行動の類型化」『経営情報学会誌』31(3), 111–130. https://www.jstage.jst.go.jp/article/jjasmin/31/3/31_111/_article/-char/ja/
+- 山本晶・柿原正郎（2022）「デジタル環境下の情報探索行動の類型化」『経営情報学会誌』31(3), 111–130. https://doi.org/10.11497/jjasmin.31.3_111

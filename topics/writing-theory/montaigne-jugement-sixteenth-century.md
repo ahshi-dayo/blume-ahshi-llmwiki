@@ -246,7 +246,7 @@ TLFi の年表を、ほかの辞書でも確かめた。モンテーニュより
 - [『エセー』I-9 の加筆層 — The Montaigne Project（ARTFL）](https://artflsrv04.uchicago.edu/philologic5/montessaisvilley/navigate/1/3/10) — リトレの用例が1588年版のB層にあることの確認
 - [Evelien Chayes「Le Parlement de Bordeaux et les *Essais*, de l'erreur au jugement. Statut d'autographe et rhétorique」*Bulletin de la Société internationale des amis de Montaigne*, n° 62, 2015-2, Classiques Garnier, 2016, pp. 35-54（Classiques Garnier）](https://classiques-garnier.com/bulletin-de-la-societe-internationale-des-amis-de-montaigne-2015-2-n-62-varia-le-parlement-de-bordeaux-et-les-essais-de-l-erreur-au-jugement.html) — DOI: 10.15122/isbn.978-2-406-05748-2.p.0035。ライセンス表示なし（出版社の権利表示あり。要約と短い引用に限る）
 - [Luiz Eva「Montaigne et les *Academica* de Cicéron」*Astérion*, 11, ENS Éditions, 2013（OpenEdition）](https://journals.openedition.org/asterion/2364) — DOI: 10.4000/asterion.2364。[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
-- [押村襄「モンテーニュの教育観とその懐疑思想」『教育学研究』24巻1号, 日本教育学会, 1957, pp. 30-44（J-STAGE）](https://www.jstage.jst.go.jp/article/kyoiku1932/24/1/24_1_30/_article/-char/ja/) — DOI: 10.11555/kyoiku1932.24.30。ライセンス表示なし
+- [押村襄「モンテーニュの教育観とその懐疑思想」『教育学研究』24巻1号, 日本教育学会, 1957, pp. 30-44（J-STAGE）](https://doi.org/10.11555/kyoiku1932.24.30) — DOI: 10.11555/kyoiku1932.24.30。ライセンス表示なし
 - [折橋康雄「教育と哲学―モンテーニュ「教育論」に於ける哲学の意義をめぐって―」『哲学論叢』30号, 京都大学哲学論叢刊行会, 2003, pp. 1-15（京都大学学術情報リポジトリ KURENAI）](http://hdl.handle.net/2433/24610) — ライセンス表示なし（オープンアクセス）
 - [David T. Hansen「Montaigne and the Values in Educating Judgment」*Philosophy of Education 2002*, Philosophy of Education Society, pp. 237-244](https://doi.org/10.47925/2002.237) — DOI: 10.47925/2002.237。ライセンス表示なし
 - 押村襄の論文は J-STAGE で見つけた。[Powered by J-STAGE](https://www.jstage.jst.go.jp/browse/-char/ja)

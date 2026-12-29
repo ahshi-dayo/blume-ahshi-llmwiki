@@ -2,7 +2,7 @@
 title: "天秤に何を載せるか ── モンテーニュと、ストア派・アカデメイア派・ピュロン派"
 tags: [montaigne, essais, skepticism, academic-skepticism, pyrrhonism, stoicism, epoche, cicero, sextus-empiricus, chrysippus, plutarch, aristotle, pierre-villey, balance, metaphor, writing-theory]
 date: 2026-12-17
-updated: 2026-12-20
+updated: 2026-12-28
 sources: [raw/articles/2026-12-17-monloe-demonet-signe-montaigne-cachets-jetons.md, raw/papers/2026-12-17-demonet-arbitraire-des-signes-rabelais-montaigne.md, raw/papers/2026-12-17-force-2009-montaigne-coherence-eclecticism.md, raw/papers/2026-12-17-bermudez-2012-montaigne-philosophical-scepticism-thesis.md, raw/papers/2026-12-17-bellemare-2009-vivre-a-propos-morale-sceptique.md, raw/papers/2026-10-16-eva-montaigne-academica-ciceron.md, raw/papers/2026-10-16-oshimura-montaigne-kyoikukan-kaigi-shiso.md, raw/articles/2026-05-30-montaigne-sep-encyclopedia.md, raw/books/2026-12-17-cicero-academica-assent-arcesilaus.md, raw/books/2026-12-17-sextus-pyrrhoniae-hypotyposes-1-1-10-220-235.md, raw/books/2026-12-17-sextus-cicero-balance-terms.md, raw/books/2026-12-17-plutarch-de-stoicorum-repugnantiis-23.md, raw/books/2026-12-17-aristotle-de-caelo-2-13-295b.md, raw/books/2026-12-16-villey-1908-t1-p294-295.md, raw/books/2026-12-16-villey-1908-t1-p381-391.md, raw/books/2026-12-16-villey-1908-t1-table-chronologique.md, raw/books/2026-12-16-villey-1908-t1-p218-219.md, raw/books/2026-12-16-villey-1908-t2-p041-070.md, raw/books/2026-12-16-villey-1908-t2-p116-126.md, raw/books/2026-12-16-villey-1908-t2-p161-165.md, raw/books/2026-12-16-villey-1908-t2-p206-228.md, raw/books/2026-12-16-essais-II-14.md]
 confidence: medium
 summary: "モンテーニュが懐疑の印にした天秤を手がかりに、ストア派・アカデメイア派・ピュロン派の関係と、それがモンテーニュの中でどう並ぶかを原典と研究で調べた。1576年のジュトンの裏は天秤と「επεχω 43 1576」で、*Que sais-je?* は刻まれていない（Demonet）。Villey の「ストア派→懐疑の危機→自分の道」という発展説は、三期の順番の形では今は多くの研究者に受け入れられておらず、危機の年もこのメダル一枚に寄りかかっている。三派は同じ「同意」の語の上での一続きの論争で、天秤は止まる理由にも傾く理由にもなる。原因・明らかな表象・論・欲のどれを載せるかで、釣り合ったときの答えが逆になる。"
@@ -172,6 +172,8 @@ II-14 の現代語版が *balancé*（天秤で釣り合った）を *en suspens
 - [16世紀の jugement](/topics/writing-theory/montaigne-jugement-sixteenth-century/) ── 判断を控えても判断は働き続ける、という Eva の読み。この記事の「同意」をめぐる三派が、その前提になる
 - [II-12 part 5](/topics/books/essais/II-12-part5/) ── ἐπέχω を「控える、動かない」と説明する段。三つの道と「判断の保留」の本文
 - [モンテーニュ『エセー』──自分を知ることと書くことの始まり](/topics/writing-theory/montaigne-essays/) ── 「Que sais-je?」の節。メダルの銘をこの記事の調べに合わせて直した
+- [ほうれん草の小数点は、だれが打ち間違えたのか ── レクダル「学問の都市伝説」が引用をさかのぼる](/topics/books/rekdal-academic-urban-legends-spinach/) ── メダルの銘と同じ壊れ方。「かもしれない」と付いていた話が、出典つきの事実として運ばれていった
+
 ## Sources
 
 - Marie-Luce Demonet, « [Arbitraire des signes et monnaie de singe chez Rabelais et Montaigne](https://books.openedition.org/psorbonne/40866) », *Valeurs et systèmes de valeurs*, Éditions de la Sorbonne, pp. 77–98（OpenEdition）── ジュトンの銘（§38–43）
@@ -182,7 +184,7 @@ II-14 の現代語版が *balancé*（天秤で釣り合った）を *en suspens
 - Eric Bellemare, *[« Vivre à propos » : la morale sceptique des Essais](https://umontreal.scholaris.ca/items/75d04eef-fdc4-4d87-aa93-b054461360ef)*, モントリオール大学修士論文, 2009
 - Luiz Eva, « [Montaigne et les Academica de Cicéron](https://journals.openedition.org/asterion/2364) », *Astérion* 11, 2013
 - Stanford Encyclopedia of Philosophy「[Michel de Montaigne](https://plato.stanford.edu/entries/montaigne/)」── メダルの銘を *Epecho* と *Que sais-je?* とする記述の例
-- 押村襄「[モンテーニュの教育観とその懐疑思想](https://www.jstage.jst.go.jp/article/kyoiku1932/24/1/24_1_30/_article/-char/ja/)」『教育学研究』24(1), 1957
+- 押村襄「[モンテーニュの教育観とその懐疑思想](https://doi.org/10.11555/kyoiku1932.24.30)」『教育学研究』24(1), 1957
 - Cicero, *Academica* I・*Lucullus*（Plasberg 1922）── [Perseus canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit/tree/master/data/phi0474)（CC BY-SA 4.0）
 - Sextus Empiricus, *Pyrrhoniae Hypotyposes*（Mutschmann 1912・Bury 英訳 1933）── [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg0544/tlg001)（CC BY-SA 4.0）
 - Plutarch, *De Stoicorum repugnantiis* 23（1045B–F）── [Perseus canonical-greekLit](https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0007/tlg136)（CC BY-SA 4.0）

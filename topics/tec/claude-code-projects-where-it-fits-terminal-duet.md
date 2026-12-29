@@ -8,7 +8,7 @@ confidence: medium
 summary: "Claude CodeのProjectsをどんな仕事で使うかを、よく似た仕組みを自作していた人の記録と公式の資料から考える。自作の司令塔とProjectsは、並べるとほぼ同じ形だった。ターミナルのセッション、エージェントビュー、クラウドセッション、Projectsを、誰がセッションを始めて追うかで並べ、受け持ちの違うDuetとの関係も見る。最後に、Projectsに寄せて得るものと手放すものを整理する。"
 tweet: "AIをたくさん並べて働かせると、今度は人間が見回り係になるらしい 👀"
 sidebar:
-  order: 3
+  hidden: true
 ---
 
 Claude CodeのProjectsは、1つの会話を窓口にして、Claudeに仕事を振り分けさせる機能だ。仕組みと細かい条件は[Projectsのまとめ](/topics/tec/claude-code-projects-coordinator-and-threads/)に書いた。この記事で考えるのは、その次の「で、いつ使うの？」のほう。

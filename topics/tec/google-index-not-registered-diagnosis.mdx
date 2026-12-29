@@ -77,6 +77,7 @@ Googleはもう中身を見ているので、技術設定か品質のどちら�
 ## See Also
 
 - [ウェブの読者の半分は、もう人間じゃない](/topics/materials/agentic-web-second-audience-reddit-closing/) — 人間の読者より先に、機械の読者がページを読む時代の話。この記事は、その機械の読者が「読みに来るかどうか」を決める入口の側から同じ構図を見ている
+- [AIが論文を読みに行く時、どの入口から入るか](/topics/tec/ai-reading-papers-which-door/) — 同じ `robots.txt` を、読みに行く機械の側から見る話。こちらは「来てほしいのに断っていないか」、あちらは「断られているのに入っていないか」
 
 ## Sources
 

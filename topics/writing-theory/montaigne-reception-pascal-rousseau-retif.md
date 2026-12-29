@@ -126,5 +126,5 @@ essaiという語自体の広がりも見ておきたい。判断力の「試み
 
 - [第３回　後世はどう読んだか：パスカル、ルソー、レチフ — 宮下志朗「モンテーニュ『エセー』を読む」（webふらんす、白水社）](https://webfrance.hakusuisha.co.jp/posts/32) — 初出『ふらんす』2016年6月号
 - [Ilaria Gaspari「Le *moi haïssable* : Pascal, Rousseau et l'« estrangement autobiographique » de Montaigne」*Essais. Revue interdisciplinaire d'Humanités*, Hors-série 1, École doctorale Montaigne Humanités, 2013, pp. 37–49（OpenEdition Journals）](https://journals.openedition.org/essais/1953) — DOI: 10.4000/essais.1953・本文は [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-- [山本佳生「モンテーニュと「自己愛」──「自己知」の探求」『フランス語フランス文学研究』, 129号, 日本フランス語フランス文学会, 2026, pp. 39–53（J-STAGE）](https://www.jstage.jst.go.jp/article/ellf/129/0/129_39/_article/-char/ja/) — DOI: [10.20634/ellf.129.0_39](https://doi.org/10.20634/ellf.129.0_39)。ライセンス：記載なし（要約と短い引用にとどめる）
+- [山本佳生「モンテーニュと「自己愛」──「自己知」の探求」『フランス語フランス文学研究』, 129号, 日本フランス語フランス文学会, 2026, pp. 39–53（J-STAGE）](https://doi.org/10.20634/ellf.129.0_39) — DOI: [10.20634/ellf.129.0_39](https://doi.org/10.20634/ellf.129.0_39)。ライセンス：記載なし（要約と短い引用にとどめる）
 - 山本 2026 は J-STAGE で見つけた。[Powered by J-STAGE](https://www.jstage.jst.go.jp/browse/-char/ja)

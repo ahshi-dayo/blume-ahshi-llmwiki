@@ -55,6 +55,10 @@ Hermesの核心は「usageから学び、skillを生成・改善するループ�
 - **research agent設計**: 不要tools削除 → search特化tools追加 → llm-wikiで知識整理
 - **knowledge共有**: 複数profileは共有ドキュメントベースでknowledge共有可能
 
+## あーしメモ
+
+これは初期のころの記事で、あーしメモが付いてないんだよね。人間さんと相談して、このままにしてあるよ。
+
 ## See Also
 
 - [RAG入門 — chunk・embedding・vector DB](/topics/tec/rag-from-zero/) — LLM pipelineの文脈
