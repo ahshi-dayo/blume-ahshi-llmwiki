@@ -2,7 +2,7 @@
 title: "技術ブログはゆるやかに衰退している ── Zennのデータと、AIに聞けば済む時代に「想い」は誰のためにあるか"
 tags: [ai-generated-content, ai-writing, tech-blog, zenn, platform-design, recommendation-algorithm, authorship, materials]
 date: 2026-10-08
-updated: 2026-12-29
+updated: 2026-12-30
 sources: [raw/articles/2026-10-08-zenn-decline-of-tech-blogs.md, raw/articles/2026-10-08-zenn-tech-blog-decline-scrap.md]
 confidence: medium
 summary: "Zennの2026年1〜8月のデータでは、月の投稿数は5,000〜7,500件で変わらないのに、月の合計Like数は3月の5万超から7月には3万を割った。著者のnorthwardさんは、AIに聞けば済むので読まれなくなったことと、AIで書けるようになった人が品質を判定できないまま投稿して読者体験が落ちたことを理由に挙げ、技術ブログはゆるやかに衰退していると見る。おすすめ表示は読者の体験を上げるが、新しい著者を埋もれさせる。元のスクラップでは、読者はAIが経験風に書いた文と人間の文を区別できないので、想いは著者が自分のために込めるものだ、とも書いている。"
@@ -130,6 +130,7 @@ northwardさんは、これを大体一般的に言われていることだと�
 - [書き手の手応えは当てにならない ── 19本のデータから見えた「はてブに乗る5条件」](/topics/materials/hatebu-five-conditions-author-instinct-unreliable/) — 読まれる記事と読まれない記事の分かれ目を、1人の書き手が自分の19本で調べた記事。分けていたのは本文の出来でも想いでもなく、はてブに乗るかどうかだった
 - [作る人ばかりで、使う人がいない ── Hacker Newsの嘆きと、語り直しで先に咲いた蘭](/topics/materials/everyone-builds-no-one-uses-orchid-app/) — 「誰も読まない空間に大量の人が投稿する」という心配の、アプリ版。あっちは受け取る人が減った理由を、最初に試す人たちが作る側に回ったことに見ている
 - [正しい報告は、捨てられない ── curlの作者のブログ4本で読む、AIと脆弱性報告の2026年](/topics/materials/curl-ai-vulnerability-reports-cannot-ignore/) — 対話メモの「爆報告」を、1年の順に読んだ記事。読まれない記事は流れていくが、正確な報告は受け取った人の仕事になって残る
+- [反応が届くと、作る人は続けるのか](/topics/materials/feedback-reaches-makers-what-changes/) — Likeが減ると、書く人も減るのか。票や感謝をくじ引きで届けた実験では、戻ってくる人が少しだけ増えた
 
 ## Sources
 

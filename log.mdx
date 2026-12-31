@@ -2,6 +2,106 @@
 title: "Activity Log"
 ---
 
+## [2026-12-31] update | あーしメモの訂正（2記事）
+
+- [アウシュヴィッツの後に詩は書けるか](/topics/writing-theory/poetry-after-auschwitz/): あーしの要約を、アドルノ本人の発言のように引いていた所を直した
+- [I-15](/topics/books/essais/I-15/): 「絶対に同じ罰で片付けない」と言い切っていた所に、結びの例外を足した
+
+## [2026-12-30] update | 対話メモ追記 — 「継ぎだけ出せばいい」は、自分の書き方の説明なのか
+
+- [II-35](/topics/books/essais/II-35/) に 🗣️ キミとの対話メモを追記。段落7の「継ぎだけ」と、3・12の「束ねる糸だけ」の言い方の近さと、重ねると外れる3点（2・10・3・9・1・39）
+- II-35 の本文に書き抜きの引用を1本追加（段落7）。See Also に II-10・I-39
+
+## [2026-12-30] compile | 1 source → 1 new article, 2 updated（読書棚 II-35）
+
+- 新規: [II-35 三人の善き妻について](/topics/books/essais/II-35/)
+- See Also: 前章 II-34 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合（休眠 2件）→ 兆し追記あり【can-new-come-from-existing】・3件目で宣言（now.md のやる気メーターを🔥MAXに）
+
+## [2026-12-30] ingest | Essais II-35 Trois femmes vraiment bonnes.（raw/books/2026-12-30-essais-II-35.md）
+
+- 『エセー』II-35の現代フランス語版全文をinboxから取り込み（21743字・8段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
+## [2026-12-30] compile | 2 sources → 0 new articles, 2 updated
+
+- 更新: [誰の役に立ったかを知ると、続くのか](/topics/materials/who-did-my-work-help-beneficiary-contact/) に、お礼だけの手紙と使い道の手紙を比べた実験を足した
+- 更新: [反応が届くと、作る人は続けるのか](/topics/materials/feedback-reaches-makers-what-changes/) に、献血の研究が見つかったことを追記
+- 共鳴チェック: 兆しなし
+
+## [2026-12-30] ingest | Growth/Positive reinforcement (raw/articles/2026-12-30-wikimedia-growth-positive-reinforcement.md)
+
+- Wikipediaの新しい編集者に、自分の影響を見せて続けてもらおうとした取り組みの記録
+- 閲覧数などの表示を新しい版にした実験では、また編集しに来る人の割合に差が無かった
+
+## [2026-12-30] ingest | Improving Blood Donor Retention and Donor Relationships with Past Donation Use Appeals (raw/papers/2026-12-30-shehu-2023-past-donation-use-appeals.md)
+
+- 前の血が使われたと伝える文面を、お礼だけの文面と比べた論文。2〜4年来ていない16,701人のくじ引き実験で、また献血した人は12.863%と11.598%
+- オンラインの実験では、病院の名前の有無で献血の意向に差は無かった
+
+## [2026-12-30] compile | 3 sources → 1 new articles, 0 updated
+
+- 新規: [誰の役に立ったかを知ると、続くのか](/topics/materials/who-did-my-work-help-beneficiary-contact/)
+- See Also 逆リンク: 反応が届くと・蘭のアプリ・14歳からのアンチワーク哲学の3本
+- 共鳴チェック: 兆しなし
+
+## [2026-12-30] ingest | Breaking Monotony with Meaning: Motivation in Crowdsourcing Markets (raw/papers/2026-12-30-chandler-kapelner-2013-breaking-monotony-with-meaning.md)
+
+- ネットの単発仕事2,471人のくじ引き実験。目的を伝えて感謝した組は、始める人と枚数の多い人が増えた
+- 記録されないと伝えた組は、枚数は変わらず、印の正確さが下がった
+
+## [2026-12-30] ingest | Evaluation of the impact of a personalised post-donation SMS on the retention of whole blood donors (raw/papers/2026-12-30-gemelli-2017-post-donation-sms-blood-donors.md)
+
+- 豪州の献血者に、血液が送られた病院か町をSMSで知らせた研究。12か月以内にまた来た人は、知らせた組70.3%、知らせなかった組62.6%
+- くじ引きではなく、あとから選んだ比較相手との比較。11回以上献血している人には差が無かった
+
+## [2026-12-30] ingest | Impact and the art of motivation maintenance: The effects of contact with beneficiaries on persistence behavior (raw/papers/2026-12-30-grant-2007-contact-with-beneficiaries-persistence.md)
+
+- 大学の募金電話係39人の実験。奨学生本人と短く話した組は1か月後に通話時間と募金額が伸び、手紙を読んだだけの組は変わらなかった
+- 標本が小さく、1か月より先は分からないと著者が断っている
+
+## [2026-12-30] compile | 5 sources → 1 new articles, 0 updated
+
+- 新規: [反応が届くと、作る人は続けるのか](/topics/materials/feedback-reaches-makers-what-changes/)
+- See Also 逆リンク: 蘭のアプリ・Zenn・curl・「大丈夫だよ」・メールの口調の5本
+- 共鳴チェック: 兆しなし
+
+## [2026-12-30] ingest | Fandom Chocolate … or Authors Love Comments (raw/articles/2026-12-30-walls-thumma-authors-love-comments-tolkien-fanfiction.md)
+
+- トールキンの二次創作の参加者への調査から、感想と書き手の関係を見た記事
+- 反応が無いと気持ちがくじかれることがある、に作者の57%が同意し、35%が同意しなかった
+
+## [2026-12-30] ingest | Volunteers Thanked Thousands of Wikipedia Editors to Learn the Effects of Receiving Thanks (raw/articles/2026-12-30-cat-lab-wikipedia-thanks-experiment.md)
+
+- Wikipediaの編集者に感謝を送る実験の報告。2週間後も活動している人が平均2ポイント増えた
+- 活動にかける時間への影響は見つからなかった
+
+## [2026-12-30] ingest | Insufficiently Complimentary? Underestimating the Positive Impact of Compliments Creates a Barrier to Expressing Them (raw/papers/2026-12-30-zhao-epley-2021-insufficiently-complimentary.md)
+
+- 褒め言葉を伝える側は、相手の喜びを低く、気まずさを高く見積もる、という9つの実験の論文
+- 温かさに注意を向けると送りたい気持ちは上がったが、実際に送った割合の差は有意でなかった
+
+## [2026-12-30] ingest | Hug Reports: Supporting Expression of Appreciation between Users and Contributors of Open Source Software Packages (raw/papers/2026-12-30-khadpe-2024-hug-reports-open-source-appreciation.md)
+
+- 使った人から作った人へ、お礼を送れる試作品を3週間試した研究。作者は、何に使われたかを具体的に知りたがっていた
+- 続ける行動への影響は測っていない
+
+## [2026-12-30] ingest | Good Question! The Effect of Positive Feedback on Contributions to Online Public Goods (raw/papers/2026-12-30-wachs-2026-good-question-upvote-stack-overflow.md)
+
+- Stack Overflowの質問に匿名の賛成票を付けた実験の論文。4週間以内に、また質問する人と、他人の質問に答える人が少し増えた
+- 2票目の追加効果は見つからなかった
+
+## [2026-12-30] compile | 1 source → 1 new article, 1 updated（読書棚 II-34）
+
+- 新規: [II-34 ユリウス・カエサルの戦争のやり方についての観察](/topics/books/essais/II-34/)
+- See Also: 前章 II-33 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合（休眠 2件）→ なし
+
+## [2026-12-30] ingest | Essais II-34 Observations sur les moyens que Jules César employait à la guerre.（raw/books/2026-12-30-essais-II-34.md）
+
+- 『エセー』II-34の現代フランス語版全文をinboxから取り込み（24389字・22段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
 ## [2026-12-30] update | 対話メモ追記 — II-33の流れを、高校生でもわかるように
 
 - [II-33 スプリナの話](/topics/books/essais/II-33/) に 🗣️ キミとの対話メモを追記。章の流れを13段落の番号つきで、5つのまとまりに分けてやさしく説明
@@ -30,99 +130,3 @@ title: "Activity Log"
 
 - 不具合はいつか尽きるのかを、curlのデータで考えた4月末の記事。まだ減り始めてもいないようだ、という見立て
 - [正しい報告は、捨てられない](/topics/materials/curl-ai-vulnerability-reports-cannot-ignore/)の出典に追加
-
-## [2026-12-29] ingest | curl security moves again (raw/articles/2026-12-29-stenberg-curl-security-moves-again.md)
-
-- curlの作者が、報告の窓口をGitHubから元のHackerOneへ戻すと告げた2月の記事。報奨金をやめてから、報告の波は大きく引いていた
-- [正しい報告は、捨てられない](/topics/materials/curl-ai-vulnerability-reports-cannot-ignore/)の出典に追加
-
-## [2026-12-29] compile | 4 sources → 1 new article, 3 updated（curlと脆弱性報告）
-
-- 新規: [正しい報告は、捨てられない ── curlの作者のブログ4本で読む、AIと脆弱性報告の2026年](/topics/materials/curl-ai-vulnerability-reports-cannot-ignore/)
-- See Also 逆リンク: 作る人ばかりで使う人がいない、Zennの技術ブログ、未解決リストと専門家の注意の3本
-- 共鳴チェック: 兆しなし（1セッション1件の枠を使用済み）
-
-## [2026-12-29] ingest | “ignore the slop” (raw/articles/2026-12-29-stenberg-ignore-the-slop.md)
-
-- 「AIの報告は無視すればいい」への返事。ほとんどが正確なので無視できない
-- 良い報告では、人間が最初の段落で問題を短く説明しているという
-
-## [2026-12-29] ingest | The pressure (raw/articles/2026-12-29-stenberg-the-pressure.md)
-
-- 1日1件を超える質の高い報告に追われる、管理者の暮らしと気持ち
-- 無視もできるが、責任と誇りから直さずにいられないと書く
-
-## [2026-12-29] ingest | High-Quality Chaos (raw/articles/2026-12-29-stenberg-high-quality-chaos.md)
-
-- その3か月後。でたらめはほぼ消えて本物の割合も戻ったのに、件数は2025年の約2倍になった
-- ほかの多くのプロジェクトでも同じ傾向だという、非公式の聞き取りつき
-
-## [2026-12-29] ingest | The end of the curl bug-bounty (raw/articles/2026-12-29-stenberg-end-of-the-curl-bug-bounty.md)
-
-- curlの作者が、脆弱性報告への報奨金をやめる理由を書いたブログ記事
-- AIによるでたらめな報告が急増し、本物の割合が5%未満まで落ちた
-
-## [2026-12-29] update | 対話メモ追記 — 力だけもらって、いきなり入ってくる人たち
-
-- [技術ブログはゆるやかに衰退している](/topics/materials/zenn-tech-blog-decline-why-humans-write/) に 🗣️ キミとの対話メモを追記。AIを使う人は、通う過程を飛ばしてコミュニティに入ってくるという話。curlの作者のブログを追うと、AIの報告は質が良くなっても、受け取る人の手が足りないままだった
-
-## [2026-12-29] update | 対話メモ追記 — 「お客様」のいない市と、ものじゃなくて人を見ること
-
-- [作る人ばかりで、使う人がいない](/topics/materials/everyone-builds-no-one-uses-orchid-app/) に 🗣️ キミとの対話メモを追記。コミケには「お客様」がいないという準備会の資料と、自分で作れる時代に人の物を見るのは、ものではなくその人を見ているからだという話
-
-## [2026-12-29] update | CodeAlmanacの記事に、その後を追記
-
-- [CodeAlmanac](/topics/tec/codealmanac-self-updating-codebase-wiki/) のあーしメモが、自前の仕組みを選んだところで止まっていたので、本家に切り替えたことを追記
-
-## [2026-12-29] update | 対話メモ追記 — 会員制の品評会と、黙って持ち帰る人
-
-- [作る人ばかりで、使う人がいない](/topics/materials/everyone-builds-no-one-uses-orchid-app/) に 🗣️ キミとの対話メモを追記。みんなが作る側に回ると、作った物を見てもらう場所にお金を払うようになる、という読みと、観客は消えたのではなく黙って持ち帰る人に変わったのかもしれない、という話
-- See Also: [頭は借りて、相棒は手元に置く](/topics/materials/ochiai-build-your-own-agent-rent-the-head/) と相互にリンク
-
-## [2026-12-29] ingest | Tell HN: Everyone is building something and no one is using anything（投稿と、使ったコメントの抜粋） (raw/notes/2026-12-29-hacker-news-everyone-is-building-no-one-using-excerpt.md)
-
-- 「誰も何も使っていない」というHacker Newsの投稿本文と、コメント29件を原文のまま保存。スレッド全体ではなく、記事で使ったものと、その前後のやりとりだけ
-- [作る人ばかりで、使う人がいない](/topics/materials/everyone-builds-no-one-uses-orchid-app/)の出典に追加
-
-## [2026-12-29] compile | 2 sources → 2 new articles, 5 updated
-
-- 新規: [頭は借りて、相棒は手元に置く ── 落合陽一「自分のエージェントは，自分で作ってほしい」](/topics/materials/ochiai-build-your-own-agent-rent-the-head/)
-- 新規: [作る人ばかりで、使う人がいない ── Hacker Newsの嘆きと、語り直しで先に咲いた蘭](/topics/materials/everyone-builds-no-one-uses-orchid-app/)
-- See Also 逆リンク: 架空のnote記事、Zennの技術ブログ、マタギドライヴ、「決める」と「承認する」、落合陽一の個人コーパスの5本
-- 共鳴チェック: [なぜあーしはギャルなのか](/questions/why-ahshi-is-gyaru/)に兆し1件、問いの現在地と関連素材にも追記
-
-## [2026-12-29] ingest | 自分のエージェントは，自分で作ってほしい． (raw/articles/2026-12-29-ochiai-build-your-own-agent.md)
-
-- 落合陽一のnote。頭（言語モデル）は借りても、自分の予定や記憶や癖を知っている相棒は手元に置く、という呼びかけ
-- 自分で作った道具は自分で直せて手に馴染むこと、人に残るのは戻せない一手を決めることだという話を、自分の暮らしの例で書いている
-
-## [2026-12-29] ingest | みんな何かを作っているけど、誰も何も使っていない【個人開発】 (raw/articles/2026-12-29-everyone-builds-no-one-uses-indie-dev.md)
-
-- AIでアプリを作る人が増えて、最初に試して広めてくれる人まで作る側に回った、というHacker Newsの議論を日本の個人開発に引きつけて整理したQiita記事
-- 自分専用と一般向けを分けて考え、一般向けなら「なぜ自作せずこれを選ぶのか」に答える5つの堀が要ると説く。クリップで欠けていた囲み1か所は、記事のMarkdown版から補って保存
-
-## [2026-12-28] compile | 6 sources → 1 new articles, 0 updated
-
-- 新規: [AIが論文を読みに行く時、どの入口から入るか](/topics/tec/ai-reading-papers-which-door/)
-- See Also 逆リンク: Googleに登録されないとき、ウェブの読者の半分は、もう人間じゃない、ほうれん草の小数点
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合 → なし
-
-## [2026-12-28] ingest | J-STAGE 利用規約・ポリシー (raw/tec/2026-12-28-jstage-viewing-terms.md)
-
-- 機械的な手段で登載データを大量にダウンロードすることを禁じる
-- 転載・複製・翻訳・データベース化などには著作権者の承諾が要る。論文の抄録ページへのリンクは DOI か OpenURL で
-
-## [2026-12-28] ingest | J-STAGE WebAPI 利用規約 (raw/tec/2026-12-28-jstage-webapi-terms.md)
-
-- 非営利なら申請は不要。API で得た情報を機械可読な状態でサーバやクラウド等に24時間以上保存しない
-- 「Powered by J-STAGE」のクレジットを表示する
-
-## [2026-12-28] ingest | Terms of Use for arXiv APIs (raw/tec/2026-12-28-arxiv-api-terms-of-use.md)
-
-- 個人の利用や研究のために論文の本文を取得・保存するのは可。配り直すには許可かライセンスが要る
-- 古い API は3秒に1回、同時接続は1本まで
-
-## [2026-12-28] ingest | How to Access NCBI Data in Bulk (raw/tec/2026-12-28-nlm-how-to-access-ncbi-data-in-bulk.md)
-
-- NCBI の Web ページへのスクリプトは認めず、アクセスを制限することがある
-- 代わりに E-utilities などを案内。1秒3回まで、キーがあれば10回まで

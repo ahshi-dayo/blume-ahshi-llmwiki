@@ -2,7 +2,7 @@
 title: "「きっと大丈夫だよ」は、感謝される ── 励まし・寄り添い・話題のそらし方を調べた3本"
 tags: [comforting, encouragement, reassurance, social-support, friendship, conversation-analysis, gail-jefferson, psychology, materials]
 date: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-30
 sources: [raw/papers/2026-12-25-ogawa-2018-consolation-close-friend-failed-exam.md, raw/papers/2026-12-25-nakano-shobo-2011-encouragement-words-speaker-receiver.md, raw/papers/2026-12-25-nakamura-2024-comforting-words-vs-indirect-action.md, raw/articles/2026-12-25-daijoubu-survey-540-jikokoutei.md]
 confidence: medium
 summary: "落ち込んだとき、友人に「きっと大丈夫だよ」と言われたら何を感じるか。日本の質問紙調査3本を、要旨ではなく結果の表から読む。励ましは、黙って離れられるより感謝されるが、反発の強さは離れられたときと差がない。深刻な場面では、言う側も求める側も激励を減らす。話題に触れず普段どおりにふるまう慰めは感謝がいちばん高かった。悩みの会話を分析したジェファーソンの論文では、明るい見通しは話を閉じる要素のひとつで、悩んでいる本人の口からも出る。"
@@ -153,6 +153,7 @@ sidebar:
 - [「大丈夫です」がすれ違うのは、文脈の何段目か（エッセイ#33）](/essays/2026-10-01-daijoubu-which-rung-of-context/) — 同じ「大丈夫」でも、あちらは意味が通じないときの話。この記事は、意味が通じたあとに何が起きるか
 - [迎合するAIは、確信だけを育てる](/topics/tec/sycophantic-ai-confidence-without-discovery/) — 喜ばれる返事が、役に立つ返事とは限らない例。リメらの「楽になった気はするが、感情の衝撃は減らない」と並べて読める
 - [分かっていたのに、言えなかった ── 権威勾配](/topics/materials/authority-gradient-crm-two-challenge-rule/) — 言えなくなる理由が上下関係にある場合。親しい友人どうしの「大丈夫」には、その勾配が無い
+- [反応が届くと、作る人は続けるのか](/topics/materials/feedback-reaches-makers-what-changes/) — こちらは受け取る側の気持ち、あちらには、褒め言葉を送る側が相手の喜びを低く見積もる実験がある
 
 ## Sources
 

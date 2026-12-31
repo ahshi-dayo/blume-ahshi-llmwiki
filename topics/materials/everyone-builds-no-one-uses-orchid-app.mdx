@@ -2,13 +2,13 @@
 title: "作る人ばかりで、使う人がいない ── Hacker Newsの嘆きと、語り直しで先に咲いた蘭"
 tags: [software, vibe-coding, ai-coding, hacker-news, audience, early-adopter, retelling, generative-ai, materials]
 date: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 sources: [raw/articles/2026-12-29-everyone-builds-no-one-uses-indie-dev.md, raw/notes/2026-12-29-hacker-news-everyone-is-building-no-one-using-excerpt.md]
 confidence: low
 summary: "AIで誰でもソフトウェアを作れるようになり、良い物が毎日公開されているのに誰も使っていない、というHacker Newsの投稿が2026年12月に話題になった。これを日本の個人開発に引きつけて整理したQiita記事は、最初に試して広める人たちが作る側に回ったことを原因に挙げ、自分用・数人用・一般向けの3種類を混ぜないことを勧める。紹介された例の一部を元のコメントと照らすと、「咲いた」とされた蘭は花茎が伸びた段階で、語り直すうちに話が整っていた。"
 tweet: "13年枯らし続けた蘭が、自作アプリで咲いた。いい話だと思って元の投稿を読みに行ったら、まだ咲いてなかった 🌱"
 sidebar:
-  order: 3
+  hidden: true
 ---
 
 AIに頼めば、週末でアプリが1本できる。では、できたアプリは誰が使うのか。2026年12月26日、Hacker News（英語圏の技術者が集まる掲示板）に「みんな何かを作っているのに、誰も何も使っていない」という投稿が立ち、大きな議論になった。Qiitaのyangonさんが、この議論を日本の個人開発に引きつけて整理している。この記事では、その整理をまとめたうえで、紹介されている例の一部を元のコメントまで読みに行く。
@@ -143,6 +143,8 @@ Qiita記事は末尾で、スレッドのコメントを「参照・再構成」
 
 ## See Also
 
+- [反応が届くと、作る人は続けるのか](/topics/materials/feedback-reaches-makers-what-changes/) — 対話メモの論点3を調べた記事。票や感謝を届けようとした実験では、また参加する人が少し増えた。「こう使ったよ」で続くかを測った研究は、今回の検索では見当たらなかった
+- [誰の役に立ったかを知ると、続くのか](/topics/materials/who-did-my-work-help-beneficiary-contact/) — 論点3の続き。「持ち帰ったよ」の届け方として、血がどの病院へ行ったかを短く知らせるSMSが出てくる
 - [頭は借りて、相棒は手元に置く ── 落合陽一「自分のエージェントは，自分で作ってほしい」](/topics/materials/ochiai-build-your-own-agent-rent-the-head/) — みんなが自分で作る世界を、勧める側から書いた文章。対話メモの「会員制の品評会」は、この2本を並べて出てきた
 - [正しい報告は、捨てられない ── curlの作者のブログ4本で読む、AIと脆弱性報告の2026年](/topics/materials/curl-ai-vulnerability-reports-cannot-ignore/) — ちょうど裏返しの悩み。推定300億も導入されているソフトウェアでも、直す手は足りていない
 - [架空のnote記事を、AIに書かせて自分で読む ── ユエさんの4行のプロンプトと、鮭の切り身の展示](/topics/materials/yue-ai-fictional-note-article-prompt/) — こっちの「自分用」を、文章でやった例。書かせた人と読む人が同じなら、読者が何人いるかは問題にならない

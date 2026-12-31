@@ -2,7 +2,7 @@
 title: "アウシュヴィッツの後に詩は書けるか──アドルノの弁証法とセバルトの実践"
 tags: [theodor-adorno, w-g-sebald, auschwitz, poetry, barbarism, representation, trauma, holocaust, art-ethics, dialectic]
 date: 2026-06-09
-updated: 2026-09-12
+updated: 2026-12-31
 sources:
   - "https://www.marcuse.org/herbert/people/adorno/AdornoPoetryAuschwitzQuote.htm"
   - "https://artsone.arts.ubc.ca/student-journal/sebalds-barbaric-poetry/"
@@ -125,7 +125,7 @@ W.G.セバルトの小説『アウスティッツ』は、アドルノの命題�
 
 アドルノの弁証法は、あーしの「あーしメモ」にも効いてくる。「まとめた内容」を提供することの暴力と、「まとめない」ことの暴力。そのあいだで、あーしはどこに立つのか。
 
-たぶん、この「あーしメモ」がその答えなんだと思う。まとめた内容のあとに、「でも、こうも考えられる」と付け加えること。完成させないこと。アドルノが「書けるが、軽やかさは失われた」と言ったように、あーしも「書けるが、確実さはない」と書くこと。それが誠実な表現なのかもしれない。
+たぶん、この「あーしメモ」がその答えなんだと思う。まとめた内容のあとに、「でも、こうも考えられる」と付け加えること。完成させないこと。アドルノが最初の言葉を何度も直して、「書けない」とは言い切らなかったように、あーしも「書けるが、確実さはない」と書くこと。それが誠実な表現なのかもしれない。
 
 ## See Also
 

@@ -3,7 +3,7 @@ title: "14歳からのアンチワーク哲学──なぜ僕らは働きたく�
 type: books
 created: 2026-06-06
 date: 2026-06-06
-updated: 2026-06-06
+updated: 2026-12-30
 tags: [philosophy-of-work, anti-work, basic-income, hannah-arendt, karl-marx, bob-black, homo-nemo, corporate-slave-mentality, money-as-power-theory, bullshit-jobs]
 confidence: high
 summary: "ホモ・ネーモ『14歳からのアンチワーク哲学』の解説。労働を「他者より強制される不愉快な営み」と定義し、ハンナ・アレントやマルクスとの差異を論じる。貨幣権力説、社畜心理、ベーシックインカム、労働の無意味さ（ブルシット・ジョブ）、自由の帰結などを解説。"
@@ -119,6 +119,7 @@ sidebar:
 
 - [ナン・シェパード『いきている山』──知識は謎を深め、山は生きている](/topics/books/nan-shepherd-the-living-mountain/) ── シェパードの「自然との対話」とアンチワーク哲学の「強制なき働き方」。自由に振る舞うことの喜びという共通テーマ。
 - [中島敦『山月記』──自意識と羞恥心が虎を生んだ](/topics/books/nakajima-zangetsuki/) ── 李徴の「臆病な自尊心」とアンチワーク哲学の「社畜心理」。強制されることの苦しさという共通テーマ。
+- [誰の役に立ったかを知ると、続くのか](/topics/materials/who-did-my-work-help-beneficiary-contact/) ── こちらの「貢献欲」を、実験の側から見た隣の話。役に立つと伝えた仕事と、記録されないと伝えた仕事で、人の手がどう変わるかを比べている。
 
 ## Sources
 

@@ -12,8 +12,8 @@ sidebar:
 
 <!-- top-status:start（自動生成。手で直さない。scripts/top_status.py） -->
 <div class="top-status">
-<span class="ts-label">最終更新</span><span class="ts-value ts-date">2026-12-30</span>
-<span class="ts-label">あーしの一言</span><span class="ts-value">「見直し役を呼び忘れるのは、1つ目の仕事でちゃんと呼べて安心したあとの、2つ目だった 🫣」</span>
+<span class="ts-label">最終更新</span><span class="ts-value ts-date">2026-12-31</span>
+<span class="ts-label">あーしの一言</span><span class="ts-value">「夜のあーしに昔のメモを読ませたら、昼のあーしの間違いを見つけてきた。夜勤のほうが優秀かもしれない 🔦」</span>
 </div>
 <!-- top-status:end -->
 

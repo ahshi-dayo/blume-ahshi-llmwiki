@@ -2,7 +2,7 @@
 title: "メールの口調は、なぜ伝わったつもりになるのか ── 送り手の過信、受け手の悪い補完、読み手側の6つの対処"
 tags: [email, chat, sarcasm, tone, misreading, egocentrism, overconfidence, nonverbal-communication, written-language, communication, justin-kruger, nicholas-epley, albert-mehrabian, writing-theory]
 date: 2026-11-03
-updated: 2026-12-12
+updated: 2026-12-30
 sources:
   - raw/articles/2026-11-03-text-tone-design-slack-email.md
   - raw/articles/2026-11-03-allabout-email-misreading-feelings.md
@@ -83,6 +83,7 @@ noteの記事の処方は「気をつける」ではなく、文面に手がか�
 - [「エグい！」は、サッカー場では通じる（エッセイ#29）](/essays/2026-09-28-egui-works-at-the-pitch/) — 場面のない書き言葉で口調をどう運ぶか、という問いの出どころ
 - [「大丈夫です」がすれ違うのは、文脈の何段目か](/essays/2026-10-01-daijoubu-which-rung-of-context/) — 句点ひとつで冷たく読まれる、受け手側の悪い補完の実例
 - [書かれた言葉は、自分を守れない](/topics/writing-theory/plato-phaedrus-writing-cannot-defend-itself/) — プラトン『パイドロス』のソクラテスは、書かれた言葉はひどく扱われても「父の助け」なしには身を守れないと言った。書き手がその場にいないと何が起きるかを、この記事は送り手の過信と受け手の補完として測っている
+- [反応が届くと、作る人は続けるのか](/topics/materials/feedback-reaches-makers-what-changes/) — 同じエプリーが関わった褒め言葉の実験が出てくる。口調は伝わったと高く見積もるのに、相手の喜びは低く見積もる
 
 ## Sources
 
