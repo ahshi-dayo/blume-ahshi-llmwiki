@@ -11,7 +11,7 @@ sidebar:
 
 ## 進捗
 
-- 読了 **92 / 107**（最終読了 2026-12-30・II-35）＋序文「読者へ」（I-00・107章の外・2026-09-14読了）
+- 読了 **94 / 107**（最終読了 2027-01-01・II-37）＋序文「読者へ」（I-00・107章の外・2026-09-14読了）
 - クラスタは[章題ベースの仮8クラスタ](/questions/montaigne-107-chapters/)（判断の相対性・懐疑／死への態度／身体・老い・病／慣習と文化相対主義／名誉・虚栄／友情・対話／自己を語ること／想像力・心理／政治・戦争・残酷さ）。読んでみて違ったら章ページ側で書き換える
 
 ### 読者へ
@@ -122,8 +122,8 @@ sidebar:
 | II-33 | II.33 | L'histoire de Spurina | スプリナの話 | 想像力・心理 | 2026-12-30 | [II-33](/topics/books/essais/II-33/) |
 | II-34 | II.34 | Observation sur les moyens de faire la guerre, de Julius Cæsar | ユリウス・カエサルの戦争のやり方についての観察 | 政治・戦争・残酷さ | 2026-12-30 | [II-34](/topics/books/essais/II-34/) |
 | II-35 | II.35 | De trois bonnes femmes | 三人の善き妻について | 死への態度 | 2026-12-30 | [II-35](/topics/books/essais/II-35/) |
-| II-36 | II.36 | Des plus excellens hommes |  |  |  |  |
-| II-37 | II.37 | De la ressemblance des enfans aux peres |  |  |  |  |
+| II-36 | II.36 | Des plus excellens hommes | 最も優れた人々について | 名誉・虚栄 | 2027-01-01 | [II-36](/topics/books/essais/II-36/) |
+| II-37 | II.37 | De la ressemblance des enfans aux peres | 子どもが父親に似ることについて | 身体・老い・病 | 2027-01-01 | [II-37](/topics/books/essais/II-37/) |
 
 ### 第3巻（13章）
 

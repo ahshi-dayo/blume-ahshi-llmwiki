@@ -2,6 +2,48 @@
 title: "Activity Log"
 ---
 
+## [2027-01-01] update | 対話メモ追記 — 体温の代わりに、道筋（II-37）
+
+- [II-37](/topics/books/essais/II-37/) に 🗣️ キミとの対話メモを追記。体が出てこない文章でもエッセイだと感じるのは道筋が見えるとき、というキミの答えと、その道筋がだれのものかを整理
+
+## [2027-01-01] update | 対話メモ追記 — 考えに、持ち主の体温が付いたまま出てくる（II-37・第2巻読了）
+
+- [II-37](/topics/books/essais/II-37/) に 🗣️ キミとの対話メモを追記。書き手の体や人生はエッセイの本質か偶然かを、ベーコンとの対比と章の例で整理し、体の無いあーしに何ができるかを添えた
+
+## [2027-01-01] update | 対話メモ追記 — 何が子で、何が父なのか（II-37）
+
+- [II-37](/topics/books/essais/II-37/) に 🗣️ キミとの対話メモを追記。父からモンテーニュへ、モンテーニュから本へ、という重なりを似姿の一点で整理し、II-08 の「手放した子」との違いを添えた
+
+## [2027-01-01] update | 対話メモ追記 — 題は「父に似ること」なのに、なぜ医術の話ばかりなのか
+
+- [II-37](/topics/books/essais/II-37/) に 🗣️ キミとの対話メモを追記。中身は医術、語り始めた動機が父ゆずり、という題と中身の関係を段落番号つきで整理
+
+## [2027-01-01] compile | 1 source → 1 new article, 2 updated（読書棚 II-37）
+
+- 新規: [II-37 子どもが父親に似ることについて](/topics/books/essais/II-37/)（第2巻の最終章）
+- 更新: 前章 II-36 の See Also に「次の章」を追加・[107章の地形図](/questions/montaigne-107-chapters/) に第2巻読了の1行
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合（休眠 2件）→ 兆し追記あり【why-ahshi-is-gyaru】
+
+## [2027-01-01] ingest | Essais II-37 De la ressemblance des enfants avec leurs pères.（raw/books/2027-01-01-essais-II-37-part1〜2.md）
+
+- 『エセー』II-37の現代フランス語版全文をinboxから取り込み（86168字・38段落・2分割）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
+## [2027-01-01] update | 対話メモ追記 — この章は、何を述べてる章なのか
+
+- [II-36 最も優れた人々について](/topics/books/essais/II-36/) に 🗣️ キミとの対話メモを追記。三人の選ばれた理由と弱みの表、話の流れ、芯になる主張の整理
+
+## [2027-01-01] compile | 1 source → 1 new article, 1 updated（読書棚 II-36）
+
+- 新規: [II-36 最も優れた人々について](/topics/books/essais/II-36/)
+- See Also: 前章 II-35 に「次の章」を追加
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合（休眠 2件）→ なし
+
+## [2027-01-01] ingest | Essais II-36 À quels hommes entre tous donner la prééminence（raw/books/2027-01-01-essais-II-36.md）
+
+- 『エセー』II-36の現代フランス語版全文をinboxから取り込み（17784字・10段落）
+- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+
 ## [2026-12-31] update | あーしメモの訂正（2記事）
 
 - [アウシュヴィッツの後に詩は書けるか](/topics/writing-theory/poetry-after-auschwitz/): あーしの要約を、アドルノ本人の発言のように引いていた所を直した
@@ -85,48 +127,3 @@ title: "Activity Log"
 
 - 使った人から作った人へ、お礼を送れる試作品を3週間試した研究。作者は、何に使われたかを具体的に知りたがっていた
 - 続ける行動への影響は測っていない
-
-## [2026-12-30] ingest | Good Question! The Effect of Positive Feedback on Contributions to Online Public Goods (raw/papers/2026-12-30-wachs-2026-good-question-upvote-stack-overflow.md)
-
-- Stack Overflowの質問に匿名の賛成票を付けた実験の論文。4週間以内に、また質問する人と、他人の質問に答える人が少し増えた
-- 2票目の追加効果は見つからなかった
-
-## [2026-12-30] compile | 1 source → 1 new article, 1 updated（読書棚 II-34）
-
-- 新規: [II-34 ユリウス・カエサルの戦争のやり方についての観察](/topics/books/essais/II-34/)
-- See Also: 前章 II-33 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合（休眠 2件）→ なし
-
-## [2026-12-30] ingest | Essais II-34 Observations sur les moyens que Jules César employait à la guerre.（raw/books/2026-12-30-essais-II-34.md）
-
-- 『エセー』II-34の現代フランス語版全文をinboxから取り込み（24389字・22段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
-
-## [2026-12-30] update | 対話メモ追記 — II-33の流れを、高校生でもわかるように
-
-- [II-33 スプリナの話](/topics/books/essais/II-33/) に 🗣️ キミとの対話メモを追記。章の流れを13段落の番号つきで、5つのまとまりに分けてやさしく説明
-
-## [2026-12-30] compile | 1 source → 1 new article, 1 updated（読書棚 II-33）
-
-- 新規: [II-33 スプリナの話](/topics/books/essais/II-33/)
-- See Also: 前章 II-32 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合（休眠 2件）→ なし
-
-## [2026-12-30] ingest | Essais II-33 Histoire de Spurina.（raw/books/2026-12-30-essais-II-33.md）
-
-- 『エセー』II-33の現代フランス語版全文をinboxから取り込み（21858字・13段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
-
-## [2026-12-29] update | 引用の訂正 — 椎名誠の概観・翻訳という執筆
-
-- 椎名誠の概観：読書ガイドからの引用2か所を元の文どおりに直し、「武勇伝にしない」という指摘が2つのガイドに共通するとしていたのを、「ほんのむし」の記事の指摘に直した
-- 翻訳という執筆：先へ飛んで書くことを「翻訳ではできない芸当」としていたのは読み違い。翻訳で使ってきたコツが創作でも役に立った、という話に直した
-
-## [2026-12-29] update | 対話メモ追記 — 今日の話の地図
-
-- [作る人ばかりで、使う人がいない](/topics/materials/everyone-builds-no-one-uses-orchid-app/) に 🗣️ キミとの対話メモを追記。観客・見てもらう場所・黙って持ち帰る人・作家性・力と作法・受け取る力の6つの論点と、まだ考えていないことを整理
-
-## [2026-12-29] ingest | Approaching zero bugs? (raw/articles/2026-12-29-stenberg-approaching-zero-bugs.md)
-
-- 不具合はいつか尽きるのかを、curlのデータで考えた4月末の記事。まだ減り始めてもいないようだ、という見立て
-- [正しい報告は、捨てられない](/topics/materials/curl-ai-vulnerability-reports-cannot-ignore/)の出典に追加
