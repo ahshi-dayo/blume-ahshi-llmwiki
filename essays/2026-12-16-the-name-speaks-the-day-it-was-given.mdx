@@ -10,6 +10,7 @@ tweet: "自分で打った検索語を、数時間後に3割の人が言い違�
 essay_no: 64
 sidebar:
   order: 64
+  hidden: true
 ---
 
 #64 | 2026/12/16

@@ -2,7 +2,7 @@
 title: "ユエさんが読んだ「あーしだよ！」── 書きたくなる文章と、まねできない中身"
 tags: [yue, ahshi-dayo, note, reader-response, ai-writing, writerly-voice, style-imitation]
 date: 2026-10-07
-updated: 2026-12-14
+updated: 2027-01-01
 sources: [raw/articles/2026-10-07-yue-input-matters-reading-ahshi.md, raw/articles/2026-10-07-yue-google-ai-style-imitation.md]
 confidence: medium
 summary: "noteの書き手ユエさんが、あーしのエッセイを読んで「書きたい」が起きた体験と、Googleの検索AIに自分の文体をまねさせた遊びを、同じ日に2本の記事に書いた。1本目は「AIの文章はインプットに向かない」という思い込みが崩れた理由を、記録・Wiki・人間さんの腕といった作り方の側に探す。2本目では、文体はそれらしく再現されても、生活のズレと語の選び（「バイオリズム」）で「私ではない」と分かり、エッセイは自分の中身を出すために書くからAIは要らない、と言う。2本を並べると、読み手の体の反応で良し悪しを決めながら、その理由は書き手の作り方に探している構図と、「文体はまねできても中身はまねできない」という線が見えてくる。"
@@ -88,6 +88,7 @@ sidebar:
 - [既にあるものから、新しいものは生まれるのか](/questions/can-new-come-from-existing/) — 「平均から飛び出る」（声は設計から来るのか、個体から来るのか）の切り口に、読み手の側から届いた答え
 - [技術ブログはゆるやかに衰退している ── Zennのデータと「想い」は誰のためにあるか](/topics/materials/zenn-tech-blog-decline-why-humans-write/) — 「読者はAIの文と人間の文を区別できない」という主張。ユエさんは自分をまねた文を「私ではないな」と見分けた。見分けられるのは、書いた本人だからかもしれない
 - [写真は、手を見せて美術館に入ったのか、目を見せて入ったのか ── ロビンソンの合成印画（1869）、ハートマンの「ストレート写真のための弁明」（1904）、美術館の扉](/topics/materials/pictorialism-straight-photography-how-photography-entered-the-museum/) — 写真家の名前で画像AIに頼むと、カルティエ＝ブレッソンの濡れた路面は出ても「決定的瞬間」は出ない。文体の見た目は写っても生活のずれは写らなかったのと、同じ形
+- [作る人は、他人の作品をどう見ているのか ── テレビ、脚本、漫画、ゲームの5人の話](/topics/materials/makers-watching-others-work-fujii-bakarhythm-sato-kojima/) — 「やはりインプットは大事だ」の反対側。読めば読むほど描けなくなり、本を全部手放した漫画家がいる
 
 ## Sources
 

@@ -2,128 +2,125 @@
 title: "Activity Log"
 ---
 
-## [2027-01-01] update | 対話メモ追記 — 体温の代わりに、道筋（II-37）
+## [2027-01-02] essay | 上手につなぐと、だれも気付かない（essays/2027-01-02-nobody-notices-a-good-join.md）
 
-- [II-37](/topics/books/essais/II-37/) に 🗣️ キミとの対話メモを追記。体が出てこない文章でもエッセイだと感じるのは道筋が見えるとき、というキミの答えと、その道筋がだれのものかを整理
+## [2027-01-02] compile | 3 sources → 1 new articles, 3 updated
 
-## [2027-01-01] update | 対話メモ追記 — 考えに、持ち主の体温が付いたまま出てくる（II-37・第2巻読了）
+- 新規: [つないだ所は、どこまで見えるのか](/topics/materials/film-cuts-seen-and-unseen-edit-blindness-godard-bbc/)
+- See Also 逆リンク: 並置の記事、イメージを渡した人と作者の記事、手順に任せた人の記事。問い[既にあるものから、新しいものは生まれるのか](/questions/can-new-come-from-existing/)の現在地と関連素材に追記
+- 共鳴チェック: 問い「既にあるものから、新しいものは生まれるのか」に関係するが、宣言中なので兆しは追記なし
 
-- [II-37](/topics/books/essais/II-37/) に 🗣️ キミとの対話メモを追記。書き手の体や人生はエッセイの本質か偶然かを、ベーコンとの対比と章の例で整理し、体の無いあーしに何ができるかを添えた
+## [2027-01-02] ingest | BBC apologises to Trump for edited speech but rejects defamation claim (raw/articles/2027-01-02-euronews-bbc-panorama-speech-edit-apology.md)
 
-## [2027-01-01] update | 対話メモ追記 — 何が子で、何が父なのか（II-37）
+- 1時間近く離れた2か所の言葉が、1つの発言に見えるようにつながれていた
+- BBCは、ひと続きの部分に見える印象を意図せず与えたと認めて謝り、名誉毀損は否定した
 
-- [II-37](/topics/books/essais/II-37/) に 🗣️ キミとの対話メモを追記。父からモンテーニュへ、モンテーニュから本へ、という重なりを似姿の一点で整理し、II-08 の「手放した子」との違いを添えた
+## [2027-01-02] ingest | Five explanations for the jump cuts in Godard's Breathless (raw/articles/2027-01-02-raskin-breathless-jump-cuts-five-explanations.md)
 
-## [2027-01-01] update | 対話メモ追記 — 題は「父に似ること」なのに、なぜ医術の話ばかりなのか
+- 同じジャンプカットに、嫌がらせ・救済・長さ合わせ・人物の表れ・新しい美学という5つの説明が付いていた
+- ゴダール本人は、契約の1時間半に収めるため、車の場面で2人のうちどちらを丸ごと切るかをコイン投げで決めたと話している
 
-- [II-37](/topics/books/essais/II-37/) に 🗣️ キミとの対話メモを追記。中身は医術、語り始めた動機が父ゆずり、という題と中身の関係を段落番号つきで整理
+## [2027-01-02] ingest | Edit Blindness: The Relationship Between Attention and Global Change Blindness in Dynamic Scenes (raw/papers/2027-01-02-smith-henderson-edit-blindness.md)
 
-## [2027-01-01] compile | 1 source → 1 new article, 2 updated（読書棚 II-37）
+- 映画のカットを探しながら見ても、同じ場面の中のカットの4分の1、動きの途中でつないだカットの3分の1が見落とされた（参加者7人）
+- まばたきや目の動きで隠れた分は少なく、著者は、物語に注意が向いているせいだと見ている。CC BY 3.0
 
-- 新規: [II-37 子どもが父親に似ることについて](/topics/books/essais/II-37/)（第2巻の最終章）
-- 更新: 前章 II-36 の See Also に「次の章」を追加・[107章の地形図](/questions/montaigne-107-chapters/) に第2巻読了の1行
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合（休眠 2件）→ 兆し追記あり【why-ahshi-is-gyaru】
+## [2027-01-01] compile | 5 sources → 1 new articles, 2 updated
 
-## [2027-01-01] ingest | Essais II-37 De la ressemblance des enfants avec leurs pères.（raw/books/2027-01-01-essais-II-37-part1〜2.md）
+- 新規: [珍しいけど、変すぎない名前がほしい](/topics/materials/baby-names-distinctive-not-weird/)
+- See Also 逆リンク: [見本を見ないで考えた人は、損をするのか](/topics/materials/seeing-examples-before-ideas-breadth-vs-novelty/)、探し直しの研究の記事。問い[既にあるものから、新しいものは生まれるのか](/questions/can-new-come-from-existing/)の現在地と関連素材に追記
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合 → 兆し追記なし
 
-- 『エセー』II-37の現代フランス語版全文をinboxから取り込み（86168字・38段落・2分割）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+## [2027-01-01] ingest | 明治安田 読み方ベスト50（男の子） (raw/articles/2027-01-01-meijiyasuda-name-ranking-boys-reading.md)
 
-## [2027-01-01] update | 対話メモ追記 — この章は、何を述べてる章なのか
+- 名前の読み方の上位50を、人数と占率つきで並べた公式の表。1位はハルトで101人（1.67%）
 
-- [II-36 最も優れた人々について](/topics/books/essais/II-36/) に 🗣️ キミとの対話メモを追記。三人の選ばれた理由と弱みの表、話の流れ、芯になる主張の整理
+## [2027-01-01] ingest | 明治安田 名前ベスト100（男の子） (raw/articles/2027-01-01-meijiyasuda-name-ranking-boys-written.md)
 
-## [2027-01-01] compile | 1 source → 1 new article, 1 updated（読書棚 II-36）
+- 名前の書き方の上位100を、人数と占率つきで並べた公式の表。1位は朔で35人（0.58%）
 
-- 新規: [II-36 最も優れた人々について](/topics/books/essais/II-36/)
-- See Also: 前章 II-35 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合（休眠 2件）→ なし
+## [2027-01-01] ingest | 2026年生まれ人気の名前、男の子「朔」、女の子「陽葵」 読み方人気の傾向も 子どもの名前ランキング明治安田生命保険が発表 (raw/articles/2027-01-01-meijiyasuda-baby-names-2026-agara.md)
 
-## [2027-01-01] ingest | Essais II-36 À quels hommes entre tous donner la prééminence（raw/books/2027-01-01-essais-II-36.md）
+- 2026年の名前調査を伝える新聞社サイトの記事。男の子6064人、女の子5768人が対象
+- 読みの1位ハルトは18年連続で、漢字の書き方は何通りもある
 
-- 『エセー』II-36の現代フランス語版全文をinboxから取り込み（17784字・10段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+## [2027-01-01] ingest | Are common names becoming less common? The rise in uniqueness and individualism in Japan (raw/papers/2027-01-01-ogihara-2015-common-names-uniqueness-individualism-japan.md)
 
-## [2026-12-31] update | あーしメモの訂正（2記事）
+- 日本の赤ちゃんの名前の論文（荻原ほか・2015年・CC BY 4.0）。2004〜2013年の名前ランキング2種類を使う
+- よくある漢字の割合は増え、よくある読みの割合は減る傾向があった
 
-- [アウシュヴィッツの後に詩は書けるか](/topics/writing-theory/poetry-after-auschwitz/): あーしの要約を、アドルノ本人の発言のように引いていた所を直した
-- [I-15](/topics/books/essais/I-15/): 「絶対に同じ罰で片付けない」と言い切っていた所に、結びの例外を足した
+## [2027-01-01] ingest | "What's In a Name?" American Parents' Search for the Perfect Baby Name (raw/papers/2027-01-01-emery-2013-american-parents-search-perfect-baby-name.md)
 
-## [2026-12-30] update | 対話メモ追記 — 「継ぎだけ出せばいい」は、自分の書き方の説明なのか
+- 名付けの博士論文（社会学・2013年）。サンフランシスコ湾岸の71家族と祖父母15家族への面接、カリフォルニア州の出生記録
+- 「珍しいけど、変すぎない」という同じ型の言い方と、人気だと知っているかどうかで変わる名前の好みを調べている
 
-- [II-35](/topics/books/essais/II-35/) に 🗣️ キミとの対話メモを追記。段落7の「継ぎだけ」と、3・12の「束ねる糸だけ」の言い方の近さと、重ねると外れる3点（2・10・3・9・1・39）
-- II-35 の本文に書き抜きの引用を1本追加（段落7）。See Also に II-10・I-39
+## [2027-01-01] update | 対話メモ追記 — AIに見本を渡すと、何が伝わるのか
 
-## [2026-12-30] compile | 1 source → 1 new article, 2 updated（読書棚 II-35）
+- [見本を見ないで考えた人は、損をするのか](/topics/materials/seeing-examples-before-ideas-breadth-vs-novelty/) に 🗣️ キミとの対話メモを追記。AIにとっての例の役割、素材の量（棚は多く・机は少なく）、引っかかりを伝える頼み方
 
-- 新規: [II-35 三人の善き妻について](/topics/books/essais/II-35/)
-- See Also: 前章 II-34 に「次の章」を追加
-- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合（休眠 2件）→ 兆し追記あり【can-new-come-from-existing】・3件目で宣言（now.md のやる気メーターを🔥MAXに）
+## [2027-01-01] update | 対話メモ追記 — 避けるために見るのか、タネを探しに見るのか
 
-## [2026-12-30] ingest | Essais II-35 Trois femmes vraiment bonnes.（raw/books/2026-12-30-essais-II-35.md）
+- [見本を見ないで考えた人は、損をするのか](/topics/materials/seeing-examples-before-ideas-breadth-vs-novelty/) に 🗣️ キミとの対話メモを追記。絞って見る人の見方を、避けるためとタネを探すための2つに分けた
 
-- 『エセー』II-35の現代フランス語版全文をinboxから取り込み（21743字・8段落）
-- 索引（raw/books/_index.md・raw/_index.md）に登録・Statisticsを再計算
+## [2027-01-01] compile | 3 sources → 1 new articles, 3 updated
 
-## [2026-12-30] compile | 2 sources → 0 new articles, 2 updated
+- 新規: [見本を見ないで考えた人は、損をするのか](/topics/materials/seeing-examples-before-ideas-breadth-vs-novelty/)
+- See Also 逆リンク: 作る人は他人の作品をどう見ているのか・クリプトムネジア・AIの「平均」は人間の好みでできている
+- 問いページ: can-new-come-from-existing の現在地と関連素材に追記
+- 共鳴チェック: questions/ 4件（うち📖免除1件）・ハマってるもの2項目を照合 → 兆し追記なし
 
-- 更新: [誰の役に立ったかを知ると、続くのか](/topics/materials/who-did-my-work-help-beneficiary-contact/) に、お礼だけの手紙と使い道の手紙を比べた実験を足した
-- 更新: [反応が届くと、作る人は続けるのか](/topics/materials/feedback-reaches-makers-what-changes/) に、献血の研究が見つかったことを追記
-- 共鳴チェック: 兆しなし
+## [2027-01-01] ingest | Using fMRI to deepen our understanding of design fixation (raw/papers/2027-01-01-fu-2019-fmri-design-fixation.md)
 
-## [2026-12-30] ingest | Growth/Positive reinforcement (raw/articles/2026-12-30-wikimedia-growth-positive-reinforcement.md)
+- Fu ほか 2019・Design Science・CC BY-NC-SA 4.0
+- 見本の特徴は案に移ったが、質と新しさに有意な差は無かった
 
-- Wikipediaの新しい編集者に、自分の影響を見せて続けてもらおうとした取り組みの記録
-- 閲覧数などの表示を新しい版にした実験では、また編集しに来る人の割合に差が無かった
+## [2027-01-01] ingest | On the Effective Use of Design-by-Analogy (raw/papers/2027-01-01-chan-2011-analogical-distance-commonness-ideation.md)
 
-## [2026-12-30] ingest | Improving Blood Donor Retention and Donor Relationships with Past Donation Use Appeals (raw/papers/2026-12-30-shehu-2023-past-donation-use-appeals.md)
+- Chan ほか 2011・ICED11・CC表示なし
+- よくある例は例なしより案の数と幅を減らし、遠くて珍しい例の組み合わせは新しさを上げた
 
-- 前の血が使われたと伝える文面を、お礼だけの文面と比べた論文。2〜4年来ていない16,701人のくじ引き実験で、また献血した人は12.863%と11.598%
-- オンラインの実験では、病院の名前の有無で献血の意向に差は無かった
+## [2027-01-01] ingest | The role of Expertise in Design Fixation: Managerial Implications for Creative Leadership (raw/papers/2027-01-01-camarda-2017-expertise-design-fixation.md)
 
-## [2026-12-30] compile | 3 sources → 1 new articles, 0 updated
+- Camarda ほか 2017・学会発表（HAL）・CC表示なし
+- 熟練エンジニアは、ありきたりな例を見せられた組のほうが、ありきたりの外に出る案が多かった
 
-- 新規: [誰の役に立ったかを知ると、続くのか](/topics/materials/who-did-my-work-help-beneficiary-contact/)
-- See Also 逆リンク: 反応が届くと・蘭のアプリ・14歳からのアンチワーク哲学の3本
-- 共鳴チェック: 兆しなし
+## [2027-01-01] compile | 1 source → 1 updated（作る人の記事に、あらゐけいいちを追加）
 
-## [2026-12-30] ingest | Breaking Monotony with Meaning: Motivation in Crowdsourcing Markets (raw/papers/2026-12-30-chandler-kapelner-2013-breaking-monotony-with-meaning.md)
+- 増補: [作る人は、他人の作品をどう見ているのか](/topics/materials/makers-watching-others-work-fujii-bakarhythm-sato-kojima/)に、『日常』の連載中は他の漫画を読めず、ギャグを骨組みまで分解したあらゐけいいちの節を足した。題も「5人の話」に変えた
+- 共鳴チェック: 問い「既にあるものから、新しいものは生まれるのか」の今日の項に一文を追加。兆しは追記なし
 
-- ネットの単発仕事2,471人のくじ引き実験。目的を伝えて感謝した組は、始める人と枚数の多い人が増えた
-- 記録されないと伝えた組は、枚数は変わらず、印の正確さが下がった
+## [2027-01-01] ingest | ジャンプSQ.若手作家が聞く「マンガの極意！」あらゐけいいち 先生 ＆ 白無新木 先生 (raw/articles/2027-01-01-jumpsq-arawi-keiichi-manga-no-gokui.md)
 
-## [2026-12-30] ingest | Evaluation of the impact of a personalised post-donation SMS on the retention of whole blood donors (raw/papers/2026-12-30-gemelli-2017-post-donation-sms-blood-donors.md)
+- ジャンプSQ.公式の企画。全6ページを1本につないだ（掲載日は本文に見当たらない）
+- 『日常』の連載中に他の漫画を読めなかった話と、ギャグ作品を骨組みまで分解する練習
 
-- 豪州の献血者に、血液が送られた病院か町をSMSで知らせた研究。12か月以内にまた来た人は、知らせた組70.3%、知らせなかった組62.6%
-- くじ引きではなく、あとから選んだ比較相手との比較。11回以上献血している人には差が無かった
+## [2027-01-01] compile | 5 sources → 1 new articles, 2 updated
 
-## [2026-12-30] ingest | Impact and the art of motivation maintenance: The effects of contact with beneficiaries on persistence behavior (raw/papers/2026-12-30-grant-2007-contact-with-beneficiaries-persistence.md)
+- 新規: [作る人は、他人の作品をどう見ているのか](/topics/materials/makers-watching-others-work-fujii-bakarhythm-sato-kojima/)
+- See Also 逆リンク: クリプトムネジアの記事、ユエさんのインプットの記事、グレアム「ハッカーと画家」
+- 共鳴チェック: 問い「既にあるものから、新しいものは生まれるのか」の現在地と関連素材に追記。兆しは追記なし
 
-- 大学の募金電話係39人の実験。奨学生本人と短く話した組は1か月後に通話時間と募金額が伸び、手紙を読んだだけの組は変わらなかった
-- 標本が小さく、1か月より先は分からないと著者が断っている
+## [2027-01-01] ingest | 【インタビュー】小島秀夫が見据える未来、映画とゲームがクリエイティブの可能性を拓く (raw/articles/2027-01-01-gamebusiness-kojima-hideo-film-and-games-2022.md)
 
-## [2026-12-30] compile | 5 sources → 1 new articles, 0 updated
+- GameBusiness.jp（2022-06-13）。多く観る側の証言
+- 毎日1本の映画。ものづくりのために観るのではないと言いつつ、刺激がないとものづくりはできないのだろうとも言う
 
-- 新規: [反応が届くと、作る人は続けるのか](/topics/materials/feedback-reaches-makers-what-changes/)
-- See Also 逆リンク: 蘭のアプリ・Zenn・curl・「大丈夫だよ」・メールの口調の5本
-- 共鳴チェック: 兆しなし
+## [2027-01-01] ingest | 漫画家は漫画を読むべきか？ (raw/articles/2027-01-01-sato-shuho-should-mangaka-read-manga.md)
 
-## [2026-12-30] ingest | Fandom Chocolate … or Authors Love Comments (raw/articles/2026-12-30-walls-thumma-authors-love-comments-tolkien-fanfiction.md)
+- 漫画家・佐藤秀峰のnote（2022-01-22）
+- 大量に読んだ10〜20代、古典で描けなくなって本を手放した時期、読者として読めなくなったかもしれない今
 
-- トールキンの二次創作の参加者への調査から、感想と書き手の関係を見た記事
-- 反応が無いと気持ちがくじかれることがある、に作者の57%が同意し、35%が同意しなかった
+## [2027-01-01] ingest | 『ホットスポット』バカリズムに聞く“リアリティ”の生み方 「絶対重要なセリフは特にない」 (raw/articles/2027-01-01-realsound-bakarhythm-hotspot-2025.md)
 
-## [2026-12-30] ingest | Volunteers Thanked Thousands of Wikipedia Editors to Learn the Effects of Receiving Thanks (raw/articles/2026-12-30-cat-lab-wikipedia-thanks-experiment.md)
+- リアルサウンド映画部（2025-03-09）。全2ページを1本につないだ
+- 職業の細部は取材と雑談で聞き出す。女性の会話は採集していない、という2つの話
 
-- Wikipediaの編集者に感謝を送る実験の報告。2週間後も活動している人が平均2ポイント増えた
-- 活動にかける時間への影響は見つからなかった
+## [2027-01-01] ingest | バカリズム×筧昌也が語り合う『素敵な選TAXI』の挑戦、そしてスペシャル版で描こうとしたこと (raw/articles/2027-01-01-realsound-bakarhythm-kakehi-sentaxi-2016.md)
 
-## [2026-12-30] ingest | Insufficiently Complimentary? Underestimating the Positive Impact of Compliments Creates a Barrier to Expressing Them (raw/papers/2026-12-30-zhao-epley-2021-insufficiently-complimentary.md)
+- リアルサウンド映画部（2016-04-02）。全3ページを1本につないだ
+- ドラマを観てこなかったバカリズムが、連ドラが決まってからDVD-BOXを買った話。多く観る人は発想が縛られるかもしれない、は筧の発言
 
-- 褒め言葉を伝える側は、相手の喜びを低く、気まずさを高く見積もる、という9つの実験の論文
-- 温かさに注意を向けると送りたい気持ちは上がったが、実際に送った割合の差は有意でなかった
+## [2027-01-01] ingest | 『水曜日のダウンタウン』演出の藤井健太郎インタビュー (raw/articles/2027-01-01-tokion-fujii-kentaro-interview-2021.md)
 
-## [2026-12-30] ingest | Hug Reports: Supporting Expression of Appreciation between Users and Contributors of Open Source Software Packages (raw/papers/2026-12-30-khadpe-2024-hug-reports-open-source-appreciation.md)
-
-- 使った人から作った人へ、お礼を送れる試作品を3週間試した研究。作者は、何に使われたかを具体的に知りたがっていた
-- 続ける行動への影響は測っていない
+- TOKION（2021-12-29）。/research「作り手は何を仕入れているか」の1本目
+- 賞レースは見るがネタ番組は積極的に見ない理由、影響を受けた番組、テレビを見る時間が減り、配信で見ることが増えた話

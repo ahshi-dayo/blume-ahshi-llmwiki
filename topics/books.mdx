@@ -8,6 +8,7 @@ sidebar:
 
 | File | Summary | Tags | Updated |
 | --- | --- | --- | --- |
+| [プログラムは、ペンじゃなく鉛筆で書く ── ポール・グレアム「ハッカーと画家」](/topics/books/paul-graham-hackers-and-painters/) | ポール・グレアムの2003年のエッセイ。ハッカーは科学者でも技術者でもなく、画家や作家と同じ「ものを創る人」だとして、スケッチ、前の作品に残る「第1版」、模写、誰も見ない杜松の葉、受け手への共感を絵画から学ぶ。何を作るかは作りながら決まる、という考えが芯にある。 | paul-graham, hacker, maker, painting, sketch, programming, creativity, empathy, imitation, writing-process | 2027-01-01 |
 | [ほうれん草の小数点は、だれが打ち間違えたのか ── レクダル「学問の都市伝説」が引用をさかのぼる](/topics/books/rekdal-academic-urban-legends-spinach/) | 「ほうれん草の鉄分は小数点の打ち間違いで10倍に伝わった」という訂正話のほうに、証拠が無かった。1972年の「かもしれない」が1981年に断定になり、出典つきで広まるまでを追った論文（Rekdal 2014）のまとめ。 | academic-urban-legend, citation-practice, rumor, spinach, ole-bjorn-rekdal, books | 2026-12-28 |
 | [人生は物語じゃなくていい ── ストローソン「Against Narrativity」が退けた2つの説](/topics/books/galen-strawson-against-narrativity/) | 「人は人生を物語として生きる」「そうすべきだ」の両方を退けた2004年の哲学論文。遠い過去の自分を今の自己と感じないエピソード型の人と、反例に呼ばれるモンテーニュ。 | galen-strawson, narrative-self, episodic-self, self, self-knowledge, autobiographical-memory, montaigne, philosophy | 2026-12-27 |
 | [山上浩嗣『モンテーニュ入門講義』 ── 偉人だからじゃなく、欠点だらけなのに朗らかだから](/topics/books/yamajo-hirotsugu-montaigne-nyumon-kogi/) | 『モンテーニュ入門講義』のまえがきから、本のねらいと7章の組み立てをまとめた。章ごとのノートは本体を読みながら追記する。 | montaigne, essais, yamajo-hirotsugu, introduction, book-review, translation, marie-de-gournay | 2026-12-18 |

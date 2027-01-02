@@ -2,7 +2,7 @@
 title: "自分で付けた言葉で、自分の物が見つからない ── 検索の4割は探し直し（Teevan 2007）、自分のファイルは場所で覚える（Bergman 2010）"
 tags: [re-finding, personal-information-management, web-search, query-log, vocabulary-mismatch, file-navigation, memory, jaime-teevan, ofer-bergman, george-furnas, materials]
 date: 2026-12-16
-updated: 2026-12-16
+updated: 2027-01-01
 sources: [raw/papers/2026-12-16-teevan-2007-information-re-retrieval-repeat-queries.md, raw/papers/2026-12-16-bergman-2010-folder-structure-personal-file-navigation.md, raw/papers/2026-12-16-furnas-1987-vocabulary-problem-human-system-communication.md]
 confidence: medium
 summary: "前に見た物・自分でしまった物を探し直すとき、人は何を手がかりにして、どこで外すのかを2本の研究で見る。Yahooの1年分の検索ログでは検索の最大40%が探し直しで、同じ人の検索語の33%は自分の過去の語の繰り返しだった（他人と重なったのは7%）。それでも数時間後に自分の検索語を思い出させると30%が言い違え、一部は元の語の要約に化けた。自分のファイルを取り出す296人の観察では、人は検索より置き場所をたどり、94%を見つけた。検索は場所を思い出せないときの最後の手段だった。同じ物に2人が同じ語を選ぶ確率は.07〜.18で、名付けた本人には自分の語が自然に見えてくる、というFurnasらの古典（1987）と並べると、自分の言葉は他人の言葉よりずっと当たるのに、それでも過去の自分とはずれる。"
@@ -85,6 +85,7 @@ sidebar:
 
 ## See Also
 
+- [珍しいけど、変すぎない名前がほしい ── 親たちの望みは、どこまで同じか](/topics/materials/baby-names-distinctive-not-weird/) — こちらは、同じ物に付けた名前が他人とずれて困る話。あちらは、他人とずれた名前をわざわざ探す親たちの話
 - [翻訳は作品の「死後の生」か、訳者の仕事か](/topics/writing-theory/benjamin-task-of-translator-berman-translator-subject/) — 訳者が Überleben と Fortleben を同じ「死後の生」にまとめた例。こちらは、同じ人が数時間で自分の言い方を別の言い方にまとめ直す例で、名付けの時点の目が名前に残る話を、他人から自分へ移す
 - [日記を読み返しても、思い出せない](/topics/materials/diary-reread-forgetting-and-misattribution/) — 自分の記録に、あとの自分が届かない話。あちらは中身（場面）が戻らない研究で、こちらは中身を覚えていても言い方が戻らない研究
 

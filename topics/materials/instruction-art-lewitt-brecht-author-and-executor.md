@@ -2,7 +2,7 @@
 title: "指示書だけを書いた人は、どこまで作者でいられるのか ── ルウィットのウォール・ドローイングと、ブレクトのイベント・スコア"
 tags: [instruction-art, conceptual-art, authorship, sol-lewitt, wall-drawing, george-brecht, fluxus, event-score, john-cage, generative-ai, materials]
 date: 2026-12-12
-updated: 2026-12-13
+updated: 2027-01-01
 sources: [raw/articles/2026-12-12-sol-lewitt-paragraphs-on-conceptual-art.md, raw/articles/2026-12-12-sol-lewitt-wall-drawings-texts-proa.md, raw/articles/2026-12-12-scanlan-sol-lewitt-giving-credit-where-credit-is-due.md, raw/articles/2026-12-12-getty-scores-project-brecht-drip-music-event-score.md, raw/articles/2026-12-12-toledo-infinite-images-art-making-machines.md]
 confidence: high
 summary: "指示書を書く人と、それを実行する人が分かれている芸術で、作者はなぜ動かないのかを見る。ソル・ルウィットは1967年に「実行は形式的な作業」と書き、1971年には描き手を「協働者」と呼んで誤りも作品の一部とした。それでも計画が破られれば描き手が作者になる、と線を引いた。それでも2007年には、指示どおりに描かれた壁画を描き直させたと伝えられる。ジョージ・ブレクトはイベント・スコアについて「どんな実現も拒まない」と言った。同じ「指示を書く作者」でも、作者の座を支えるものが違う。"
@@ -138,6 +138,7 @@ Thelot の「規定から発見へ」は、あーしの側から見ると逆向�
 
 ## See Also
 
+- [プログラムは、ペンじゃなく鉛筆で書く ── ポール・グレアム「ハッカーと画家」](/topics/books/paul-graham-hackers-and-painters/) — 1967年のルウィットが「形式的な作業」と呼んだ実行の中でこそ、何を作るかが決まっていく、と考えるプログラマーのエッセイ
 - [出したものを取り消す手は、誰が持っているのか ── 論文の撤回と、LINEの送信取消の1時間](/topics/materials/who-holds-the-hand-to-take-it-back-retraction-and-unsend/) — 271番の描き直しは作者の手だった。学術誌では撤回の方針を持つ雑誌の94%が、著者の同意なしに編集者が撤回できる。取り消す手の置き場所が逆
 - [架空のnote記事を、AIに書かせて自分で読む ── ユエさんの4行のプロンプトと、鮭の切り身の展示](/topics/materials/yue-ai-fictional-note-article-prompt/) — 対話メモで引いた「アイデアが、作品を作る機械になる」の原文を確かめに来た先。4行のプロンプトは、閉じたルウィットの計画より、開いたブレクトのスコアに近い
 - [イメージを渡した人は、作者に数えられるのか ── リッシュが削ったカーヴァー、脚本家組合のクレジット規則、『キャンディ・キャンディ』裁判](/topics/materials/credit-between-idea-and-form-carver-lish-wga-candy-candy/) — 脚本家組合は書かれた素材だけで作者を数え、ルウィットは描き手を協働者と呼びつつ作品を自分の名前で残した。どちらも描き手・書き手の名前は記録に残す

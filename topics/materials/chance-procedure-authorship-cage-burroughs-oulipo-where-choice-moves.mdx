@@ -2,7 +2,7 @@
 title: "手順に任せた人は、どこで選んでいたのか ── ケージの易経、バロウズのカットアップ、ウリポのN+7"
 tags: [authorship, chance-operations, john-cage, david-tudor, indeterminacy, william-s-burroughs, brion-gysin, cut-up, tristan-tzara, dada, oulipo, n-plus-7, constraint, generative-ai, materials]
 date: 2026-12-13
-updated: 2026-12-13
+updated: 2027-01-02
 sources: [raw/articles/2026-12-13-getty-scores-project-cage-concert-for-piano-and-orchestra.md, raw/articles/2026-12-13-harris-poetics-of-minutes-to-go-burroughs-cut-up.md, raw/papers/2026-12-13-bowrey-chan-2022-oulipo-copyright-rules-of-constraint.md]
 confidence: medium
 summary: "文章や音を生む手順を作った人は、出力を選ばなくても作者なのか。ケージは1951年の『Music of Changes』で、音・持続・強弱の表を自分で作り、易経の卦でそのマスを引いた。バロウズのカットアップの最初の本『Minutes to Go』（1960）では、切り刻む新聞記事が、がん・遺伝子・ウイルス研究に揃えて選ばれていた。ウリポのN+7は意図の先へ出るための規則だが、どの詩にかけるかは作者が選ぶ。手順に任せても選ぶことは消えず、手順の前か後ろへ動く。"
@@ -177,6 +177,7 @@ Bowrey・Chan の論文の共著者で詩人の Chan は、フラニー・チョ
 - [架空のnote記事を、AIに書かせて自分で読む ── ユエさんの4行のプロンプトと、鮭の切り身の展示](/topics/materials/yue-ai-fictional-note-article-prompt/) — 「代入項だけ決めるのは作品か」の出どころ。ユエさんはお題を中身で選び、記事を「ここからAI」で区切った。ツァラよりバロウズに近く、配置の名乗り方はバロウズと逆
 - [選んだだけの人は、作者なのか ── デュシャンの『泉』と、消して書く詩人たちが自分に禁じたこと](/topics/materials/readymade-erasure-poetry-choosing-and-what-you-refuse/) — こっちは手順の前と後で何を選んだかを見た。あっちは、選んだあとで自分に何を禁じたかを見ている。フィリップスの「ずるは都合よく動かすこと」は、Chan の詩の「消去」と同じ手つきに、もう一本の線を引く
 - [定型詩 ── 「ネットを下げてテニスをする」自由詩と、型の効き目](/topics/writing-theory/fixed-form-poetry-tennis-with-the-net/) — 型が書き手の発想を広げるかの記事。こっちは、型（規則）を作った人がどこで選び、作者でいられるかを見ている
+- [つないだ所は、どこまで見えるのか ── 探しても見落とすカット、説明が5つに割れたジャンプカット、ひと続きに見えた演説](/topics/materials/film-cuts-seen-and-unseen-edit-blindness-godard-bbc/) — ゴダールは、映画を縮める時にどちらの人の映像を残すかをコインで決めた、と話している。手順に任せる前に「1人を丸ごと捨てる」を選んでいた例
 
 ## Sources
 

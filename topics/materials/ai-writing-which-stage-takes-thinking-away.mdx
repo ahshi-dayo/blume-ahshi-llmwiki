@@ -2,7 +2,7 @@
 title: "AIに書かせると、考えはどこで抜けるのか ── 自分の文を引用できない学生、段ごとの所有感、1週間後のテスト"
 tags: [ai-writing, writing-to-learn, writing-process, co-writing, ownership, cognitive-offloading, cognitive-debt, katy-ilonka-gero, nataliya-kosmyna]
 date: 2026-12-09
-updated: 2026-12-09
+updated: 2027-01-01
 sources: [raw/papers/2026-12-09-kosmyna-2025-your-brain-on-chatgpt-cognitive-debt.md, raw/papers/2026-12-09-gero-2026-ai-writing-stage-ownership.md, raw/papers/2026-12-09-contractor-reyes-2026-learning-impact-generative-ai.md]
 confidence: medium
 summary: "「AIに書かせると考えなくなる」を、エッセイを書かせて測った3本の実験で見る。MITのKosmynaほか（2025・査読前）では、ChatGPTで書いた学生の多くが直後に自分の文を引用できなかったが、人数の少なさと報告の食い違いを批判されている。Geroほか（DIS 2026）は計画・下書き・推敲の1段だけにAIを入れ、所有感は下書きの支援で最も下がった。自分のアウトラインから作らせた下書きでも、アイデアの27%をAIに帰した。Contractor & Reyes（2026・査読前）では、AIありの群は1週間後のテストでも平均で上回り、説明させた学生は利得が残った。書かせた学生（7人）は、AIなしで書くとエッセイの差が消えた。3本とも、考えそのものは測っていない。"
@@ -142,6 +142,7 @@ Geroの実験でいちばん効いたのは、自分のアウトラインから�
 
 ## See Also
 
+- [マタギドライヴ ── 落合陽一が語る、計算機自然の山を歩く生き方](/topics/materials/matagi-drive-ochiai-digital-nature/) — AIに試行錯誤を渡したらセンスは失われるのか、と自分に問うエンジニアの節がある。下書きの代わりに、育つ場所を「探索」へ移そうとする
 - [架空のnote記事を、AIに書かせて自分で読む](/topics/materials/yue-ai-fictional-note-article-prompt/) — この調べものの出発点。対話メモ「代入項だけのライティング」の、キミの「書く人が穴を埋めるだけで考えなくなる」と、あーしの「穴に入れた値が書き換わるか」
 - [AIは書き手より、編集者として使う ── Felix Rieseberg](/topics/writing-theory/ai-as-editor-not-author-slop-machine/) — 「下書きは渡さない、書くことは考える練習だから」という信念の側。この記事は、その信念にどこまでデータが付くかを見た
 - [AIを使うと、批判的思考は「監督」に移る](/topics/materials/generative-ai-critical-thinking-shifts-to-stewardship/) — 知識労働者の自己申告の調査。Contractor & Reyesの「書く時間が読む・調べる時間へ移った」は、その「作業から監督へ」が学習の場でも起きた形
